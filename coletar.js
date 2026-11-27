@@ -102,6 +102,9 @@ async function coletarSuperbid(log) {
       if (total === null) { total = d.total; log.push(`Superbid ${categoria}: total informado ${d.total}`); }
       const ofertas = d.offers || [];
       for (const o of ofertas) {
+                const st = o.offerStatus || {};
+        if (st.closed || st.sold || st.removed || st.closedToBids) continue; // lote já encerrado
+        if (o.endDateTime && o.endDateTime < Date.now()) continue; // prazo já passou
         const p = o.product || {};
         const loc = p.location || {};
         const [cidade, uf] = cidadeUF(loc.city);
