@@ -1,0 +1,24 @@
+name: Coletar leiloes
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 8 * * *'
+permissions:
+  contents: write
+jobs:
+  coletar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Rodar coletor
+        run: node coletar.js
+      - name: Salvar resultado no repositorio
+        run: |
+          git config user.name "robo"
+          git config user.email "robo@users.noreply.github.com"
+          git add dados
+          git commit -m "Atualizacao diaria dos leiloes" || echo "nada novo"
+          git push
