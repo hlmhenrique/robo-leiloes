@@ -1,0 +1,200 @@
+{
+  "homeType": 2,
+  "storeId": 16194,
+  "showNewIframeHabilitation": true,
+  "portalId": [
+    2,
+    15
+  ],
+  "hostName": "hoppeleiloes",
+  "isNewCardlist": true,
+  "baseUrlMarketplaceOfFaststore": "https://www.superbid.net",
+  "storeUrlAtMarketplace": "https://www.superbid.net/loja-oficial/hoppeleiloes-16194",
+  "locale": "pt-BR",
+  "country": "BR",
+  "countryId": 1,
+  "countryName": "brasil",
+  "currency": "BRL",
+  "storeType": "fastStore",
+  "GTMCode": "GTM-PND2B7FD",
+  "offersOrderBy": [
+    {
+      "field": "endDate",
+      "order": "asc"
+    }
+  ],
+  "showEventsInOfferlist": true,
+  "segmentos": [
+    {
+      "shelf": [
+        {
+          "type": "events",
+          "name": "Agenda",
+          "submarketplaceImg": "",
+          "filter": "storeIds:16194;",
+          "searchType": "opened",
+          "orderBy": "price:desc;visits:desc",
+          "rows": 2
+        }
+      ]
+    }
+  ],
+  "description": "hoppeleiloes - Leilão Judicial e Extrajudicial Online de Veículos, Imóveis, Máquinas, Equipamentos, Bens Móveis e Bens Diversos. hoppeleiloes, sua melhor solução!",
+  "aboutUs": {
+    "link": "https://siteconfig.superbid.net/aboutUs/lojas/hoppeleiloes/index.html",
+    "minHeight": "1507px",
+    "minHeightMobile": "2990px"
+  },
+  "showMarketPlace": true,
+  "showBannerMobile": true,
+  "hasScheduling": false,
+  "bannersBaseUri": "https://banner-api.sbwebservices.net/banner?storeId=16194",
+  "showFavorites": true,
+  "showMenuCategories": false,
+  "filterStatusDefault": "opened",
+  "isLateralCategoryMenu": false,
+  "showCampaignLandfy": false,
+  "isNewHeader": true,
+  "isEventCardJudicial": true,
+  "hideFaq": true,
+  "title": "hoppeleiloes",
+  "titleCopyright": "hoppeleiloes",
+  "logoUri": "https://static.s4bdigital.net/logos_empresas/hoppe_logo.png",
+  "logoUriFooter": "https://static.s4bdigital.net/logos_empresas/hoppe_logo.png",
+  "favicon": "https://s.superbid.net/image/df/07/df07de46-c3ec-44db-9ff5-32ef746855e3.png",
+  "palette": {
+    "primary": {
+      "light": "#0f597f",
+      "main": "#0f597f",
+      "dark": "#0f597f",
+      "contrastText": "#fff"
+    },
+    "secondary": {
+      "light": "#136588",
+      "main": "#136588",
+      "dark": "#136588",
+      "contrastText": "#fff"
+    },
+    "contrast": {
+      "light": "#E6E7E7",
+      "dark": "#313234",
+      "main": "#131415",
+      "secondary": "#66696F"
+    },
+    "background": {
+      "main": "#FFFFFF",
+      "hover": "#F9F9F9",
+      "light": "#EBECED",
+      "light2": "#EBECEDB2",
+      "shadow": "#BD26FC0D"
+    },
+    "judicial": {
+      "judicial": "#06949F",
+      "subjudice": "#FB9E25"
+    },
+    "grey": {
+      "light": "#e5e5e5",
+      "main": "#9f9f9f",
+      "dark": "#475665"
+    },
+    "orange": {
+      "light": "#fff2e9"
+    },
+    "auctionCards": {
+      "live": "#ec660b",
+      "inProgress": "#36af86",
+      "finished": "#ff3939",
+      "comingSoon": "#36af86",
+      "allotment": "#f9a825",
+      "default": "#ec660b"
+    }
+  },
+  "policyLinks": [
+    {
+      "title": "Aviso de Cookies",
+      "text": "Como coletamos os seus dados de navegação para melhorar sua experiência no site.",
+      "href": "https://s.superbid.net/politicas-institucionais/aviso-de-cookies.pdf",
+      "privacy": false
+    },
+    {
+      "title": "Aviso de Privacidade",
+      "text": "Como usamos os seus dados pessoais para melhorar sua experiência no site.",
+      "href": "https://s.superbid.net/politicas-institucionais/aviso-de-privacidade.pdf",
+      "privacy": false
+    },
+    {
+      "title": "Política de Segurança",
+      "text": "Como mantemos a sua navegação e seus dados seguros.",
+      "href": "https://s.superbid.net/politicas-institucionais/politica-seguranca-da-informacao.pdf",
+      "privacy": false
+    },
+    {
+      "title": "Termos e Condições de Uso da Superbid Exchange e da Conta Digital SuperbidPay",
+      "text": "Como utilizar o site de forma correta e segura.",
+      "href": "https://s.superbid.net/politicas-institucionais/termos-de-uso-do-site.pdf",
+      "privacy": false
+    },
+    {
+      "title": "Demais Termos e Políticas",
+      "text": "Demais textos de termos e políticas de venda",
+      "href": "https://myaccount.stage.superbid.com/policies",
+      "privacy": true
+    }
+  ],
+  "institutionalContent": {
+    "whoWeAre": "",
+    "customerServicesChannel": ""
+  },
+  "newHeaderLinks": [
+    {
+      "name": "Quem Somos",
+      "href": "/quem-somos",
+      "target": "_self"
+    },
+    {
+      "name": "Atendimento",
+      "href": "/ajuda",
+      "target": "_self"
+    }
+  ],
+  "contactMenu": [
+    {
+      "title": "telefone",
+      "businessHours": "08:00 18:00",
+      "number": "(47) 3622-5164",
+      "additionalInfo": "Atendimento de segunda à sexta das 08:00 ás 12:00 e 13:30 ás 18:00, exceto feriados nacionais."
+    },
+    {
+      "title": "whatsapp",
+      "number": "554736225164"
+    },
+    {
+      "title": "email",
+      "email": "contato@hoppeleiloes.com.br"
+    },
+    {
+      "title": "endereço",
+      "address": "R. Alberto Tokarski, Centro, nº 11 - Canoinhas, Santa Catarina"
+    },
+    {
+      "title": "atendimento a plataforma",
+      "linkLabel": "(11) 4950-9400"
+    }
+  ],
+  "newFooter": {
+    "titleDescription": "hoppeleiloes - Leilão Judicial e Extrajudicial Online de Veículos, Imóveis, Máquinas, Equipamentos, Bens Móveis e Bens Diversos. hoppeleiloes, sua melhor solução!",
+    "textFooter": "hoppeleiloes © <small> &#8226; </small> R. Alberto Tokarski, Centro, nº 11 - Canoinhas, Santa Catarina",
+    "textRight": "<a href='/aviso-de-privacidade/'>Privacidade</a> <small> &#8226; </small> <a href='/politica-de-seguranca/'>Segurança</a> <small> &#8226; </small> <a href='/aviso-de-cookies/'>Cookies</a>",
+    "logoUri": "https://static.s4bdigital.net/logos_empresas/hoppe_logo.png",
+    "socialMedia": [
+      {
+        "name": "instagram",
+        "url": "https://www.instagram.com/hoppeleiloesbr/"
+      },
+      {
+        "name": "facebook",
+        "url": "https://www.facebook.com/hoppeleiloes/"
+      }
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "nome": "leilo",
+  "url": "https://leilo.com.br/leilao/carros/",
+  "chamadas": [
+    {
+      "metodo": "GET",
+      "url": "https://api.leilo.com.br/v1/publico/chat-recomendacao/disponivel",
+      "pedido": "",
+      "status": 200,
+      "tamanho": 49
+    },
+    {
+      "metodo": "GET",
+      "url": "https://api.leilo.com.br/v1/lote/obter-busca-possiveis?catalogo=1",
+      "pedido": "",
+      "status": 200,
+      "tamanho": 65920,
+      "arquivo": "leilo_resp1.json"
+    },
+    {
+      "metodo": "POST",
+      "url": "https://api.leilo.com.br/v1/lote/obter-busca-possiveis?catalogo=1",
+      "pedido": "[{\"campo\":\"tipo\",\"tipo\":\"exata\",\"label\":\"Tipo\",\"valor\":\"Carros\",\"range\":{\"min\":0,\"max\":0},\"itensSelecionadosMultiplaEscolha\":[],\"itensSelecionadosMarca\":[]}]",
+      "status": 200,
+      "tamanho": 39672,
+      "arquivo": "leilo_resp2.json"
+    },
+    {
+      "metodo": "POST",
+      "url": "https://api.leilo.com.br/v1/lote/busca-elastic",
+      "pedido": "{\"from\":36,\"size\":36,\"requisicoesBusca\":[{\"campo\":\"tipo\",\"tipo\":\"exata\",\"label\":\"Tipo\",\"valor\":\"Carros\",\"range\":{\"min\":0,\"max\":0},\"itensSelecionadosMultiplaEscolha\":[],\"itensSelecionadosMarca\":[]}],\"listaOrdenacao\":[{\"campo\":\"dataFim\",\"tipoCampo\":\"long\",\"tipoOrdenacao\":\"asc\"}]}",
+      "status": 200,
+      "tamanho": 103381,
+      "arquivo": "leilo_resp3.json"
+    },
+    {
+      "metodo": "POST",
+      "url": "https://api.leilo.com.br/v1/lote/busca-elastic",
+      "pedido": "{\"from\":0,\"size\":36,\"requisicoesBusca\":[{\"campo\":\"tipo\",\"tipo\":\"exata\",\"label\":\"Tipo\",\"valor\":\"Carros\",\"range\":{\"min\":0,\"max\":0},\"itensSelecionadosMultiplaEscolha\":[],\"itensSelecionadosMarca\":[]}],\"listaOrdenacao\":[{\"campo\":\"dataFim\",\"tipoCampo\":\"long\",\"tipoOrdenacao\":\"asc\"}]}",
+      "status": 200,
+      "tamanho": 99846,
+      "arquivo": "leilo_resp4.json"
+    }
+  ],
+  "erro": ""
+}

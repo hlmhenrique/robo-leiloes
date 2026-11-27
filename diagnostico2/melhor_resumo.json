@@ -1,0 +1,14 @@
+{
+  "nome": "melhor",
+  "url": "https://www.melhorleiloes.com.br/buscador?busca=astra",
+  "chamadas": [
+    {
+      "metodo": "GET",
+      "url": "https://www.melhorleiloes.com.br/api/buscadorMount?&categoria=&subcategoria=&uf=&cidade=&bairro=&comitente=",
+      "pedido": "",
+      "status": 200,
+      "tamanho": 87
+    }
+  ],
+  "erro": ""
+}

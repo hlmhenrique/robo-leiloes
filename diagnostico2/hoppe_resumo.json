@@ -1,0 +1,47 @@
+{
+  "nome": "hoppe",
+  "url": "https://www.hoppeleiloes.com.br/h/carros-motos?searchType=opened&pageNumber=1&pageSize=30&orderBy=price:desc",
+  "chamadas": [
+    {
+      "metodo": "GET",
+      "url": "https://siteconfig.superbid.net/www.hoppeleiloes.com.br/style.config.json",
+      "pedido": "",
+      "status": 200,
+      "tamanho": 6004,
+      "arquivo": "hoppe_resp1.json"
+    },
+    {
+      "metodo": "GET",
+      "url": "https://offer-query.superbid.net/categories/?portalId=[2,15]&storeId=16194&requestOrigin=store&locale=pt_BR",
+      "pedido": "",
+      "status": 200,
+      "tamanho": 1214,
+      "arquivo": "hoppe_resp2.json"
+    },
+    {
+      "metodo": "GET",
+      "url": "https://offer-query.superbid.net/offers/?filter=auction.modalityId:[1,4];hasBids:false;product.productType.description:carros-motos;stores.id:16194&locale=pt_BR&orderBy=totalReceivedBidsOrProposals:asc;endDate:asc&pageNumber=1&pageSize=30&portalId=[2,15]&requestOrigin=store&searchType=opened&timeZoneId=UTC",
+      "pedido": "",
+      "status": 200,
+      "tamanho": 9304,
+      "arquivo": "hoppe_resp3.json"
+    },
+    {
+      "metodo": "GET",
+      "url": "https://offer-query.superbid.net/offers/?filter=product.productType.description:carros-motos;stores.id:16194&locale=pt_BR&orderBy=price:desc&pageNumber=1&pageSize=30&portalId=[2,15]&requestOrigin=store&searchType=opened&timeZoneId=UTC&preOrderBy=orderByFirstOpenedOffers",
+      "pedido": "",
+      "status": 200,
+      "tamanho": 9304,
+      "arquivo": "hoppe_resp4.json"
+    },
+    {
+      "metodo": "GET",
+      "url": "https://offer-query.superbid.net/offers/?filter=product.productType.description:carros-motos;stores.id:16194&locale=pt_BR&orderBy=price:desc&pageNumber=0&pageSize=0&portalId=[2,15]&requestOrigin=store&searchType=opened&timeZoneId=UTC",
+      "pedido": "",
+      "status": 200,
+      "tamanho": 3105,
+      "arquivo": "hoppe_resp5.json"
+    }
+  ],
+  "erro": ""
+}

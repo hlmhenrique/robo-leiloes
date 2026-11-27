@@ -1,0 +1,37 @@
+{
+  "nome": "deonizia",
+  "url": "https://www.deonizialeiloes.com.br/leilao/index/veiculos",
+  "chamadas": [
+    {
+      "metodo": "GET",
+      "url": "https://www.deonizialeiloes.com.br/leilao/get-timestamp",
+      "pedido": "",
+      "status": 200,
+      "tamanho": 27
+    },
+    {
+      "metodo": "GET",
+      "url": "https://www.deonizialeiloes.com.br/core/api/get-dados-site",
+      "pedido": "",
+      "status": 200,
+      "tamanho": 6134,
+      "arquivo": "deonizia_resp1.json"
+    },
+    {
+      "metodo": "GET",
+      "url": "https://www.deonizialeiloes.com.br/core/api/get-leiloes",
+      "pedido": "",
+      "status": 200,
+      "tamanho": 264231,
+      "arquivo": "deonizia_resp2.json"
+    },
+    {
+      "metodo": "GET",
+      "url": "https://www.deonizialeiloes.com.br/core/api/get-leiloes-moderador",
+      "pedido": "",
+      "status": 200,
+      "tamanho": 12
+    }
+  ],
+  "erro": "TimeoutError: locator.click: Timeout 8000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\"/leilao/\"]:not([href$=\"#\"]):not([href*=\"index\"])').first()\n"
+}
