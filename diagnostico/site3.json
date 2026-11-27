@@ -1,0 +1,84 @@
+{
+  "url": "https://www.hoppeleiloes.com.br/?searchType=opened&preOrderBy=orderByFirstOpenedOffers&pageNumber=1&pageSize=30&orderBy=endDate:asc",
+  "status": 200,
+  "titulo": "hoppeleiloes",
+  "chamadas_json": [
+    {
+      "url": "https://securepubads.g.doubleclick.net/pagead/ppub_config?ippd=www.hoppeleiloes.com.br",
+      "status": 200,
+      "tamanho": 95,
+      "inicio": "[[null,null,\"www.hoppeleiloes.com.br\"],[],[],null,null,null,null,[],null,null,null,[1],null,[]]"
+    },
+    {
+      "url": "https://siteconfig.superbid.net/www.hoppeleiloes.com.br/style.config.json",
+      "status": 200,
+      "tamanho": 6004,
+      "inicio": "{\n  \"homeType\": 2,\n  \"storeId\": 16194,\n  \"showNewIframeHabilitation\": true,\n  \"portalId\": [\n    2,\n    15\n  ],\n  \"hostName\": \"hoppeleiloes\",\n  \"isNewCardlist\": true,\n  \"baseUrlMarketplaceOfFaststore\": \"https://www.superbid.net\",\n  \"storeUrlAtMarketplace\": \"https://www.superbid.net/loja-oficial/hoppeleiloes-16194\",\n  \"locale\": \"pt-BR\",\n  \"country\": \"BR\",\n  \"countryId\": 1,\n  \"countryName\": \"brasil\",\n  \"currency\": \"BRL\",\n  \"storeType\": \"fastStore\",\n  \"GTMCode\": \"GTM-PND2B7FD\",\n  \"offersOrderBy\": [\n    {\n      \"field\": \"endDate\",\n      \"order\": \"asc\"\n    }\n  ],\n  \"showEventsInOfferlist\": true,\n  \"segmentos\": [\n    {\n      \"shelf\": [\n        {\n          \"type\": \"events\",\n          \"name\": \"Agenda\",\n          \"submarketplaceImg\": \"\",\n          \"filter\": \"storeIds:16194;\",\n          \"searchType\": \"opened\",\n          \"orderBy\": \"price:desc;visits:desc\",\n          \"rows\": 2\n        }\n      ]\n    }\n  ],\n  \"description\": \"hoppeleiloes - Leilão Judicial e Extrajudicial Online de Veículos, Imóveis, Máquinas, Equipamentos, Bens Móveis e Bens Diversos. hoppeleiloes, sua melhor solução!\",\n  \"aboutUs\": {\n    \"link\": \"https://siteconfig.superbid.net/aboutUs/lojas/hoppeleiloes/index.html\",\n    \"minHeight\": \"1507px\",\n    \"minHeightMobile\": \"2990px\"\n  },\n  \"showMarketPlace\": true,\n  \"showBannerMobile\": true,\n  \"hasScheduling\": false,\n  \"bannersBaseUri\": \"https://banner-api.sbwebservices.net/banner?storeId=16194\",\n  \"showFavorites\": true,\n  \"showMenuCategories\": false,\n  \"filterStatusDefault\": \"op"
+    },
+    {
+      "url": "https://banner-api.sbwebservices.net/banner?storeId=16194",
+      "status": 200,
+      "tamanho": 317,
+      "inicio": "{\"_id\":\"6578bfdd79100d893a2da894\",\"banners\":[{\"_id\":\"6578c002f4ccfe65d4aca226\",\"alt\":\"1 (1).png\",\"href\":\"\",\"src\":\"https://s.superbid.net/image/67/48/67486652-882d-48ad-84f0-222825aab1ad.png\",\"href_mobile\":\"\",\"src_mobile\":\"https://s.superbid.net/image/ac/9f/ac9faa94-fc5c-455d-875d-06bedccb11e2.png\"}],\"storeId\":16194}"
+    },
+    {
+      "url": "https://event-query.superbid.net/submarketplaces/?portalId=[2,15]",
+      "status": 200,
+      "tamanho": 440,
+      "inicio": "[{\"id\":3,\"description\":\"Judicial\",\"modalityIds\":[1,4,5],\"countEvents\":30998},{\"id\":1,\"description\":\"Corporativo\",\"modalityIds\":[1,4,5],\"countEvents\":21926},{\"id\":4,\"description\":\"PME\",\"modalityIds\":[1,4,5],\"countEvents\":9047},{\"id\":5,\"description\":\"GOV\",\"modalityIds\":[1,4,5],\"countEvents\":2054},{\"id\":2,\"description\":\"Rural\",\"modalityIds\":[1,5],\"countEvents\":90},{\"id\":6,\"description\":\"Beneficente\",\"modalityIds\":[1,4,5],\"countEvents\":18}]"
+    },
+    {
+      "url": "https://offer-query.superbid.net/offers/?filter=stores.id:16194&locale=pt_BR&orderBy=endDate:asc&pageNumber=0&pageSize=0&portalId=[2,15]&preOrderBy=orderByFirstOpenedOffers&requestOrigin=store&searchType=opened&timeZoneId=UTC",
+      "status": 200,
+      "tamanho": 3444,
+      "inicio": "{\"total\":10,\"start\":0,\"limit\":0,\"seoTitle\":null,\"seoProductTypeId\":null,\"seoBreadcrumb\":null,\"seoLinksByCity\":null,\"statsFields\":null,\"facetFields\":[{\"title\":\"Estado\",\"fieldFilter\":\"product.location.state\",\"filterType\":\"radio-list\",\"order\":10,\"orderFriendlyUrl\":3,\"minValue\":null,\"maxValue\":null,\"counts\":[{\"value\":\"Maranhão\",\"count\":1},{\"value\":\"Rio Grande do Sul\",\"count\":8},{\"value\":\"Santa Catarina\",\"count\":1}],\"friendlyUrlParam\":true},{\"title\":\"Preço\",\"fieldFilter\":\"price\",\"filterType\":\"range-edit\",\"order\":15,\"orderFriendlyUrl\":null,\"minValue\":249.89999389648438,\"maxValue\":1025000.0,\"counts\":[{\"value\":\"price\",\"count\":1}],\"friendlyUrlParam\":false},{\"title\":\"Modalidade\",\"fieldFilter\":\"auction.modalityDesc\",\"filterType\":\"radio-list\",\"order\":0,\"orderFriendlyUrl\":null,\"minValue\":null,\"maxValue\":null,\"counts\":[{\"value\":\"Leilão\",\"count\":10,\"translation\":{\"map\":{\"en_UK\":\"Auction\",\"es_AR\":\"Subastas\",\"es_CO\":\"Subastas\",\"es_MX\":\"Subastas\",\"es_CL\":\"Subastas\",\"pt_BR\":\"Leilão\",\"es_PY\":\"Subastas\",\"es_PE\":\"Subastas\",\"es_UY\":\"Subastas\",\"en_US\":\"Auction\"}}},{\"value\":\"Pós-Leilão\",\"count\":0,\"translation\":{\"map\":{\"en_UK\":\"After Market\",\"es_AR\":\"Post-subasta\",\"es_CO\":\"Post-subasta\",\"es_MX\":\"Post-subasta\",\"es_CL\":\"Post-subasta\",\"pt_BR\":\"Pós-Leilão\",\"es_PY\":\"Post-subasta\",\"es_PE\":\"Post-subasta\",\"es_UY\":\"Post-subasta\",\"en_US\":\"After Market\"}}}],\"friendlyUrlParam\":false},{\"title\":\"Praça\",\"fieldFilter\":\"auction.judicialPracaDescription\",\"filterType\":\"radio-list\",\"order\":14,\"orderFriendlyUrl\":null,\"min"
+    },
+    {
+      "url": "https://content.hotjar.io/cs/tag/settings/41994f5b1ecb1.json?r=1995356",
+      "status": 200,
+      "tamanho": 2544,
+      "inicio": "{\"tagId\":\"32da3bb9-1251-4759-b1ec-28e8b835cac6\",\"projectId\":1271504,\"status\":1,\"hostnames\":[\"\"],\"collectionEnabled\":true,\"useLambdaBuild\":true,\"useBootstrapFile\":true,\"isLegacyHJ\":true,\"useHotjarDNS\":true,\"trackerDomain\":\"content.hotjar.io/cs/analytics\",\"recordingDomain\":\"r.cs.hotjar.io\",\"ed\":\"content.hotjar.io/cs/logs/log/web\",\"uxaDomain\":\"app.contentsquare.com\",\"dynamicConfDomain\":\"content.hotjar.io/cs/tag/settings\",\"settingsFileUri\":\"https://content.hotjar.io/cs/tag/settings/41994f5b1ecb1.json\",\"tagVerificationDomain\":\"content.hotjar.io/cs/tcvs\",\"tagVerificationEnabled\":true,\"useMalkaPipeline\":1,\"malkaUrlEnabled\":0,\"malkaEtrEnabled\":0,\"malkaRecordingDomain\":\"content.hotjar.io/cs/recording\",\"malkaQuotaServiceDomain\":\"q.ba.contentsquare.net\",\"useStaticResourceManager\":1,\"staticResourceManagerDomain\":\"content.hotjar.io/cs/srm\",\"sampleRate\":1,\"replayRecordingRate\":100,\"validationRate\":10,\"lastTrackingDraw\":1793872867,\"visitorCookieTimeout\":34164000000,\"crossDomainTracking\":0,\"crossDomainSingleIframeTracking\":0,\"consentRequired\":0,\"allowSubdomains\":1,\"secureCookiesEnabled\":1,\"cookielessTrackingEnabled\":0,\"iframesTracking\":0,\"eMerchandisingEnabled\":0,\"accessibilityEnabled\":0,\"textVisibilityEnabled\":0,\"webviewsTrackingEnabled\":0,\"eventsApiEnabled\":1,\"collectHierarchy\":0,\"collectSubmit\":0,\"collectTargetText\":1,\"startMode\":1,\"customHashIdEnabled\":0,\"dynamicIdRegex\":null,\"whitelistedAttributes\":null,\"urlBlacklist\":null,\"mouseMoveHeatmapEnabled\":1,\"jsErrorsEnabled\":1,\"jsCustomErrorsE"
+    },
+    {
+      "url": "https://offer-query.superbid.net/categories/?portalId=[2,15]&storeId=16194&requestOrigin=store&locale=pt_BR",
+      "status": 200,
+      "tamanho": 1214,
+      "inicio": "{\"count\":10,\"modalityAuctionCount\":0,\"modalityAfterMarketCount\":0,\"modalityDirectSaleCount\":0,\"modalityShoppingCount\":0,\"fieldFilterProductTypeId\":\"product.productType.id\",\"fieldFilterCategoryId\":\"product.subCategory.category.id\",\"productsType\":[{\"id\":13,\"name\":\"Imóveis\",\"count\":0,\"modalityAuctionCount\":0,\"modalityAfterMarketCount\":0,\"modalityDirectSaleCount\":0,\"modalityShoppingCount\":0,\"categories\":[{\"id\":11810,\"name\":\"Terrenos e Lotes\",\"count\":0,\"modalityAuctionCount\":0,\"modalityAfterMarketCount\":0,\"modalityDirectSaleCount\":0,\"modalityShoppingCount\":0}]},{\"id\":10,\"name\":\"Carros & Motos\",\"count\":0,\"modalityAuctionCount\":0,\"modalityAfterMarketCount\":0,\"modalityDirectSaleCount\":0,\"modalityShoppingCount\":0,\"categories\":[{\"id\":10012,\"name\":\"Motos\",\"count\":0,\"modalityAuctionCount\":0,\"modalityAfterMarketCount\":0,\"modalityDirectSaleCount\":0,\"modalityShoppingCount\":0}]},{\"id\":21,\"name\":\"Bolsas, Canetas, Joias e Relógios\",\"count\":0,\"modalityAuctionCount\":0,\"modalityAfterMarketCount\":0,\"modalityDirectSaleCount\":0,\"modalityShoppingCount\":0,\"categories\":[{\"id\":10982,\"name\":\"Acessorios\",\"count\":0,\"modalityAuctionCount\":0,\"modalityAfterMarketCount\":0,\"modalityDirectSaleCount\":0,\"modalityShoppingCount\":0}]}]}"
+    },
+    {
+      "url": "https://content.hotjar.io/?site_id=6411311&gzip=1",
+      "status": 200,
+      "tamanho": 56,
+      "inicio": "{\"content_uuid\":\"nItvbBbCSSefERvy4jh9GQ\",\"success\":true}"
+    },
+    {
+      "url": "https://bam.nr-data.net/1/NRJS-33f29f8a3c00e1938de?a=1835087883&sa=1&v=1.281.0&t=Unnamed%20Transaction&rst=3481&ck=0&s=e470c8c02b3ab618&ref=https://www.hoppeleiloes.com.br/&ptid=58e72fe8ff5970ee&af=err,spa,xhr,stn,ins&be=1003&fe=2452&dc=598&fsh=1&perf=%7B%22timing%22:%7B%22of%22:1795821140126,%22n%22:0,%22f%22:0,%22dn%22:1,%22dne%22:157,%22c%22:157,%22s%22:170,%22ce%22:187,%22rq%22:187,%22rp%22:1003,%22rpe%22:1006,%22di%22:1599,%22ds%22:1601,%22de%22:1601,%22dc%22:3452,%22l%22:3452,%22le%22:3455%7D,%22navigation%22:%7B%7D%7D&fp=2436&fcp=2436",
+      "status": 200,
+      "tamanho": 199,
+      "inicio": "{\"stn\":0,\"err\":1,\"ins\":1,\"spa\":1,\"sr\":1,\"srs\":0,\"st\":1,\"sts\":0,\"log\":0,\"logapi\":0,\"app\":{\"agents\":[{\"entityGuid\":\"MzIzMzI0MnxCUk9XU0VSfEFQUExJQ0FUSU9OfDE4MzUwODc4ODM\"}],\"nrServerTime\":1795821143694}}"
+    },
+    {
+      "url": "https://offer-query.superbid.net/categories/?portalId=[2,15]&storeId=16194&requestOrigin=store&locale=pt_BR",
+      "status": 200,
+      "tamanho": 1214,
+      "inicio": "{\"count\":10,\"modalityAuctionCount\":0,\"modalityAfterMarketCount\":0,\"modalityDirectSaleCount\":0,\"modalityShoppingCount\":0,\"fieldFilterProductTypeId\":\"product.productType.id\",\"fieldFilterCategoryId\":\"product.subCategory.category.id\",\"productsType\":[{\"id\":13,\"name\":\"Imóveis\",\"count\":0,\"modalityAuctionCount\":0,\"modalityAfterMarketCount\":0,\"modalityDirectSaleCount\":0,\"modalityShoppingCount\":0,\"categories\":[{\"id\":11810,\"name\":\"Terrenos e Lotes\",\"count\":0,\"modalityAuctionCount\":0,\"modalityAfterMarketCount\":0,\"modalityDirectSaleCount\":0,\"modalityShoppingCount\":0}]},{\"id\":10,\"name\":\"Carros & Motos\",\"count\":0,\"modalityAuctionCount\":0,\"modalityAfterMarketCount\":0,\"modalityDirectSaleCount\":0,\"modalityShoppingCount\":0,\"categories\":[{\"id\":10012,\"name\":\"Motos\",\"count\":0,\"modalityAuctionCount\":0,\"modalityAfterMarketCount\":0,\"modalityDirectSaleCount\":0,\"modalityShoppingCount\":0}]},{\"id\":21,\"name\":\"Bolsas, Canetas, Joias e Relógios\",\"count\":0,\"modalityAuctionCount\":0,\"modalityAfterMarketCount\":0,\"modalityDirectSaleCount\":0,\"modalityShoppingCount\":0,\"categories\":[{\"id\":10982,\"name\":\"Acessorios\",\"count\":0,\"modalityAuctionCount\":0,\"modalityAfterMarketCount\":0,\"modalityDirectSaleCount\":0,\"modalityShoppingCount\":0}]}]}"
+    },
+    {
+      "url": "https://offer-query.superbid.net/offers/?filter=stores.id:16194&locale=pt_BR&orderBy=endDate:asc&pageNumber=1&pageSize=30&portalId=[2,15]&preOrderBy=orderByFirstOpenedOffers&requestOrigin=store&searchType=opened&timeZoneId=UTC",
+      "status": 200,
+      "tamanho": 80542,
+      "inicio": "{\"total\":10,\"start\":0,\"limit\":30,\"seoTitle\":null,\"seoProductTypeId\":null,\"seoBreadcrumb\":null,\"seoLinksByCity\":null,\"statsFields\":null,\"facetFields\":null,\"query\":{\"portalId\":\"[2,15]\",\"locale\":\"pt_BR\",\"timeZoneId\":\"UTC\",\"pageNumber\":0,\"pageSize\":30},\"offers\":[{\"id\":5076851,\"indexationDate\":\"2026-11-27 19:34:19\",\"lotNumber\":1,\"quantityInLot\":1,\"quantitySold\":0,\"quantityReserved\":0,\"totalReceivedProposals\":0,\"hasReceivedProposals\":false,\"quantityUnit\":0,\"visits\":181,\"totalBidders\":0,\"totalBids\":0,\"totalReceivedBidsOrProposals\":0,\"hasBids\":false,\"hasReceivedBidsOrProposals\":false,\"endDate\":\"2026-11-30 13:00:00\",\"endDateTime\":1796054400000,\"offerTypeId\":6,\"createAt\":\"2026-11-03 20:05:19\",\"updateAt\":\"2026-11-23 17:23:18\",\"publishedAt\":\"2026-11-23 14:50:06\",\"statusId\":1,\"price\":1025000,\"priceFormatted\":\"R$ 1.025.000,00\",\"offerStatus\":{\"statusCode\":1,\"removed\":false,\"stabbed\":false,\"subjudice\":false,\"giveYourBid\":true,\"wantToKnowThePrice\":false,\"makeYourProposal\":false,\"closedToBids\":false,\"sold\":false,\"reserved\":false,\"available\":false,\"closed\":false},\"store\":{\"id\":16194,\"name\":\"HOPPE LEILÕES\",\"highlight\":true,\"storeVisibleOnPortal\":true,\"logoUri\":\"https://static.s4bdigital.net/logos_empresas/hoppe_logo.png\"},\"stores\":[{\"id\":16194,\"name\":\"HOPPE LEILÕES\",\"highlight\":true,\"storeVisibleOnPortal\":true,\"logoUri\":\"https://static.s4bdigital.net/logos_empresas/hoppe_logo.png\"}],\"offerDetail\":{\"id\":5076851,\"initialBidValue\":1025000,\"initialBidValueFormatted\":\"R$ 1.025.000,00\",\"currentMinBid\""
+    },
+    {
+      "url": "https://event-query.superbid.net/events/v2/?portalId=[2,15]&locale=pt_BR&timeZoneId=UTC&filter=storeIds:16194;modalityId:[1,4,5,7]&pageNumber=1&pageSize=45&byPage=marketPlacePage",
+      "status": 200,
+      "tamanho": 6352,
+      "inicio": "{\"total\":3,\"start\":0,\"limit\":3,\"statsFields\":null,\"facetFields\":null,\"query\":{\"portalId\":\"[2,15]\",\"locale\":\"pt_BR\",\"timeZoneId\":\"UTC\",\"byPage\":\"marketPlacePage\",\"filter\":\"storeIds:16194;modalityId:[1,4,5,7]\",\"pageNumber\":0,\"pageSize\":45},\"events\":[{\"id\":803342,\"modalityId\":4,\"statusId\":1,\"portalId\":2,\"desc\":\"Leilão da da 9ª Vara Cível de São Luís\",\"endDate\":\"2026-11-30 13:00:00\",\"fullDescription\":\"Leilão da da 9ª Vara Cível de São Luís\",\"imageURL\":\"https://static.s4bdigital.net/logos_empresas/d13af9ef-7ab6-44b5-bfd0-53c146126e95.jpg\",\"localeId\":\"pt_BR\",\"firstOfferCloseDate\":\"2026-11-30 13:00:00\",\"lastOfferCloseDate\":\"2026-11-30 13:00:00\",\"auctionJudicialPraca\":1,\"showOnFirstPage\":false,\"subMarketplaces\":[{\"id\":3,\"desc\":\"Judicial\"}],\"semaphoreStatus\":{\"comingSoon\":false,\"allotment\":false,\"inProgress\":true,\"finished\":false,\"live\":false},\"storeIds\":[16194],\"store\":{\"id\":16194,\"name\":\"HOPPE LEILÕES\",\"visibleOnPortal\":null,\"highlight\":null,\"logoUri\":null,\"visibleOnPortalBanner\":null},\"eventPipeline\":{\"id\":1735370,\"description\":\"Leilão da da 9ª Vara Cível de São Luís\",\"currentStage\":1,\"stages\":[{\"eventId\":803342,\"eventDesc\":\"Leilão da da 9ª Vara Cível de São Luís\",\"beginDate\":\"2026-11-23 12:00:00\",\"endDate\":\"2026-11-30 13:00:00\",\"statusId\":1,\"isActive\":true,\"isAfterMarket\":false,\"initialBidValue\":1025000,\"formattedInitialBidValue\":\"R$ 1.025.000,00\"},{\"eventId\":803343,\"eventDesc\":\"Leilão da da 9ª Vara Cível de São Luís\",\"beginDate\":\"2026-12-01 12:00:00\",\"endDate\":\"2026-12-08 13:00:0"
+    }
+  ],
+  "erro": "",
+  "links_de_lote": [
+    "https://www.hoppeleiloes.com.br/oferta/trata-se-de-faixa-de-terras-proprias-localizada-na-rua-dos-bicudos-loteamento-boa-vista-entre-a-rua-caxuxa-e-a-area-reservada-no-momento-como-estacionamento-do-tropical-shopping-center-5076851",
+    "https://www.hoppeleiloes.com.br/h/carros-motos?searchType=opened&pageNumber=1&pageSize=30&orderBy=price:desc"
+  ]
+}

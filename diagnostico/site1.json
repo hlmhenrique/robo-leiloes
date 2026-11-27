@@ -1,0 +1,67 @@
+{
+  "url": "https://leilo.com.br/leilao/carros/",
+  "status": 200,
+  "titulo": "Leilão de carros | Leilo",
+  "chamadas_json": [
+    {
+      "url": "https://api.leilo.com.br/v1/publico/chat-recomendacao/disponivel",
+      "status": 200,
+      "tamanho": 49,
+      "inicio": "{\"disponivel\":false,\"motivo\":\"anonimo_desligado\"}"
+    },
+    {
+      "url": "https://api.leilo.com.br/v1/lote/obter-busca-possiveis?catalogo=1",
+      "status": 200,
+      "tamanho": 65920,
+      "inicio": "[{\"campo\":\"promocao\",\"valores\":[{\"valor\":\"\",\"quantidade\":843}],\"valoresMarca\":[],\"label\":\"Promoção\",\"tipo\":\"multipla\",\"prioridade\":500,\"aberto\":true},{\"campo\":\"permiteFinanciamento\",\"valores\":[{\"valor\":\"\",\"quantidade\":663},{\"valor\":\"Sim\",\"quantidade\":180}],\"valoresMarca\":[],\"label\":\"Permite Financiamento\",\"tipo\":\"multipla\",\"prioridade\":490,\"aberto\":true},{\"campo\":\"cidade_busca\",\"valores\":[{\"valor\":\"Aparecida de Goiânia/GO\",\"quantidade\":1199},{\"valor\":\"Eusébio/CE\",\"quantidade\":816},{\"valor\":\"Manaus/AM\",\"quantidade\":339},{\"valor\":\"Taguatinga/DF\",\"quantidade\":226},{\"valor\":\"São Carlos/SP\",\"quantidade\":168},{\"valor\":\"Candeias/BA\",\"quantidade\":166},{\"valor\":\"Cuiabá/MT\",\"quantidade\":75},{\"valor\":\"Porto Velho/RO\",\"quantidade\":68},{\"valor\":\"Benevides/PA\",\"quantidade\":67},{\"valor\":\"Campo Grande/MS\",\"quantidade\":18},{\"valor\":\"Alvorada/RS\",\"quantidade\":16},{\"valor\":\"São Paulo/SP\",\"quantidade\":12},{\"valor\":\"São José dos Pinhais/PR\",\"quantidade\":11},{\"valor\":\"Macapá/AP\",\"quantidade\":10},{\"valor\":\"Palmas/TO\",\"quantidade\":8},{\"valor\":\"Gurupi/TO\",\"quantidade\":7},{\"valor\":\"São Luís/MA\",\"quantidade\":7},{\"valor\":\"Alta Floresta/MT\",\"quantidade\":6},{\"valor\":\"Serra/ES\",\"quantidade\":5},{\"valor\":\"Goiânia/GO\",\"quantidade\":3},{\"valor\":\"Imperatriz/MA\",\"quantidade\":3},{\"valor\":\"Boa Vista/RR\",\"quantidade\":2},{\"valor\":\"Paragominas/PA\",\"quantidade\":2},{\"valor\":\"Piraquara/PR\",\"quantidade\":2},{\"valor\":\"Amambai/MS\",\"quantidade\":1},{\"valor\":\"Lucas do Rio Verde/MT\",\"quantidade\":1},{\"valor\":\"Matupa/MT\",\"quantida"
+    },
+    {
+      "url": "https://api.leilo.com.br/v1/lote/obter-busca-possiveis?catalogo=1",
+      "status": 200,
+      "tamanho": 39672,
+      "inicio": "[{\"campo\":\"promocao\",\"valores\":[{\"valor\":\"\",\"quantidade\":341}],\"valoresMarca\":[],\"label\":\"Promoção\",\"tipo\":\"multipla\",\"prioridade\":500,\"aberto\":true},{\"campo\":\"permiteFinanciamento\",\"valores\":[{\"valor\":\"\",\"quantidade\":253},{\"valor\":\"Sim\",\"quantidade\":88}],\"valoresMarca\":[],\"label\":\"Permite Financiamento\",\"tipo\":\"multipla\",\"prioridade\":490,\"aberto\":true},{\"campo\":\"cidade_busca\",\"valores\":[{\"valor\":\"Aparecida de Goiânia/GO\",\"quantidade\":546},{\"valor\":\"Eusébio/CE\",\"quantidade\":470},{\"valor\":\"Taguatinga/DF\",\"quantidade\":147},{\"valor\":\"Manaus/AM\",\"quantidade\":119},{\"valor\":\"Candeias/BA\",\"quantidade\":94},{\"valor\":\"Cuiabá/MT\",\"quantidade\":38},{\"valor\":\"Benevides/PA\",\"quantidade\":26},{\"valor\":\"Porto Velho/RO\",\"quantidade\":21},{\"valor\":\"São Carlos/SP\",\"quantidade\":21},{\"valor\":\"Campo Grande/MS\",\"quantidade\":9},{\"valor\":\"São Paulo/SP\",\"quantidade\":8},{\"valor\":\"Macapá/AP\",\"quantidade\":6},{\"valor\":\"Serra/ES\",\"quantidade\":5},{\"valor\":\"Alvorada/RS\",\"quantidade\":4},{\"valor\":\"São José dos Pinhais/PR\",\"quantidade\":3},{\"valor\":\"São Luís/MA\",\"quantidade\":3},{\"valor\":\"Palmas/TO\",\"quantidade\":1}],\"valoresMarca\":[],\"label\":\"Cidade\",\"tipo\":\"multipla\",\"prioridade\":300,\"aberto\":true},{\"campo\":\"tipo\",\"valores\":[{\"valor\":\"Carros\",\"quantidade\":1522}],\"valoresMarca\":[],\"label\":\"Tipo\",\"tipo\":\"exata\",\"prioridade\":290,\"aberto\":true},{\"campo\":\"veiculo.valor\",\"valores\":[],\"minMax\":{\"min\":1000,\"max\":133100},\"valoresMarca\":[],\"faixas\":[{\"min\":0,\"max\":20000,\"quantidade\":177},{\"min\":20000,\"max\":40000,\"quantidade\""
+    },
+    {
+      "url": "https://api.leilo.com.br/v1/lote/busca-elastic",
+      "status": 200,
+      "tamanho": 103385,
+      "inicio": "[{\"id\":\"583b2672-40f7-4a49-91c8-57c60591220b\",\"tipoDocumento\":\"lote\",\"lelId\":581496,\"conjuntoLelUidPrincipal\":null,\"situacao\":\"LiberadoLeilao\",\"nome\":\"BYD/KING GS DM (4P)\",\"numero\":7,\"posicaoLeilao\":6,\"tipo\":\"Carros\",\"video\":\"https://leilo.cdndp.com.br/v1/arquivo/2026/11/13/1794585219995_8b1d7d25-1336-4624-9cc4-c031699bfe36.mp4\",\"fotosUrls\":[\"https://leilo.cdndp.com.br/v1/arquivo/2026/11/13/1794583806349_92a2e090-2ecd-4d78-a101-e4db944c85eb.jpeg\",\"https://leilo.cdndp.com.br/v1/arquivo/2026/11/13/1794583506726_91cf024b-5a8b-45d0-8c00-2fac2df27fc9.jpeg\",\"https://leilo.cdndp.com.br/v1/arquivo/2026/11/13/1794583504915_9eb043e2-8aea-4289-a802-92cd4cebd937.jpeg\",\"https://leilo.cdndp.com.br/v1/arquivo/2026/11/13/1794583807065_3e19aa53-9a26-4609-b2fb-cdf59190f9bf.jpeg\"],\"fotosSemFundo\":null,\"fotosPlacaTampada\":null,\"giro360CapaSemFundoUrl\":null,\"somenteBuyNowProposta\":false,\"aceitaProposta\":false,\"aceitaOferta\":true,\"transmissaoNaPista\":false,\"dataFim\":\"2026-12-01T12:02:30.000Z\",\"dataAlteracao\":\"2026-11-27T19:10:01.000Z\",\"dataAlteracaoElastic\":\"2026-11-27T19:10:00.000Z\",\"quantidadeFotos\":26,\"blackCar10\":false,\"sorteioFinalAno\":false,\"leilao\":{\"id\":\"44ff3f5e-e839-11f1-bdac-02420a000009\",\"nome\":\"Leilão de Seguradoras - 01/12/26\",\"nomeSemData\":\"Leilão de Seguradoras\",\"data\":\"2026-12-01T12:00:00.000Z\",\"dataPagamento\":\"2026-12-03T12:00:00.000Z\",\"modalidade\":\"Online\",\"transmissaoSubdominio\":\"play\",\"intervaloEntreLotesSegundos\":30,\"pontoCorteParaIncrementoPosLancesSegundos\":60,\"incrementoAp"
+    },
+    {
+      "url": "https://api.leilo.com.br/v1/lote/busca-elastic",
+      "status": 200,
+      "tamanho": 99846,
+      "inicio": "[{\"id\":\"a55ca173-3d11-458f-9786-bc151708e599\",\"tipoDocumento\":\"lote\",\"lelId\":581353,\"conjuntoLelUidPrincipal\":null,\"situacao\":\"LiberadoLeilao\",\"nome\":\"FIAT/BRAVO ESSENCE (4P)\",\"numero\":4,\"posicaoLeilao\":4,\"tipo\":\"Carros\",\"video\":\"\",\"fotosUrls\":[],\"fotosSemFundo\":null,\"fotosPlacaTampada\":null,\"giro360CapaSemFundoUrl\":null,\"somenteBuyNowProposta\":false,\"aceitaProposta\":false,\"aceitaOferta\":true,\"transmissaoNaPista\":false,\"dataFim\":\"2026-11-30T17:01:30.000Z\",\"dataAlteracao\":\"2026-11-27T13:31:00.000Z\",\"dataAlteracaoElastic\":\"2026-11-27T19:35:00.000Z\",\"quantidadeFotos\":0,\"blackCar10\":false,\"sorteioFinalAno\":false,\"leilao\":{\"id\":\"e33d2c0b-e84c-11f1-b3f7-02420a00000a\",\"nome\":\"Leilão de Veículos Sul_Sudeste - 30/11/26\",\"nomeSemData\":\"Leilão de Veículos Sul_Sudeste\",\"data\":\"2026-11-30T17:00:00.000Z\",\"dataPagamento\":\"2026-12-02T17:00:00.000Z\",\"modalidade\":\"Online\",\"transmissaoSubdominio\":\"play\",\"intervaloEntreLotesSegundos\":30,\"pontoCorteParaIncrementoPosLancesSegundos\":60,\"incrementoAposLancesSegundos\":60,\"validarSucata\":true,\"dataPrimeiraPraca\":null,\"dataSegundaPraca\":null,\"tipoId\":26,\"tipoUrl\":\"sul-sudeste\",\"tipoBem\":null,\"situacao\":\"EmLoteamento\"},\"localizacao\":{\"nome\":\"PATIO CURITIBA - PR\",\"cidade\":\"SÃO JOSÉ DOS PINHAIS\",\"estado\":\"PR\"},\"veiculo\":{\"id\":\"cce1053b-d77a-11f1-a00f-0242ac5004e6\",\"veiId\":494734,\"cor\":\"Preta\",\"valorMercado\":31109,\"retomada\":\"-\",\"anoModelo\":2012,\"anoFabricacao\":2012,\"km\":168481,\"kmSituacao\":\"Preenchido\",\"spincar\":null,\"giro360Uid\":null,\"videoDetalheExterno"
+    },
+    {
+      "url": "https://o4511853433651200.ingest.us.sentry.io/api/4512113075355648/envelope/?sentry_version=7&sentry_key=bcda93a815daacef324e4f31ee9f0a74&sentry_client=sentry.javascript.vue%2F10.76.2",
+      "status": 200,
+      "tamanho": 2,
+      "inicio": "{}"
+    },
+    {
+      "url": "https://o4511853433651200.ingest.us.sentry.io/api/4512113075355648/envelope/?sentry_version=7&sentry_key=bcda93a815daacef324e4f31ee9f0a74&sentry_client=sentry.javascript.vue%2F10.76.2",
+      "status": 200,
+      "tamanho": 41,
+      "inicio": "{\"id\":\"35b105ed1310483ead46c6d057823a93\"}"
+    }
+  ],
+  "erro": "",
+  "links_de_lote": [
+    "https://leilo.com.br/cadastro?redirect=/leilao/carros/",
+    "https://leilo.com.br/login?redirect=/leilao/carros/",
+    "https://leilo.com.br/login?redirect=/leilao/carros/",
+    "https://leilo.com.br/leilao/carros/",
+    "https://leilo.com.br/lote/a55ca173-3d11-458f-9786-bc151708e599/?tipo=Carros",
+    "https://leilo.com.br/lote/a0442667-c926-4dd5-8820-aca75a84a0d2/?tipo=Carros",
+    "https://leilo.com.br/lote/f40623d5-414c-4612-aefc-4069cf314dc3/?tipo=Carros",
+    "https://leilo.com.br/lote/cd103872-38ba-4a0d-aea8-943dcc697148/?tipo=Carros",
+    "https://leilo.com.br/lote/c6fd4010-d78c-4cca-b2ee-55673b7a3501/?tipo=Carros",
+    "https://leilo.com.br/lote/77b5fb0b-6332-47fc-ad7f-dfd969da4772/?tipo=Carros",
+    "https://leilo.com.br/lote/70b1144d-bdca-4e2f-b408-c52b1f155d3a/?tipo=Carros",
+    "https://leilo.com.br/lote/9c035608-9d54-47d6-b0ff-b2ba94a48d73/?tipo=Carros",
+    "https://leilo.com.br/lote/2c52fd45-1255-4220-9803-8891841101d4/?tipo=Carros",
+    "https://leilo.com.br/lote/319458e4-467c-4f01-af1f-6287555d2d9e/?tipo=Carros",
+    "https://leilo.com.br/lote/52194582-fc8d-4275-ba04-0f967e89534a/?tipo=Carros"
+  ]
+}

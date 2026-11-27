@@ -1,0 +1,61 @@
+{
+  "url": "https://www.vipleiloes.com.br/",
+  "status": 200,
+  "titulo": "Leilões de veículos e leilões online | Vip Leilões",
+  "chamadas_json": [
+    {
+      "url": "https://www.vipleiloes.com.br/cdn-cgi/speculation",
+      "status": 200,
+      "tamanho": 151,
+      "inicio": "{\"tag\":\"cf-speed-brain\",\"prefetch\":[{\"eagerness\":\"conservative\",\"source\":\"document\",\"where\":{\"and\":[{\"href_matches\":\"/*\",\"relative_to\":\"document\"}]}}]}"
+    },
+    {
+      "url": "https://www.vipleiloes.com.br/cdn-cgi/challenge-platform/h/g/precursor/b9d4778be3d9/0.601798098592427:1795818328:qJqtY44mXC2-jZ6aah8pYr5tDVX2oHWl8YJpiBLqkqc/a614d1cf9e34dc36",
+      "status": 200,
+      "tamanho": 18,
+      "inicio": "{\"i\":60,\"n\":false}"
+    },
+    {
+      "url": "https://wtfismyip.com/json",
+      "status": 200,
+      "tamanho": 324,
+      "inicio": "{\n  \"YourFuckingIPAddress\": \"20.169.53.33\",\n  \"YourFuckingLocation\": \"Phoenix, AZ, United States\",\n  \"YourFuckingHostname\": \"20.169.53.33\",\n  \"YourFuckingISP\": \"Microsoft Corporation\",\n  \"YourFuckingTorExit\": false,\n  \"YourFuckingCity\": \"Phoenix\",\n  \"YourFuckingCountry\": \"United States\",\n  \"YourFuckingCountryCode\": \"US\"\n}\n"
+    },
+    {
+      "url": "https://eastus2-3.in.applicationinsights.azure.com//v2/track",
+      "status": 200,
+      "tamanho": 62,
+      "inicio": "{\"itemsReceived\":2,\"itemsAccepted\":2,\"appId\":null,\"errors\":[]}"
+    },
+    {
+      "url": "https://graph.facebook.com/v19.0/697843241919670/events?access_token=EAA37BZCxMQkUBPhZAxw0I0MCeaPAqZAERYM9XQzZBZCe96FH6zjwyYYy9VwOeGa1zmByszV9DtVDvNMZBRI0kPkRj6hNGqwZC00ZAEl62e7vPesbcM2yN82ZCG3MZAnXItBxvtuBWcRNjDQMPm3ZAxlUR6W8klbsSV1RG0ITEikV1BkqzYG0yOtEprZCySdK1vXIwILB7AZDZD",
+      "status": 200,
+      "tamanho": 74,
+      "inicio": "{\"events_received\":1,\"messages\":[],\"fbtrace_id\":\"AhmYGksDWOvt3gCBPTW5gMb\"}"
+    },
+    {
+      "url": "https://popups.rdstation.com.br/popup/show.json?account_id=789711&uniq=_cqo77wvlz&ref=aHR0cHM6Ly93d3cudmlwbGVpbG9lcy5jb20uYnIv",
+      "status": 200,
+      "tamanho": 13,
+      "inicio": "{\"popups\":[]}"
+    }
+  ],
+  "erro": "",
+  "links_de_lote": [
+    "https://lp.vipleiloes.com.br/quero-vender-veiculos",
+    "https://lp.vipleiloes.com.br/quero-vender-veiculos?_gl=1*15y9u1t*_gcl_aw*R0NMLjE3NzA4MTAxNTQuQ2owS0NRaUE3ckRNQmhDakFSSXNBR0RCdUVCNXZSLTRXUW5MeEthVmF2R20tNWxVdXA5TEE0RDB1RGlaRUZrd05UMnVWZGR0c0R1WHpQUWFBcldTRUFMd193Y0I.*_gcl_au*MTI2NDgyMDcuMTc3MjcwODM4MS4xNTc5NTczNTQ4LjE3NzM0MjcxNDAuMTc3MzQyNzE0NQ..*_ga*MTMwMTEzODkxMi4xNzQ5MjExNTIx*_ga_3LDXHZCT5L*czE3NzQyOTExMjkkbzMyNiRnMSR0MTc3NDI5MTE2MCRqMjkkbDAkaDc1NDIxNzYxNQ..",
+    "https://lp.vipleiloes.com.br/quero-vender-veiculos?_gl=1*15y9u1t*_gcl_aw*R0NMLjE3NzA4MTAxNTQuQ2owS0NRaUE3ckRNQmhDakFSSXNBR0RCdUVCNXZSLTRXUW5MeEthVmF2R20tNWxVdXA5TEE0RDB1RGlaRUZrd05UMnVWZGR0c0R1WHpQUWFBcldTRUFMd193Y0I.*_gcl_au*MTI2NDgyMDcuMTc3MjcwODM4MS4xNTc5NTczNTQ4LjE3NzM0MjcxNDAuMTc3MzQyNzE0NQ..*_ga*MTMwMTEzODkxMi4xNzQ5MjExNTIx*_ga_3LDXHZCT5L*czE3NzQyOTExMjkkbzMyNiRnMSR0MTc3NDI5MTE2MCRqMjkkbDAkaDc1NDIxNzYxNQ..",
+    "https://www.vipleiloes.com.br/evento/detalhes/271126bspa",
+    "https://www.vipleiloes.com.br/evento/detalhes/271126bspa",
+    "https://www.vipleiloes.com.br/evento/detalhes/271126bspa",
+    "https://www.vipleiloes.com.br/evento/detalhes/281126prfscsin",
+    "https://www.vipleiloes.com.br/evento/detalhes/281126prfscsin",
+    "https://www.vipleiloes.com.br/evento/detalhes/281126prfscsin",
+    "https://www.vipleiloes.com.br/evento/detalhes/281126iguatuce",
+    "https://www.vipleiloes.com.br/evento/detalhes/281126iguatuce",
+    "https://www.vipleiloes.com.br/evento/detalhes/281126iguatuce",
+    "https://www.vipleiloes.com.br/evento/detalhes/281126immuamf",
+    "https://www.vipleiloes.com.br/evento/detalhes/281126immuamf",
+    "https://www.vipleiloes.com.br/evento/detalhes/281126immuamf"
+  ]
+}

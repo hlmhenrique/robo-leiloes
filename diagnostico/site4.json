@@ -1,0 +1,21 @@
+{
+  "url": "https://www.melhorleiloes.com.br/buscador",
+  "status": 200,
+  "titulo": "Buscador - Melhor Leiloes",
+  "chamadas_json": [
+    {
+      "url": "https://www.melhorleiloes.com.br/api/buscadorMount?&categoria=&subcategoria=&uf=&cidade=&bairro=&comitente=",
+      "status": 200,
+      "tamanho": 87,
+      "inicio": "{\"categorias\":[],\"subcategorias\":[],\"ufs\":[],\"cidades\":[],\"bairros\":[],\"comitentes\":[]}"
+    },
+    {
+      "url": "https://stats.suporteleiloes.com.br/ping",
+      "status": 200,
+      "tamanho": 218,
+      "inicio": "{\"clientId\":\"melhorleiloes.com.br\",\"userId\":null,\"lastPing\":\"2026-11-27T20:12:41.002Z\",\"ip\":\"20.169.53.33\",\"origin\":\"www.melhorleiloes.com.br\",\"personId\":null,\"personName\":null,\"_id\":\"6b0a0e69ddba099f0f63b7f2\",\"__v\":0}"
+    }
+  ],
+  "erro": "",
+  "links_de_lote": []
+}
