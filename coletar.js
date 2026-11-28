@@ -72,14 +72,53 @@ function cidadeUF(texto) {
   const m = limpar(texto).match(/^(.+?)\s*[-\/]\s*([A-Z]{2})$/);
   return m ? [bonitaCidade(m[1]), m[2]] : [bonitaCidade(texto), ''];
 }
-function categoriaSuperbid(p) {
-  const tipo = (p.productType && p.productType.description) || '';
-  const sub = ((p.subCategory && p.subCategory.description) || '') + ' ' + ((p.subCategory && p.subCategory.category && p.subCategory.category.description) || '');
-  if (/Carros/i.test(tipo)) return /moto|quadric|triciclo|scooter/i.test(sub) ? 'Motos' : 'Carros';
-  if (/Caminh/i.test(tipo)) return 'Caminhões e Ônibus';
-  if (/Im[oó]veis/i.test(tipo)) return 'Imóveis';
-  return limpar(tipo);
+const norm = (s) => limpar(s).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+const RE_PECAS = /\b(pneu|pneus|roda|rodas|peca|pecas|capacete|bateria|escapamento|acessorio|acessorios|autopecas|reboque|semirreboque|carroceria|carrocerias|bascula|implemento rodoviario|impl\. rod)/;
+const RE_QUADRI = /(quadric|triciclo|\butv\b|jet ?ski|lancha|barco|bicicleta|patinete|kart|golf cart)/;
+const RE_MOTO = /(motocicleta|motoneta|ciclomotor|scooter|\bmoto\b|\bmotos\b)/;
+const RE_ELETRO = /(geladeira|refrigerador|freezer|fogao|cooktop|microondas|micro-ondas|lavadora|lava e seca|lava-loucas|maquina de lavar|secadora|ar condicionado|ar-condicionado|televisao|televisor|\btv\b|smart tv|liquidificador|aspirador|ventilador|cafeteira|fritadeira|air fryer|airfryer|forno eletrico|batedeira|ferro de passar|processador de alimentos|purificador|bebedouro|adega|climatizador|eletrodomestic|depurador|coifa|panela eletrica|sanduicheira|espremedor)/;
+const RE_ARTE = /(\bquadro\b|\bquadros\b|pintura|escultura|gravura|aquarela|obra de arte|litografia|serigrafia|\bartes\b|artista plastico|oleo sobre tela|acrilica sobre tela)/;
+const RE_JOIAS = /(joia|joias|relogio|relogios|colar|\banel\b|aneis|brinco|pulseira|alianca|diamante|ouro 18|ouro 750|prata 925|bijuteria|caneta|\bbolsa\b|\bbolsas\b)/;
+const RE_CASA = /(sofa|estofado|colchao|guarda-roupa|guarda roupa|armario|\bmesa\b|\bmesas\b|cadeira|poltrona|\brack\b|cortina|tapete|travesseiro|cabeceira|escrivaninha|comoda|criado-mudo|estante|banqueta|aparador|decoracao|cama box|\bcama\b|berco|buffet|penteadeira|\bbau\b|luminaria|lustre|espelho|vitrine|criado mudo)/;
+const RE_FERR = /(ferramenta|rocadeira|\bsolda\b|soldagem|furadeira|parafusadeira|\bserra (circular|fita|tico|eletrica|de bancada|manual|sabre|marmore|copo)|esmerilhadeira|lixadeira|compressor|martelete|motosserra|politriz|soprador|lavadora de alta|\bgerador\b|plaina|tupia|\btorno\b|betoneira|marreta|chave de impacto|chave inglesa|alicate|multimetro|policorte|cortadora|aparador de grama|aparador de cerca|podador|furadeira de bancada|talhadeira|prensa hidraulica|maquina de solda|inversora)/;
+const RE_AGRO = /(\btrator|\btratores|colheit|plantadeira|adubadora|adubadeira|pulverizador|rocadeira|implemento agricola|implementos agricola|grade aradora|\barado\b|semeadora|ensiladeira|distribuidor de calcario|ordenha|irrigacao|carreta agricola|graneleira|\bsilos?\b|subsolador|escarificador|enxada rotativa|enleirador|fenadora|ceifadeira|colhedora|retroescavadeira agricola|implementos? agricolas?)/;
+
+// Devolve a categoria do site (ou '' se o item não interessa)
+function classificarSuperbid(p) {
+  const tipo = norm(p.productType && p.productType.description);
+  const cat = norm(p.subCategory && p.subCategory.category && p.subCategory.category.description);
+  const sub = norm(p.subCategory && p.subCategory.description);
+  const titulo = norm(p.shortDesc);
+  const cs = cat + ' ' + sub;
+  const T = tipo + ' ' + cs + ' ' + titulo;
+  const inicio = titulo.slice(0, 40);
+
+  if (/imoveis/.test(tipo)) return 'Imóveis';
+  if (/animais|sucata|residuo/.test(tipo)) return '';
+  if (/carros/.test(tipo)) {
+    if (RE_PECAS.test(cs) || /^(uma |um |jogo de |kit de |lote de )?(pneu|pneus|roda|rodas|peca|pecas|capacete|bateria|escapamento)/.test(inicio)) return 'Peças, Reboques e Acessórios';
+    if (RE_QUADRI.test(cs) || RE_QUADRI.test(inicio)) return 'Quadriciclos e Outros Veículos';
+    if (RE_MOTO.test(cs) || /^(uma |um )?(moto|motocicleta|motoneta|ciclomotor|scooter)/.test(inicio)) return 'Motos';
+    return 'Carros';
+  }
+  if (/caminh/.test(tipo)) return RE_PECAS.test(cs) || /^(uma |um |jogo de |kit de |lote de )?(pneu|pneus|roda|rodas|peca|pecas)/.test(inicio) ? 'Peças, Reboques e Acessórios' : 'Caminhões e Ônibus';
+  if (/maquinas pesadas/.test(tipo)) {
+    if (/rocadeira/.test(T) && /(manual|costal|lateral|stihl|husqvarna|gasolina|2 tempos)/.test(T)) return 'Ferramentas';
+    return RE_AGRO.test(T) ? 'Implementos Agrícolas' : '';
+  }
+  if (/joias|bolsas/.test(tipo)) return 'Joias e Relógios';
+  if (/moveis/.test(tipo)) return RE_ELETRO.test(titulo) ? 'Eletrodomésticos' : 'Casa e Decoração';
+  // demais categorias (Tecnologia, Industrial, Outras...): tenta reconhecer pelo conteúdo
+  if (RE_ARTE.test(cs + ' ' + titulo)) return 'Arte';
+  if (RE_ELETRO.test(cs + ' ' + titulo)) return 'Eletrodomésticos';
+  if (RE_JOIAS.test(cs + ' ' + titulo) && !/industrial|maquina/.test(tipo)) return 'Joias e Relógios';
+  if (/rocadeira/.test(T) && /(manual|costal|lateral|stihl|husqvarna)/.test(T)) return 'Ferramentas';
+  if (RE_AGRO.test(cs + ' ' + titulo)) return 'Implementos Agrícolas';
+  if (RE_FERR.test(cs + ' ' + titulo)) return 'Ferramentas';
+  if (RE_CASA.test(cs + ' ' + titulo) && !/industrial/.test(tipo)) return 'Casa e Decoração';
+  return '';
 }
+const VEICULOS = ['Carros', 'Motos', 'Utilitários', 'Caminhões e Ônibus', 'Quadriciclos e Outros Veículos'];
 
 // ---------- LEILO ----------
 const TIPOS_LEILO = { Carros: 'Carros', Motos: 'Motos', Utilitarios: 'Utilitários' };
@@ -115,7 +154,7 @@ async function coletarLeilo(log) {
           site: 'leilo.com.br',
           valor: x.valor && x.valor.minimo ? x.valor.minimo : '',
           fonte: 'Leilo',
-          categoria: TIPOS_LEILO[tipo],
+          categoria: (TIPOS_LEILO[tipo] === 'Motos' && RE_QUADRI.test(norm(x.nome))) ? 'Quadriciclos e Outros Veículos' : TIPOS_LEILO[tipo],
           ano: v.anoModelo || anoDoTitulo(x.nome)
         });
       }
@@ -128,15 +167,17 @@ async function coletarLeilo(log) {
 }
 
 // ---------- SUPERBID ----------
-async function paginarSuperbid(filtro, rotulo, log, itens) {
+async function paginarSuperbid(filtro, rotulo, log, itens, tax, maxPaginas) {
   let total = null;
-  let achou = 0;
-  for (let pagina = 1; pagina <= 150; pagina++) {
-    const url = 'https://offer-query.superbid.net/offers/?filter=' + encodeURIComponent(filtro).replace(/%3A/g, ':') +
-      `&locale=pt_BR&orderBy=endDate:asc&pageNumber=${pagina}&pageSize=100&portalId=[2,15]&requestOrigin=marketplace&searchType=opened&timeZoneId=UTC`;
-    const r = await fetch(url, { headers: { 'User-Agent': UA, Accept: 'application/json' } });
-    if (!r.ok) { log.push(`Superbid ${rotulo} pág ${pagina}: HTTP ${r.status}`); break; }
-    const d = await r.json();
+  for (let pagina = 1; pagina <= maxPaginas; pagina++) {
+    const url = 'https://offer-query.superbid.net/offers/?' + (filtro ? 'filter=' + encodeURIComponent(filtro).replace(/%3A/g, ':') + '&' : '') +
+      `locale=pt_BR&orderBy=endDate:asc&pageNumber=${pagina}&pageSize=100&portalId=[2,15]&requestOrigin=marketplace&searchType=opened&timeZoneId=UTC`;
+    let d;
+    try {
+      const r = await fetch(url, { headers: { 'User-Agent': UA, Accept: 'application/json' } });
+      if (!r.ok) { log.push(`Superbid ${rotulo} pág ${pagina}: HTTP ${r.status}`); break; }
+      d = await r.json();
+    } catch (e) { log.push(`Superbid ${rotulo} pág ${pagina}: erro ${String(e).slice(0, 80)}`); break; }
     if (total === null) { total = d.total; log.push(`Superbid ${rotulo}: total informado ${d.total}`); }
     const ofertas = d.offers || [];
     for (const o of ofertas) {
@@ -144,10 +185,17 @@ async function paginarSuperbid(filtro, rotulo, log, itens) {
       if (st.closed || st.sold || st.removed || st.closedToBids) continue; // lote já encerrado
       if (o.endDateTime && o.endDateTime < Date.now()) continue; // prazo já passou
       const p = o.product || {};
+      const categoria = classificarSuperbid(p);
+      if (tax) {
+        const k = [p.productType && p.productType.description, p.subCategory && p.subCategory.category && p.subCategory.category.description, p.subCategory && p.subCategory.description].join(' | ');
+        tax[k] = tax[k] || { n: 0, cat: categoria || '(descartado)', ex: limpar(p.shortDesc).slice(0, 50) };
+        tax[k].n++;
+      }
+      if (!categoria) continue;
       const loc = p.location || {};
       const [cidade, uf] = cidadeUF(loc.city);
-      const categoria = categoriaSuperbid(p);
-      const [marca, modelo] = categoria === 'Imóveis' ? ['', ''] : marcaModeloDoTitulo(p.shortDesc);
+      const veiculo = VEICULOS.includes(categoria);
+      const [marca, modelo] = veiculo ? marcaModeloDoTitulo(p.shortDesc) : ['', ''];
       itens.push({
         marca, modelo, estado: uf, cidade,
         data: String(o.endDate || '').slice(0, 10),
@@ -158,22 +206,27 @@ async function paginarSuperbid(filtro, rotulo, log, itens) {
         valor: o.price || '',
         fonte: 'Superbid',
         categoria,
-        ano: categoria === 'Imóveis' ? '' : anoDoTitulo(p.shortDesc)
+        ano: veiculo ? anoDoTitulo(p.shortDesc) : ''
       });
-      achou++;
     }
     if (ofertas.length < 100) break;
-    if (pagina === 150) log.push(`Superbid ${rotulo}: parou na página 150 (limite)`);
-    await dormir(300);
+    if (pagina === maxPaginas) log.push(`Superbid ${rotulo}: parou na página ${maxPaginas} (limite)`);
+    await dormir(200);
   }
   return total;
 }
 async function coletarSuperbid(log) {
   const itens = [];
-  await paginarSuperbid('product.productType.description:carros-motos', 'carros-motos', log, itens);
-  await paginarSuperbid('product.productType.description:caminhoes-onibus', 'caminhoes-onibus', log, itens);
-  let t = await paginarSuperbid('product.productType.description:imoveis', 'imoveis', log, itens);
-  if (!t) await paginarSuperbid('product.productType.id:13', 'imoveis (por id)', log, itens);
+  const tax = {};
+  // 1) todas as categorias de uma vez (a classificação separa o que interessa)
+  await paginarSuperbid('', 'todas as categorias', log, itens, tax, 300);
+  // 2) categorias já verificadas, para garantir que nada fique de fora
+  await paginarSuperbid('product.productType.description:carros-motos', 'carros-motos', log, itens, null, 150);
+  await paginarSuperbid('product.productType.description:caminhoes-onibus', 'caminhoes-onibus', log, itens, null, 150);
+  await paginarSuperbid('product.productType.description:imoveis', 'imoveis', log, itens, null, 150);
+  const linhas = Object.entries(tax).sort((a, b) => b[1].n - a[1].n).map(([k, v]) => `${v.n}\t${k}\t=> ${v.cat}\t(ex.: ${v.ex})`);
+  fs.mkdirSync('dados', { recursive: true });
+  fs.writeFileSync('dados/taxonomia.txt', 'itens\ttipo | categoria | subcategoria\t=> nossa categoria\n' + linhas.join('\n'));
   log.push(`Superbid: ${itens.length} itens`);
   return itens;
 }
@@ -201,4 +254,4 @@ async function principal() {
   console.log(log.join('\n'), '\nTotal', todos.length, porCat);
 }
 if (require.main === module) principal();
-module.exports = { coletarLeilo, coletarSuperbid, marcaModeloDoTitulo, anoDoTitulo, csv };
+module.exports = { coletarLeilo, coletarSuperbid, marcaModeloDoTitulo, anoDoTitulo, classificarSuperbid, csv };
