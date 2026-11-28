@@ -1,6 +1,8 @@
-Atualizado em 2026-11-28T08:50:49.169Z
-Total: 4077
-Leilo: 540 itens
-Superbid carros-motos: total informado 2512
-Superbid caminhoes-onibus: total informado 1042
-Superbid: 3537 itens
+Atualizado em 2026-11-28T20:53:53.215Z
+Total: 5346
+Por categoria: {"Carros":1706,"Motos":1229,"Utilitários":108,"Caminhões e Ônibus":1046,"Imóveis":1257}
+Leilo: 546 itens
+Superbid carros-motos: total informado 2513
+Superbid caminhoes-onibus: total informado 1047
+Superbid imoveis: total informado 1265
+Superbid: 4800 itens
