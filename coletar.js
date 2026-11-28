@@ -167,20 +167,23 @@ async function coletarLeilo(log) {
 }
 
 // ---------- SUPERBID ----------
-async function paginarSuperbid(filtro, rotulo, log, itens, tax, maxPaginas) {
+async function paginarSuperbid(filtro, rotulo, log, itens, tax, maxPaginas, opc) {
+  opc = opc || {};
+  const ordem = opc.ordem || 'endDate:asc';
   let total = null;
   for (let pagina = 1; pagina <= maxPaginas; pagina++) {
     const url = 'https://offer-query.superbid.net/offers/?' + (filtro ? 'filter=' + encodeURIComponent(filtro).replace(/%3A/g, ':') + '&' : '') +
-      `locale=pt_BR&orderBy=endDate:asc&pageNumber=${pagina}&pageSize=100&portalId=[2,15]&requestOrigin=marketplace&searchType=opened&timeZoneId=UTC`;
+      `locale=pt_BR&orderBy=${ordem}&pageNumber=${pagina}&pageSize=100&portalId=[2,15]&requestOrigin=marketplace&searchType=opened&timeZoneId=UTC`;
     let d;
     try {
       const r = await fetch(url, { headers: { 'User-Agent': UA, Accept: 'application/json' } });
-      if (!r.ok) { log.push(`Superbid ${rotulo} pág ${pagina}: HTTP ${r.status}`); break; }
+      if (!r.ok) { if (!(opc.quieto && pagina > 1)) log.push(`Superbid ${rotulo} pág ${pagina}: HTTP ${r.status}`); break; }
       d = await r.json();
     } catch (e) { log.push(`Superbid ${rotulo} pág ${pagina}: erro ${String(e).slice(0, 80)}`); break; }
-    if (total === null) { total = d.total; log.push(`Superbid ${rotulo}: total informado ${d.total}`); }
+    if (total === null) { total = d.total; if (!opc.quieto) log.push(`Superbid ${rotulo}: total informado ${d.total}`); if (opc.quieto && d.total > 9900) log.push(`Superbid ${rotulo}: ${d.total} itens (acima do limite de 10 mil)`); }
     const ofertas = d.offers || [];
     for (const o of ofertas) {
+      if (opc.lojas && o.store && o.store.id) opc.lojas.set(o.store.id, o.store.name || '');
       const st = o.offerStatus || {};
       if (st.closed || st.sold || st.removed || st.closedToBids) continue; // lote já encerrado
       if (o.endDateTime && o.endDateTime < Date.now()) continue; // prazo já passou
@@ -210,7 +213,7 @@ async function paginarSuperbid(filtro, rotulo, log, itens, tax, maxPaginas) {
       });
     }
     if (ofertas.length < 100) break;
-    if (pagina === maxPaginas) log.push(`Superbid ${rotulo}: parou na página ${maxPaginas} (limite)`);
+    if (pagina === maxPaginas && !opc.quieto) log.push(`Superbid ${rotulo}: parou na página ${maxPaginas} (limite)`);
     await dormir(200);
   }
   return total;
@@ -218,16 +221,23 @@ async function paginarSuperbid(filtro, rotulo, log, itens, tax, maxPaginas) {
 async function coletarSuperbid(log) {
   const itens = [];
   const tax = {};
-  // 1) todas as categorias de uma vez (a classificação separa o que interessa)
-  await paginarSuperbid('', 'todas as categorias', log, itens, tax, 300);
-  // 2) categorias já verificadas, para garantir que nada fique de fora
-  await paginarSuperbid('product.productType.description:carros-motos', 'carros-motos', log, itens, null, 150);
-  await paginarSuperbid('product.productType.description:caminhoes-onibus', 'caminhoes-onibus', log, itens, null, 150);
-  await paginarSuperbid('product.productType.description:imoveis', 'imoveis', log, itens, null, 150);
+  const lojas = new Map();
+  // 1) as 10 mil ofertas que terminam primeiro e as 10 mil que terminam por último (limite do Superbid por busca)
+  await paginarSuperbid('', 'todas (mais próximas)', log, itens, tax, 100, { lojas, ordem: 'endDate:asc' });
+  await paginarSuperbid('', 'todas (mais distantes)', log, itens, null, 100, { lojas, ordem: 'endDate:desc' });
+  // 2) categorias já verificadas
+  await paginarSuperbid('product.productType.description:carros-motos', 'carros-motos', log, itens, null, 100, { lojas });
+  await paginarSuperbid('product.productType.description:caminhoes-onibus', 'caminhoes-onibus', log, itens, null, 100, { lojas });
+  await paginarSuperbid('product.productType.description:imoveis', 'imoveis', log, itens, null, 100, { lojas });
+  // 3) loja por loja, para não perder nada do que passou do limite
+  log.push(`Superbid: ${lojas.size} lojas encontradas`);
+  for (const [id] of Array.from(lojas.entries())) {
+    await paginarSuperbid('stores.id:' + id, 'loja ' + id, log, itens, null, 100, { quieto: true });
+  }
   const linhas = Object.entries(tax).sort((a, b) => b[1].n - a[1].n).map(([k, v]) => `${v.n}\t${k}\t=> ${v.cat}\t(ex.: ${v.ex})`);
   fs.mkdirSync('dados', { recursive: true });
   fs.writeFileSync('dados/taxonomia.txt', 'itens\ttipo | categoria | subcategoria\t=> nossa categoria\n' + linhas.join('\n'));
-  log.push(`Superbid: ${itens.length} itens`);
+  log.push(`Superbid: ${itens.length} itens (com repetições, que são removidas depois)`);
   return itens;
 }
 
