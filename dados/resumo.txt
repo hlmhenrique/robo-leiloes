@@ -1,8 +1,9 @@
-Atualizado em 2026-11-29T16:53:00.969Z
-Total: 8849
-Por categoria: {"Carros":1137,"Motos":433,"Utilitários":108,"Caminhões e Ônibus":591,"Imóveis":1259,"Implementos Agrícolas":1089,"Sucatas de Veículos":1315,"Quadriciclos e Outros Veículos":20,"Peças, Reboques e Acessórios":473,"Ferramentas":873,"Informática":722,"Casa e Decoração":504,"Joias e Relógios":184,"Eletrodomésticos":118,"Arte":23}
+Atualizado em 2026-11-29T17:03:45.483Z
+Total: 8986
+Por categoria: {"Carros":1137,"Motos":433,"Utilitários":108,"Sucatas de Veículos":1354,"Caminhões e Ônibus":689,"Imóveis":1259,"Implementos Agrícolas":1089,"Quadriciclos e Outros Veículos":20,"Peças, Reboques e Acessórios":473,"Ferramentas":873,"Informática":722,"Casa e Decoração":504,"Joias e Relógios":184,"Eletrodomésticos":118,"Arte":23}
+Por tipo de leilão: {"Recuperado de financiamento":1049,"Sinistrado - Monta não informada":151,"Extrajudicial / Empresas":3712,"Sinistrado - Sucata":1321,"Público / Administrativo (prefeituras)":765,"Judicial":861,"Venda direta":874,"Sinistrado - Grande monta":1,"Órgãos públicos (Detran, Junta Comercial…)":242,"Sinistrado - Média monta":7,"Sinistrado - Pequena monta":3}
 Período: sem limite de data
-Leilo: 546 itens
+Leilo: 683 itens
 Superbid todas: total informado 23965
 Superbid todas: parou na página 100 (limite)
 Superbid todas (mais distantes): total informado 23965
