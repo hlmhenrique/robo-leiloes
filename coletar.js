@@ -98,6 +98,8 @@ function classificarSuperbid(p) {
 
   if (/imoveis/.test(tipo)) return 'Imóveis';
   if (/animais|sucatas|residuo/.test(tipo)) return '';
+  // itens de almoxarifado industrial ("ANEL;VEDACAO;BOP ... CÓDIGO 30190180") não interessam
+  if (!/carros|caminh/.test(tipo) && (/\bcodigo:? ?\d{6,}/.test(titulo) || (titulo.match(/;/g) || []).length >= 2)) return '';
   const PARTE_NO_INICIO = /^(\d+ |uma |um |jogo de |kit de |lote de )?(pneu|pneus|roda|rodas|peca|pecas|capacete|bateria|escapamento|cambio|cabine|eixo|chicote)/;
   if (/carros/.test(tipo)) {
     if (RE_PECAS.test(cs) || PARTE_NO_INICIO.test(inicio)) return 'Peças, Reboques e Acessórios';
