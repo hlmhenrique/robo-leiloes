@@ -5,14 +5,14 @@ const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/
 const dormir = (ms) => new Promise((r) => setTimeout(r, ms));
 
 // ---------- MARCAS E MODELOS ----------
-const MARCAS = ['Mercedes-Benz', 'Mercedes Benz', 'Land Rover', 'Alfa Romeo', 'Royal Enfield', 'Harley Davidson', 'Harley-Davidson', 'Caoa Chery', 'Caoa-Chery', 'Rolls-Royce', 'Chevrolet', 'Volkswagen', 'Mitsubishi', 'Mercedes', 'Peugeot', 'Citroën', 'Citroen', 'Hyundai', 'Renault', 'Renalt', 'Renaut', 'Kawasaki', 'Triumph', 'Harley', 'Shineray', 'Jincheng', 'Haojian', 'Kasinski', 'Sundown', 'Avelloz', 'Ssangyong', 'Maserati', 'Chrysler', 'Porsche', 'Jaguar', 'Toyota', 'Suzuki', 'Yamaha', 'Nissan', 'Subaru', 'Troller', 'Agrale', 'Iveco', 'Scania', 'Volvo', 'Honda', 'Fiat', 'Ford', 'Jeep', 'Audi', 'Dafra', 'Lexus', 'Chery', 'Caoa', 'Lifan', 'Dodge', 'Mazda', 'Tesla', 'Ducati', 'Aprilia', 'Piaggio', 'Vespa', 'Effa', 'Mini', 'BMW', 'BYD', 'JAC', 'GWM', 'Kia', 'Ram', 'GM', 'VW', 'DAF', 'MAN', 'Volks'];
-const ALIAS = { gm: 'Chevrolet', vw: 'Volkswagen', volks: 'Volkswagen', mercedes: 'Mercedes-Benz', 'mercedes benz': 'Mercedes-Benz', 'caoa-chery': 'Caoa Chery', 'caoa chery': 'Caoa Chery', chery: 'Caoa Chery', caoa: 'Caoa Chery', renalt: 'Renault', renaut: 'Renault', harley: 'Harley-Davidson', 'harley davidson': 'Harley-Davidson', citroen: 'Citroën', kia: 'Kia', bmw: 'BMW', byd: 'BYD', jac: 'JAC', gwm: 'GWM', daf: 'DAF', man: 'MAN' };
+const MARCAS = ['M.Benz', 'M. Benz', 'MBenz', 'Volkswagem', 'Volksbus', 'Marcopolo', 'Bajaj', 'Kymco', 'MMC', 'Mercedes-Benz', 'Mercedes Benz', 'Land Rover', 'Alfa Romeo', 'Royal Enfield', 'Harley Davidson', 'Harley-Davidson', 'Caoa Chery', 'Caoa-Chery', 'Rolls-Royce', 'Chevrolet', 'Volkswagen', 'Mitsubishi', 'Mercedes', 'Peugeot', 'Citroën', 'Citroen', 'Hyundai', 'Renault', 'Renalt', 'Renaut', 'Kawasaki', 'Triumph', 'Harley', 'Shineray', 'Jincheng', 'Haojian', 'Kasinski', 'Sundown', 'Avelloz', 'Ssangyong', 'Maserati', 'Chrysler', 'Porsche', 'Jaguar', 'Toyota', 'Suzuki', 'Yamaha', 'Nissan', 'Subaru', 'Troller', 'Agrale', 'Iveco', 'Scania', 'Volvo', 'Honda', 'Fiat', 'Ford', 'Jeep', 'Audi', 'Dafra', 'Lexus', 'Chery', 'Caoa', 'Lifan', 'Dodge', 'Mazda', 'Tesla', 'Ducati', 'Aprilia', 'Piaggio', 'Vespa', 'Effa', 'Mini', 'BMW', 'BYD', 'JAC', 'GWM', 'Kia', 'Ram', 'GM', 'VW', 'DAF', 'MAN', 'Volks', 'Caio'];
+const ALIAS = { 'm.benz': 'Mercedes-Benz', 'm. benz': 'Mercedes-Benz', mbenz: 'Mercedes-Benz', volkswagem: 'Volkswagen', volksbus: 'Volkswagen', mmc: 'Mitsubishi', gm: 'Chevrolet', vw: 'Volkswagen', volks: 'Volkswagen', mercedes: 'Mercedes-Benz', 'mercedes benz': 'Mercedes-Benz', 'caoa-chery': 'Caoa Chery', 'caoa chery': 'Caoa Chery', chery: 'Caoa Chery', caoa: 'Caoa Chery', renalt: 'Renault', renaut: 'Renault', harley: 'Harley-Davidson', 'harley davidson': 'Harley-Davidson', citroen: 'Citroën', kia: 'Kia', bmw: 'BMW', byd: 'BYD', jac: 'JAC', gwm: 'GWM', daf: 'DAF', man: 'MAN' };
 const MODELOS_POR_MARCA = {
   Volkswagen: ['gol', 'voyage', 'fox', 'polo', 'saveiro', 'parati', 'santana', 'kombi', 'golf', 'jetta', 'amarok', 'virtus', 'nivus', 'tcross', 't-cross', 'tiguan', 'passat', 'fusca', 'crossfox', 'spacefox', 'quantum', 'brasilia', 'taos', 'delivery', 'constellation'],
   Fiat: ['uno', 'palio', 'siena', 'strada', 'mobi', 'argo', 'toro', 'fiorino', 'doblo', 'punto', 'bravo', 'idea', 'linea', 'cronos', 'weekend', 'stilo', 'tempra', 'elba', 'fastback', 'pulse', 'ducato', 'freemont'],
   Chevrolet: ['onix', 'prisma', 'celta', 'corsa', 'classic', 'astra', 'vectra', 'cobalt', 'spin', 's10', 'tracker', 'montana', 'agile', 'meriva', 'zafira', 'kadett', 'opala', 'chevette', 'camaro', 'cruze', 'equinox', 'captiva', 'blazer', 'silverado', 'trailblazer', 'sonic', 'omega'],
   Ford: ['fiesta', 'ka', 'focus', 'fusion', 'ecosport', 'ranger', 'courier', 'escort', 'verona', 'belina', 'edge', 'territory', 'maverick', 'f-250', 'f250', 'cargo', 'transit', 'mustang'],
-  Honda: ['civic', 'hrv', 'hr-v', 'crv', 'cr-v', 'accord', 'wrv', 'wr-v', 'cg', 'biz', 'bros', 'nxr', 'xre', 'pcx', 'cb', 'titan', 'xr', 'cbr', 'cbx', 'lead', 'elite', 'sh', 'nc'],
+  Honda: ['pop', 'civic', 'hrv', 'hr-v', 'crv', 'cr-v', 'accord', 'wrv', 'wr-v', 'cg', 'biz', 'bros', 'nxr', 'xre', 'pcx', 'cb', 'titan', 'xr', 'cbr', 'cbx', 'lead', 'elite', 'sh', 'nc'],
   Toyota: ['hilux', 'corolla', 'etios', 'yaris', 'sw4', 'camry', 'rav4', 'bandeirante', 'prius'],
   Renault: ['sandero', 'logan', 'duster', 'kwid', 'clio', 'megane', 'captur', 'fluence', 'master', 'symbol', 'oroch', 'kangoo', 'scenic'],
   Hyundai: ['hb20', 'hb20s', 'creta', 'tucson', 'ix35', 'i30', 'azera', 'santa', 'hr', 'veloster', 'elantra'],
@@ -21,6 +21,8 @@ const MODELOS_POR_MARCA = {
   Citroën: ['c3', 'c4', 'c5', 'xsara', 'aircross', 'jumper', 'berlingo'],
   Jeep: ['renegade', 'compass', 'commander', 'wrangler', 'cherokee'],
   Yamaha: ['factor', 'fazer', 'ybr', 'xtz', 'lander', 'nmax', 'crypton', 'mt-03', 'mt-07', 'mt-09', 'tenere', 'xj6', 'fz25', 'fluo', 'neo'],
+  'Mercedes-Benz': ['sprinter', 'atron', 'axor', 'actros', 'accelo', 'atego', 'classe', 'vito'],
+  Marcopolo: ['volare', 'paradiso', 'viaggio', 'torino'],
   Suzuki: ['intruder', 'gsx', 'burgman', 'yes', 'hayabusa', 'bandit', 'vstrom', 'v-strom']
 };
 const MODELO_PARA_MARCA = {};
@@ -42,15 +44,23 @@ function bonitoModelo(m) {
   return /[\d\-]/.test(t) ? t.toUpperCase() : t[0].toUpperCase() + t.slice(1).toLowerCase();
 }
 function marcaModeloDoTitulo(titulo) {
-  const t = limpar(titulo);
+  const t = limpar(titulo).replace(/\b(marca\s*\/\s*modelo|marca|modelo)\s*:?\s*/gi, '');
   for (const m of MARCAS) {
-    const re = new RegExp('(?:^|[\\s/\\-\\\\])' + m.replace(/[-]/g, '\\-') + '(?:\\s*[/\\-\\\\]\\s*|\\s+)([A-Za-z0-9\\-\\.]+)', 'i');
+    const re = new RegExp('(?:^|[\\s/\\-\\\\])' + m.replace(/[.*+?^${}()|[\]\\\-]/g, '\\$&') + '(?:\\s*[/\\-\\\\]\\s*|\\s+)([A-Za-z0-9\\-\\.]+)', 'i');
     const x = t.match(re);
     if (x) return [bonitoMarca(m), bonitoModelo(x[1])];
   }
+  // marca no fim do título (ex.: "CG150 FAN ESDI - HONDA, 2011")
+  for (const m of MARCAS) {
+    if (m.length <= 4 || /^mini$/i.test(m)) continue;
+    if (new RegExp('(?:^|[\\s/\\-])' + m.replace(/[.*+?^${}()|[\]\\\-]/g, '\\$&') + '(?=[\\s,;.)]|$)', 'i').test(t)) return [bonitoMarca(m), bonitoModelo(t.split(/[\s,]+/)[0])];
+  }
   // sem marca no título: tenta reconhecer pelo modelo (ex.: "GOL CL" -> Volkswagen)
   const palavras = t.toLowerCase().replace(/[^a-z0-9\- ]/g, ' ').split(/\s+/).filter(Boolean).slice(0, 8);
-  for (const w of palavras) if (MODELO_PARA_MARCA[w]) return [MODELO_PARA_MARCA[w], bonitoModelo(w)];
+  for (const w of palavras) {
+    const k = MODELO_PARA_MARCA[w] ? w : w.replace(/\d+[a-z]*$/, '');
+    if (k && MODELO_PARA_MARCA[k]) return [MODELO_PARA_MARCA[k], bonitoModelo(w)];
+  }
   return ['', ''];
 }
 function anoDoTitulo(titulo) {
@@ -77,7 +87,10 @@ const RE_PECAS = /\b(pneu|pneus|roda|rodas|peca|pecas|capacete|bateria|escapamen
 const RE_QUADRI = /(quadric|triciclo|\butv\b|jet ?ski|lancha|barco|bicicleta|patinete|kart|golf cart)/;
 const RE_MOTO = /(motocicleta|motoneta|ciclomotor|scooter|\bmoto\b|\bmotos\b)/;
 const RE_ELETRO = /(geladeira|refrigerador|freezer|fogao|cooktop|microondas|micro-ondas|lavadora|lava e seca|lava-loucas|maquina de lavar|secadora|ar condicionado|ar-condicionado|televisao|televisor|\btv\b|smart tv|liquidificador|aspirador|ventilador|cafeteira|fritadeira|air fryer|airfryer|forno eletrico|batedeira|ferro de passar|processador de alimentos|purificador|bebedouro|adega|climatizador|eletrodomestic|depurador|coifa|panela eletrica|sanduicheira|espremedor)/;
-const RE_ARTE = /(\bquadro\b|\bquadros\b|pintura|escultura|gravura|aquarela|obra de arte|litografia|serigrafia|\bartes\b|artista plastico|oleo sobre tela|acrilica sobre tela)/;
+const RE_NAO_ELETRO = /(alta pressao|industrial|rotor|mangueira|\bpiso\b|expositor|camara|exaustor|purificador de ar jd|pecas|sucata)/;
+const RE_NAO_ARTE = /(eletric|pneumatic|distribuicao|empilhadeira|cabine|robo|tinta|eletrostatica|selador|esteira|calcado|maquina)/;
+const RE_INFO = /(notebook|laptop|computador|desktop|\bservidor|servidores|data center|datacenter|monitor|impressora|\bswitch\b|roteador|\bnobreak|no-break|tablet|smartphone|celular|\bhd\b|\bssd\b|firewall|storage|teclado|projetor)/;
+const RE_ARTE = /(antiguidade|antiquario|colecionismo|colecionavel|numismat|filatel|\bquadro\b|\bquadros\b|pintura|escultura|gravura|aquarela|obra de arte|litografia|serigrafia|\bartes\b|artista plastico|oleo sobre tela|acrilica sobre tela)/;
 const RE_JOIAS = /(joia|joias|relogio|relogios|colar|\banel\b|aneis|brinco|pulseira|alianca|diamante|ouro 18|ouro 750|prata 925|bijuteria|caneta|\bbolsa\b|\bbolsas\b)/;
 const RE_CASA = /(sofa|estofado|colchao|guarda-roupa|guarda roupa|armario|\bmesa\b|\bmesas\b|cadeira|poltrona|\brack\b|cortina|tapete|travesseiro|cabeceira|escrivaninha|comoda|criado-mudo|estante|banqueta|aparador|decoracao|cama box|\bcama\b|berco|buffet|penteadeira|\bbau\b|luminaria|lustre|espelho|vitrine|criado mudo)/;
 const RE_FERR = /(ferramenta|rocadeira|\bsolda\b|soldagem|furadeira|parafusadeira|\bserra (circular|fita|tico|eletrica|de bancada|manual|sabre|marmore|copo)|esmerilhadeira|lixadeira|compressor|martelete|motosserra|politriz|soprador|lavadora de alta|\bgerador\b|plaina|tupia|\btorno\b|betoneira|marreta|chave de impacto|chave inglesa|alicate|multimetro|policorte|cortadora|aparador de grama|aparador de cerca|podador|furadeira de bancada|talhadeira|prensa hidraulica|maquina de solda|inversora)/;
@@ -94,32 +107,48 @@ function classificarSuperbid(p) {
   const inicio = titulo.slice(0, 40);
 
   if (/imoveis/.test(tipo)) return 'Imóveis';
-  if (/animais|sucata|residuo/.test(tipo)) return '';
+  if (/animais|sucatas|residuo/.test(tipo)) return '';
+  // itens de almoxarifado industrial ("ANEL;VEDACAO;BOP ... CÓDIGO 30190180") não interessam
+  if (!/carros|caminh/.test(tipo) && (/\bcodigo:? ?\d{6,}/.test(titulo) || (titulo.match(/;/g) || []).length >= 2)) return '';
+  const PARTE_NO_INICIO = /^(\d+ |uma |um |jogo de |kit de |lote de )?(pneu|pneus|roda|rodas|peca|pecas|capacete|bateria|escapamento|cambio|cabine|eixo|chicote)/;
   if (/carros/.test(tipo)) {
-    if (RE_PECAS.test(cs) || /^(uma |um |jogo de |kit de |lote de )?(pneu|pneus|roda|rodas|peca|pecas|capacete|bateria|escapamento)/.test(inicio)) return 'Peças, Reboques e Acessórios';
+    if (/cota de consorcio/.test(titulo)) return '';
+    if (RE_PECAS.test(cs) || PARTE_NO_INICIO.test(inicio)) return 'Peças, Reboques e Acessórios';
     if (RE_QUADRI.test(cs) || RE_QUADRI.test(inicio)) return 'Quadriciclos e Outros Veículos';
+    if (/sucata/.test(sub) || /\bsucata\b/.test(titulo)) return 'Sucatas de Veículos';
     if (RE_MOTO.test(cs) || /^(uma |um )?(moto|motocicleta|motoneta|ciclomotor|scooter)/.test(inicio)) return 'Motos';
     return 'Carros';
   }
-  if (/caminh/.test(tipo)) return RE_PECAS.test(cs) || /^(uma |um |jogo de |kit de |lote de )?(pneu|pneus|roda|rodas|peca|pecas)/.test(inicio) ? 'Peças, Reboques e Acessórios' : 'Caminhões e Ônibus';
+  if (/caminh/.test(tipo)) {
+    if (/partes e pecas|impl\. rod|carrocerias/.test(cat) || /pecas|sucata de pneus/.test(sub) || PARTE_NO_INICIO.test(inicio) || /^(\d+ )?(semirreboque|semi-reboque|reboque|carreta)\b/.test(inicio) && !/caminhao|cavalo/.test(inicio)) return 'Peças, Reboques e Acessórios';
+    if (/sucata/.test(sub) || /\bsucata\b/.test(titulo)) return 'Sucatas de Veículos';
+    return 'Caminhões e Ônibus';
+  }
   if (/maquinas pesadas/.test(tipo)) {
     if (/rocadeira/.test(T) && /(manual|costal|lateral|stihl|husqvarna|gasolina|2 tempos)/.test(T)) return 'Ferramentas';
     return RE_AGRO.test(T) ? 'Implementos Agrícolas' : '';
   }
   if (/joias|bolsas/.test(tipo)) return 'Joias e Relógios';
-  if (/moveis/.test(tipo)) return RE_ELETRO.test(titulo) ? 'Eletrodomésticos' : 'Casa e Decoração';
-  // demais categorias (Tecnologia, Industrial, Outras...): tenta reconhecer pelo conteúdo
-  if (RE_ARTE.test(cs + ' ' + titulo)) return 'Arte';
-  if (RE_ELETRO.test(cs + ' ' + titulo)) return 'Eletrodomésticos';
-  if (RE_JOIAS.test(cs + ' ' + titulo) && !/industrial|maquina/.test(tipo)) return 'Joias e Relógios';
+  if (/^artes/.test(tipo)) return 'Arte';
+  if (/tecnologia/.test(tipo)) return 'Informática';
+  if (/eletrodomesticos/.test(tipo)) return /beleza|cosmetic/.test(sub + titulo) ? '' : 'Eletrodomésticos';
+  if (/moveis/.test(tipo)) return RE_ELETRO.test(titulo) && !RE_NAO_ELETRO.test(titulo) ? 'Eletrodomésticos' : 'Casa e Decoração';
+  // demais categorias: só reconhece pelo conteúdo quando NÃO é material industrial / peça / logística
+  const generico = !/industrial|partes e pecas|movimentacao|tecnologia|materiais/.test(tipo);
+  const CS = cs + ' ' + titulo;
+  if (generico && RE_ARTE.test(CS) && !RE_NAO_ARTE.test(CS)) return 'Arte';
+  if (generico && RE_INFO.test(CS)) return 'Informática';
+  if (generico && RE_ELETRO.test(CS) && !RE_NAO_ELETRO.test(CS)) return 'Eletrodomésticos';
+  if (generico && RE_JOIAS.test(CS)) return 'Joias e Relógios';
   if (/rocadeira/.test(T) && /(manual|costal|lateral|stihl|husqvarna)/.test(T)) return 'Ferramentas';
-  if (RE_AGRO.test(cs + ' ' + titulo)) return 'Implementos Agrícolas';
-  if (RE_FERR.test(cs + ' ' + titulo)) return 'Ferramentas';
-  if (RE_CASA.test(cs + ' ' + titulo) && !/industrial/.test(tipo)) return 'Casa e Decoração';
+  if (RE_AGRO.test(CS)) return 'Implementos Agrícolas';
+  if (RE_FERR.test(CS)) return 'Ferramentas';
+  if (generico && RE_CASA.test(CS)) return 'Casa e Decoração';
   return '';
 }
-const VEICULOS = ['Carros', 'Motos', 'Utilitários', 'Caminhões e Ônibus', 'Quadriciclos e Outros Veículos'];
+const VEICULOS = ['Carros', 'Motos', 'Utilitários', 'Caminhões e Ônibus', 'Quadriciclos e Outros Veículos', 'Sucatas de Veículos'];
 
+const MARCAS_CONHECIDAS = new Set(MARCAS.map((m) => bonitoMarca(m)));
 // ---------- LEILO ----------
 const TIPOS_LEILO = { Carros: 'Carros', Motos: 'Motos', Utilitarios: 'Utilitários' };
 async function coletarLeilo(log) {
@@ -144,7 +173,10 @@ async function coletarLeilo(log) {
         const v = x.veiculo || {};
         const loc = x.localizacao || {};
         let [marca, modelo] = [bonitoMarca(v.infocarMarca), bonitoModelo(String(v.infocarModelo || '').split(' ')[0])];
-        if (!marca) [marca, modelo] = marcaModeloDoTitulo(x.nome);
+        if (!marca || !MARCAS_CONHECIDAS.has(marca)) {
+          [marca, modelo] = marcaModeloDoTitulo(limpar(v.infocarMarca) + ' ' + limpar(v.infocarModelo));
+          if (!marca) [marca, modelo] = marcaModeloDoTitulo(x.nome);
+        }
         itens.push({
           marca, modelo, estado: loc.estado || '', cidade: bonitaCidade(loc.cidade),
           data: String(x.dataFim || '').slice(0, 10),
@@ -232,7 +264,8 @@ async function coletarSuperbid(log) {
   // 3) loja por loja, para não perder nada do que passou do limite
   log.push(`Superbid: ${lojas.size} lojas encontradas`);
   for (const [id] of Array.from(lojas.entries())) {
-    await paginarSuperbid('stores.id:' + id, 'loja ' + id, log, itens, null, 100, { quieto: true });
+    const tot = await paginarSuperbid('stores.id:' + id, 'loja ' + id, log, itens, null, 100, { quieto: true });
+    if (tot > 9900) await paginarSuperbid('stores.id:' + id, 'loja ' + id + ' (ordem inversa)', log, itens, null, 100, { quieto: true, ordem: 'endDate:desc' });
   }
   const linhas = Object.entries(tax).sort((a, b) => b[1].n - a[1].n).map(([k, v]) => `${v.n}\t${k}\t=> ${v.cat}\t(ex.: ${v.ex})`);
   fs.mkdirSync('dados', { recursive: true });
