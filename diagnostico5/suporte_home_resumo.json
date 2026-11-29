@@ -1,0 +1,23 @@
+{
+  "nome": "suporte_home",
+  "url": "https://melhorleiloes.com.br/",
+  "chamadas": [
+    {
+      "metodo": "GET",
+      "url": "https://melhorleiloes.com.br/build/images/i-arrowFilter.d4edfb8a.svg",
+      "pedido": "",
+      "status": 200,
+      "tamanho": 404,
+      "arquivo": "suporte_home_resp1.json"
+    },
+    {
+      "metodo": "GET",
+      "url": "https://ipwho.is/",
+      "pedido": "",
+      "status": 200,
+      "tamanho": 693,
+      "arquivo": "suporte_home_resp2.json"
+    }
+  ],
+  "erro": ""
+}

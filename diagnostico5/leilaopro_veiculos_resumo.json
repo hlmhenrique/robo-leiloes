@@ -1,0 +1,6 @@
+{
+  "nome": "leilaopro_veiculos",
+  "url": "https://www.bsbleiloes.com.br/leilao/lotes/veiculos",
+  "chamadas": [],
+  "erro": "TimeoutError: page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.bsbleiloes.com.br/leilao/lotes/veiculos\", waiting until \"networkidle\"\n"
+}

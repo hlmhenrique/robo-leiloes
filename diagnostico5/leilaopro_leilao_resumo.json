@@ -1,0 +1,6 @@
+{
+  "nome": "leilaopro_leilao",
+  "url": "https://www.bsbleiloes.com.br/leilao/leilao-construtora-ceilandia-parte-2/lotes/card",
+  "chamadas": [],
+  "erro": "TimeoutError: page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.bsbleiloes.com.br/leilao/leilao-construtora-ceilandia-parte-2/lotes/card\", waiting until \"networkidle\"\n"
+}

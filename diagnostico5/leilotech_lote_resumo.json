@@ -1,0 +1,15 @@
+{
+  "nome": "leilotech_lote",
+  "url": "https://arrematabem.com.br/lote/1332/itens-para-escritorio",
+  "chamadas": [
+    {
+      "metodo": "POST",
+      "url": "https://arrematabem.com.br/go/graphql",
+      "pedido": "{\"operationName\":\"Bootstrap\",\"variables\":{},\"query\":\"query Bootstrap {\\n  me {\\n    ...AuthUserFields\\n    __typename\\n  }\\n  site {\\n    ...SiteFields\\n    __typename\\n  }\\n}\\n\\nfragment AuthUserFields on AuthUser {\\n  id\\n  name\\n  email\\n  role\\n  status\\n  mustBeUpdate\\n  emailVerified\\n  emailVerificationResendInSeconds\\n  smsVerificationRequired\\n  livenessVerificationRequired\\n  smsResendInSeconds\\n  maskedPhone\\n  adminDarkMode\\n  cadastroTipo\\n  pendenciasCount\\n  isImpersonating\\n  __typename\\n}\\n\\nfragment SiteFields on SiteData {\\n  appName\\n  branding {\\n    primaryLogoUrl\\n    menuLogoUrl\\n    footerLogoUrl\\n    faviconUrl\\n    hasCustomPrimaryLogo\\n    hasCustomMenuLogo\\n    hasCustomFooterLogo\\n    hasCustomFavicon\\n    __typename\\n  }\\n  footer {\\n    copyright\\n    endereco\\n    cidade\\n    uf\\n    fone1\\n    fone2\\n    email\\n    facebook\\n    instagram\\n    twitter\\n    youtube\\n    linkedin\\n    __typename\\n  }\\n  head {\\n    scriptsHeadStart\\n    scriptsHeadEnd\\n    scriptsBodyStart\\n    scriptsBodyEnd\\n    scriptsAnalyticsHead\\n    scriptsAnalyticsBody\\n    defaultTitle\\n    defaultDescription\\n    __typename\\n  }\\n  topBar {\\n    text\\n    __typename\\n  }\\n  leiloeiros {\\n    nome\\n    registrations {\\n      junta\\n      matricula\\n      __typename\\n    }\\n    __typename\\n  }\\n  __typename\\n}\"}",
+      "status": 200,
+      "tamanho": 1640,
+      "arquivo": "leilotech_lote_resp1.json"
+    }
+  ],
+  "erro": "TimeoutError: page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://arrematabem.com.br/lote/1332/itens-para-escritorio\", waiting until \"networkidle\"\n"
+}

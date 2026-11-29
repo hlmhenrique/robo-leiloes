@@ -1,0 +1,23 @@
+{
+  "nome": "suporte_lote",
+  "url": "https://buaizleiloes.com.br/eventos/leilao/663/casa-residencia-serra-es-banestes-banco-s-a/lote",
+  "chamadas": [
+    {
+      "metodo": "GET",
+      "url": "https://buaizleiloes.com.br/build/images/i-filters.d4a5a0c5.svg",
+      "pedido": "",
+      "status": 200,
+      "tamanho": 694,
+      "arquivo": "suporte_lote_resp1.json"
+    },
+    {
+      "metodo": "GET",
+      "url": "https://buaizleiloes.com.br/build/images/i-arrowFilter.d4edfb8a.svg",
+      "pedido": "",
+      "status": 200,
+      "tamanho": 404,
+      "arquivo": "suporte_lote_resp2.json"
+    }
+  ],
+  "erro": ""
+}

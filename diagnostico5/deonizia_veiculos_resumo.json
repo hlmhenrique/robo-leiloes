@@ -1,0 +1,37 @@
+{
+  "nome": "deonizia_veiculos",
+  "url": "https://deonizialeiloes.com.br/leilao/index/veiculos",
+  "chamadas": [
+    {
+      "metodo": "GET",
+      "url": "https://deonizialeiloes.com.br/leilao/get-timestamp",
+      "pedido": "",
+      "status": 200,
+      "tamanho": 27
+    },
+    {
+      "metodo": "GET",
+      "url": "https://deonizialeiloes.com.br/core/api/get-dados-site",
+      "pedido": "",
+      "status": 200,
+      "tamanho": 6134,
+      "arquivo": "deonizia_veiculos_resp1.json"
+    },
+    {
+      "metodo": "GET",
+      "url": "https://deonizialeiloes.com.br/core/api/get-leiloes",
+      "pedido": "",
+      "status": 200,
+      "tamanho": 264232,
+      "arquivo": "deonizia_veiculos_resp2.json"
+    },
+    {
+      "metodo": "GET",
+      "url": "https://deonizialeiloes.com.br/core/api/get-leiloes-moderador",
+      "pedido": "",
+      "status": 200,
+      "tamanho": 12
+    }
+  ],
+  "erro": ""
+}
