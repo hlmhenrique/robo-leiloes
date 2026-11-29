@@ -1,0 +1,31 @@
+Sites Suporte Leilões abertos no diagnóstico 3: 78
+
+melhorleiloes.com.br | robots.txt 200 | # As a condition of accessing this website, you agree to abide by the following # content signals: # (a) If a content-signal = yes, you may collect content for the corresponding # use. # (b) If a cont
+  busca1 /buscador?tipo=todos: status 200, 0 cartões, 0 links de lote, 28617 bytes
+  busca2 /buscador?tipo=todos&page=2: status 200, 0 cartões, 0 links de lote, 28649 bytes
+  busca_veic /buscador?busca=carro: status 200, 0 cartões, 0 links de lote, 28628 bytes
+
+djanirleiloes.com.br | robots.txt 200 | <!DOCTYPE html> <html lang="pt-BR"> <head> <meta charset="UTF-8"> <meta http-equiv="X-UA-Compatible" content="IE=edge"> <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scal
+  busca1 /buscador?tipo=todos: status 200, 2 cartões, 0 links de lote, 31241 bytes
+  busca2 /buscador?tipo=todos&page=2: status 200, 2 cartões, 0 links de lote, 31228 bytes
+  busca_veic /buscador?busca=carro: status 200, 2 cartões, 0 links de lote, 31265 bytes
+
+buaizleiloes.com.br | robots.txt 200 | # As a condition of accessing this website, you agree to abide by the following # content signals: # (a) If a content-signal = yes, you may collect content for the corresponding # use. # (b) If a cont
+  busca1 /buscador?tipo=todos: status 200, 12 cartões, 60 links de lote, 122504 bytes
+  busca2 /buscador?tipo=todos&page=2: status 200, 12 cartões, 60 links de lote, 122333 bytes
+  busca_veic /buscador?busca=carro: status 200, 0 cartões, 0 links de lote, 33071 bytes
+
+emleilao.com.br | robots.txt 200 | # As a condition of accessing this website, you agree to abide by the following # content signals: # (a) If a content-signal = yes, you may collect content for the corresponding # use. # (b) If a cont
+  busca1 /buscador?tipo=todos: status 200, 0 cartões, 0 links de lote, 28923 bytes
+  busca2 /buscador?tipo=todos&page=2: status 200, 0 cartões, 0 links de lote, 28955 bytes
+  busca_veic /buscador?busca=carro: status 200, 0 cartões, 0 links de lote, 28934 bytes
+
+esleiloes.com.br | robots.txt 200 | # As a condition of accessing this website, you agree to abide by the following # content signals: # (a) If a content-signal = yes, you may collect content for the corresponding # use. # (b) If a cont
+  busca1 /buscador?tipo=todos: status 200, 0 cartões, 0 links de lote, 28852 bytes
+  busca2 /buscador?tipo=todos&page=2: status 200, 0 cartões, 0 links de lote, 28884 bytes
+  busca_veic /buscador?busca=carro: status 200, 0 cartões, 0 links de lote, 28863 bytes
+
+renannerisleiloeiro.com.br | robots.txt 200 | # As a condition of accessing this website, you agree to abide by the following # content signals: # (a) If a Content-Signal = yes, you may collect content for the corresponding # use. # (b) If a Cont
+  busca1 /buscador?tipo=todos: status 200, 0 cartões, 0 links de lote, 25872 bytes
+  busca2 /buscador?tipo=todos&page=2: status 200, 0 cartões, 0 links de lote, 25904 bytes
+  busca_veic /buscador?busca=carro: status 200, 0 cartões, 0 links de lote, 25883 bytes
