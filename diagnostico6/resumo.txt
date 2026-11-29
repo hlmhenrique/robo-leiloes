@@ -1,0 +1,7 @@
+pedidos graphql capturados: 3
+  #1 GET https://arrematabem.com.br/build/assets/graphql-CZkrSHr3.js corpo 0 bytes, cabeçalhos: origin,sec-ch-ua-platform,referer,user-agent,sec-ch-ua,sec-ch-ua-mobile
+  #2 POST https://arrematabem.com.br/go/graphql corpo 1339 bytes, cabeçalhos: sec-ch-ua-platform,referer,sec-ch-ua,sec-ch-ua-mobile,x-trace-id,x-requested-with,user-agent,accept,content-type
+  #3 POST https://arrematabem.com.br/go/graphql corpo 3639 bytes, cabeçalhos: sec-ch-ua-platform,referer,sec-ch-ua,sec-ch-ua-mobile,x-trace-id,x-requested-with,user-agent,accept,content-type
+TESTE 1 (minha consulta, dentro do navegador): 403 <!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=Edge"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scal
+TESTE 2 (mesmo pedido, de fora, com os mesmos cabeçalhos): 200 {"data":{"site":{"appName":"Arremata Bem","branding":{"primaryLogoUrl":"https://cdn.leilotech.workers.dev/website/logos/primary_OT59kvehqXG4aQgpQ8yM6C2BQEjfoFztZBD3aRGsloOcJTXa1Ub8naEvNGNA.png","menuL
+TESTE 3 (mesmo texto da consulta, só com cabeçalhos simples): 403 {"error":"forbidden"}

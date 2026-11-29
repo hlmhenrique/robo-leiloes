@@ -1,0 +1,47 @@
+[
+ {
+  "url": "https://arrematabem.com.br/build/assets/graphql-CZkrSHr3.js",
+  "metodo": "GET",
+  "cabecalhos": {
+   "origin": "https://arrematabem.com.br",
+   "sec-ch-ua-platform": "\"Windows\"",
+   "referer": "https://arrematabem.com.br/",
+   "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/124 Safari/537.36",
+   "sec-ch-ua": "\"HeadlessChrome\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\"",
+   "sec-ch-ua-mobile": "?0"
+  },
+  "corpo": ""
+ },
+ {
+  "url": "https://arrematabem.com.br/go/graphql",
+  "metodo": "POST",
+  "cabecalhos": {
+   "sec-ch-ua-platform": "\"Windows\"",
+   "referer": "https://arrematabem.com.br/",
+   "sec-ch-ua": "\"HeadlessChrome\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\"",
+   "sec-ch-ua-mobile": "?0",
+   "x-trace-id": "1795991685283.4fc9f1e188956a2bcd670f7a623bc9011875563313fc677e2a0756526106df13",
+   "x-requested-with": "XMLHttpRequest",
+   "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/124 Safari/537.36",
+   "accept": "application/json, */*",
+   "content-type": "application/json"
+  },
+  "corpo": "{\"operationName\":\"Bootstrap\",\"variables\":{},\"query\":\"query Bootstrap {\\n  me {\\n    ...AuthUserFields\\n    __typename\\n  }\\n  site {\\n    ...SiteFields\\n    __typename\\n  }\\n}\\n\\nfragment AuthUserFields on AuthUser {\\n  id\\n  name\\n  email\\n  role\\n  status\\n  mustBeUpdate\\n  emailVerified\\n  emailVerificationResendInSeconds\\n  smsVerificationRequired\\n  livenessVerificationRequired\\n  smsResendInSeconds\\n  maskedPhone\\n  adminDarkMode\\n  cadastroTipo\\n  pendenciasCount\\n  isImpersonating\\n  __typename\\n}\\n\\nfragment SiteFields on SiteData {\\n  appName\\n  branding {\\n    primaryLogoUrl\\n    menuLogoUrl\\n    footerLogoUrl\\n    faviconUrl\\n    hasCustomPrimaryLogo\\n    hasCustomMenuLogo\\n    hasCustomFooterLogo\\n    hasCustomFavicon\\n    __typename\\n  }\\n  footer {\\n    copyright\\n    endereco\\n    cidade\\n    uf\\n    fone1\\n    fone2\\n    email\\n    facebook\\n    instagram\\n    twitter\\n    youtube\\n    linkedin\\n    __typename\\n  }\\n  head {\\n    scriptsHeadStart\\n    scriptsHeadEnd\\n    scriptsBodyStart\\n    scriptsBodyEnd\\n    scriptsAnalyticsHead\\n    scriptsAnalyticsBody\\n    defaultTitle\\n    defaultDescription\\n    __typename\\n  }\\n  topBar {\\n    text\\n    __typename\\n  }\\n  leiloeiros {\\n    nome\\n    registrations {\\n      junta\\n      matricula\\n      __typename\\n    }\\n    __typename\\n  }\\n  __typename\\n}\"}"
+ },
+ {
+  "url": "https://arrematabem.com.br/go/graphql",
+  "metodo": "POST",
+  "cabecalhos": {
+   "sec-ch-ua-platform": "\"Windows\"",
+   "referer": "https://arrematabem.com.br/",
+   "sec-ch-ua": "\"HeadlessChrome\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\"",
+   "sec-ch-ua-mobile": "?0",
+   "x-trace-id": "1795991685286.5008a40bf46936a4559ab48972b005ec95262063f51fb55e5931b6ed675e8bfe",
+   "x-requested-with": "XMLHttpRequest",
+   "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/124 Safari/537.36",
+   "accept": "application/json, */*",
+   "content-type": "application/json"
+  },
+  "corpo": "{\"operationName\":\"HomeBootstrap\",\"variables\":{\"page\":1,\"perPage\":12},\"query\":\"query HomeBootstrap($page: Int = 1, $perPage: Int, $destaquesLimit: Int) {\\n  site {\\n    ...SiteFields\\n    __typename\\n  }\\n  banners {\\n    id\\n    type\\n    image\\n    url\\n    __typename\\n  }\\n  leiloesHome(page: $page, perPage: $perPage) {\\n    items {\\n      ...LeilaoListItem\\n      __typename\\n    }\\n    pagination {\\n      ...PaginationFields\\n      __typename\\n    }\\n    __typename\\n  }\\n  destaques(limit: $destaquesLimit) {\\n    modoDestaque\\n    items {\\n      ...DestaqueLoteItem\\n      __typename\\n    }\\n    __typename\\n  }\\n}\\n\\nfragment LoteCardFromEntity on LoteEntity {\\n  id\\n  slug\\n  numero\\n  titulo\\n  status\\n  avaliacao\\n  lanceAtual\\n  lanceUserApelido\\n  coverImageUrl\\n  valores\\n  infoBox\\n  siteLabel {\\n    text\\n    backgroundColor\\n    __typename\\n  }\\n  visitsCount\\n  location {\\n    city\\n    uf\\n    __typename\\n  }\\n  categoria {\\n    id\\n    nome\\n    __typename\\n  }\\n  primeiraFoto {\\n    id\\n    url\\n    alt\\n    __typename\\n  }\\n  __typename\\n}\\n\\nfragment SiteFields on SiteData {\\n  appName\\n  branding {\\n    primaryLogoUrl\\n    menuLogoUrl\\n    footerLogoUrl\\n    faviconUrl\\n    hasCustomPrimaryLogo\\n    hasCustomMenuLogo\\n    hasCustomFooterLogo\\n    hasCustomFavicon\\n    __typename\\n  }\\n  footer {\\n    copyright\\n    endereco\\n    cidade\\n    uf\\n    fone1\\n    fone2\\n    email\\n    facebook\\n    instagram\\n    twitter\\n    youtube\\n    linkedin\\n    __typename\\n  }\\n  head {\\n    scriptsHeadStart\\n    scriptsHeadEnd\\n    scriptsBodyStart\\n    scriptsBodyEnd\\n    scriptsAnalyticsHead\\n    scriptsAnalyticsBody\\n    defaultTitle\\n    defaultDescription\\n    __typename\\n  }\\n  topBar {\\n    text\\n    __typename\\n  }\\n  leiloeiros {\\n    nome\\n    registrations {\\n      junta\\n      matricula\\n      __typename\\n    }\\n    __typename\\n  }\\n  __typename\\n}\\n\\nfragment LeilaoListItem on LeilaoEntity {\\n  id\\n  slug\\n  code\\n  title\\n  description\\n  status\\n  modalidade\\n  tipo\\n  isTeste\\n  startsAt\\n  endsAt\\n  dataControle\\n  dataDisponibilizar\\n  local\\n  isModoPreparacao\\n  logoUrl\\n  coverImageUrl\\n  coverImageSource\\n  cidadeUfMascara\\n  categoriaMascara\\n  location {\\n    city\\n    uf\\n    __typename\\n  }\\n  comitente {\\n    id\\n    nome\\n    __typename\\n  }\\n  pracas {\\n    id\\n    ordem\\n    modalidade\\n    data\\n    mascara\\n    realizado\\n    __typename\\n  }\\n  lotesCount\\n  lotesAtivosCount\\n  visitsCount\\n  primaryLote {\\n    id\\n    slug\\n    numero\\n    titulo\\n    status\\n    avaliacao\\n    coverImageUrl\\n    valores\\n    infoBox\\n    siteLabel {\\n      text\\n      backgroundColor\\n      __typename\\n    }\\n    visitsCount\\n    location {\\n      city\\n      uf\\n      __typename\\n    }\\n    categoria {\\n      id\\n      nome\\n      __typename\\n    }\\n    __typename\\n  }\\n  __typename\\n}\\n\\nfragment PaginationFields on Pagination {\\n  currentPage\\n  perPage\\n  total\\n  lastPage\\n  hasMore\\n  __typename\\n}\\n\\nfragment DestaqueLoteItem on DestaqueLoteEntity {\\n  lote {\\n    ...LoteCardFromEntity\\n    __typename\\n  }\\n  leilao {\\n    id\\n    slug\\n    title\\n    status\\n    modalidade\\n    tipo\\n    isTeste\\n    startsAt\\n    endsAt\\n    dataControle\\n    dataDisponibilizar\\n    isModoPreparacao\\n    logoUrl\\n    lotesCount\\n    lotesAtivosCount\\n    location {\\n      city\\n      uf\\n      __typename\\n    }\\n    comitente {\\n      id\\n      nome\\n      cidade\\n      uf\\n      __typename\\n    }\\n    pracas {\\n      id\\n      ordem\\n      modalidade\\n      data\\n      mascara\\n      realizado\\n      __typename\\n    }\\n    __typename\\n  }\\n  __typename\\n}\"}"
+ }
+]
