@@ -1,4 +1,4 @@
-Atualizado em 2026-11-29T11:53:18.389Z
+Atualizado em 2026-11-29T12:08:20.044Z
 Total: 8847
 Por categoria: {"Carros":1137,"Motos":433,"Utilitários":108,"Caminhões e Ônibus":591,"Imóveis":1258,"Implementos Agrícolas":1088,"Sucatas de Veículos":1315,"Quadriciclos e Outros Veículos":20,"Peças, Reboques e Acessórios":473,"Ferramentas":873,"Informática":722,"Casa e Decoração":504,"Joias e Relógios":184,"Eletrodomésticos":118,"Arte":23}
 Período: sem limite de data
@@ -12,4 +12,5 @@ Superbid caminhoes-onibus: total informado 1047
 Superbid imoveis: total informado 1266
 Superbid: 82 lojas encontradas
 Superbid loja 1161: 16118 itens (acima do limite de 10 mil)
-Superbid: 25880 itens (com repetições, que são removidas depois)
+Superbid loja 1161 (ordem inversa): 16118 itens (acima do limite de 10 mil)
+Superbid: 28541 itens (com repetições, que são removidas depois)
