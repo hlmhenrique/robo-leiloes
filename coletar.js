@@ -260,6 +260,97 @@ async function coletarLeilo(log) {
 }
 
 // ---------- SUPERBID ----------
+
+// ---------- CLASSIFICAÇÃO PARA SITES SEM CATEGORIAS PRÓPRIAS (só título) ----------
+const RE_IMOVEL = /(\bcasa\b|casas|apartamento|\bapto?\b|terreno|imovel|imoveis|sala comercial|galpao|fazenda|\bsitio\b|chacara|\bgleba|\blote de terra|loteamento|cobertura|kitnet|edificio|condominio|\bponto comercial|\bpredio|barracao)/;
+const RE_CAMINHAO = /(caminhao|cavalo mecanico|onibus|micro-?onibus|carreta|semirreboque|semi-reboque|reboque)/;
+function classificarLivre(titulo) {
+  const t = norm(titulo);
+  const [marca] = marcaModeloDoTitulo(titulo);
+  const temAno = /(19[5-9]\d|20[0-3]\d)/.test(t);
+  if (RE_IMOVEL.test(t) && !/(movel|moveis)\b/.test(t.replace(/imovel|imoveis/g, ''))) return 'Imóveis';
+  if (marca && (temAno || /placa|renavam|chassi/.test(t))) {
+    if (/sucata/.test(t)) return 'Sucatas de Veículos';
+    if (RE_QUADRI.test(t)) return 'Quadriciclos e Outros Veículos';
+    if (RE_CAMINHAO.test(t)) return /(reboque|carreta)/.test(t) && !/caminhao|cavalo/.test(t) ? 'Peças, Reboques e Acessórios' : 'Caminhões e Ônibus';
+    if (RE_MOTO.test(t) || (['Honda', 'Suzuki'].includes(marca) && /\b(cg ?\d*|biz|pop ?\d*|bros|titan|xre|nxr|cb ?\d+|cbr|cbx|pcx|nmax|intruder|burgman|sh ?\d+|gsx|dl ?\d+)\b/.test(t)) || ['Yamaha', 'Kawasaki', 'Harley-Davidson', 'Dafra', 'Shineray', 'Kasinski', 'Sundown', 'Triumph', 'Ducati', 'Royal Enfield', 'Haojian', 'Jincheng', 'Bajaj'].includes(marca)) return 'Motos';
+    return 'Carros';
+  }
+  if (/sucata/.test(t) && /(moto|carro|veiculo|automovel|caminhao)/.test(t)) return 'Sucatas de Veículos';
+  return classificarSuperbid({ productType: { description: 'Oportunidades' }, subCategory: { description: '', category: { description: '' } }, shortDesc: titulo });
+}
+function tipoLeilaoGenerico(judicial, quem, texto, categoria) {
+  const q = norm(quem), t = norm(texto);
+  const veiculo = VEICULOS.includes(categoria);
+  if (judicial || /tribunal|vara (civel|do trabalho|federal|de familia)|justica/.test(q)) return T_JUDICIAL;
+  if (/venda direta/.test(t)) return T_DIRETA;
+  const ehFinanc = RE_FINANC.test(q);
+  if (!ehFinanc && RE_PUBLICO.test(q)) return T_PUBLICO;
+  if (!ehFinanc && RE_ORGAOS.test(q)) return T_ORGAOS;
+  if (veiculo && (categoria === 'Sucatas de Veículos' || /sinistr/.test(t) || RE_SEGURADORA.test(q))) return montaDoTexto(t, categoria === 'Sucatas de Veículos' ? 'Sinistrado - Sucata' : '');
+  if (ehFinanc || /recuperad[oa] de financiamento|retomad[oa]|busca e apreensao|alienacao fiduciaria/.test(t)) return T_RECUP;
+  return T_EXTRA;
+}
+
+// ---------- LEILOTECH (sites de leiloeiros que usam a plataforma Leilotech) ----------
+function dominiosDaPlataforma(nome) {
+  try {
+    return fs.readFileSync('diagnostico3/sites.csv', 'utf8').split(/\r?\n/).slice(1)
+      .map((l) => l.replace(/^"|"$/g, '').split('","'))
+      .filter((c) => c[2] === nome && c[1] === '200').map((c) => c[0]);
+  } catch (e) { return []; }
+}
+const Q_LEILOTECH = `query ($page: Int = 1, $perPage: Int) { leiloesHome(page: $page, perPage: $perPage) { items { id slug title status modalidade tipo startsAt endsAt coverImageUrl location { city uf } comitente { nome } pracas { ordem data realizado } lotesCount primaryLote { id slug titulo avaliacao coverImageUrl valores location { city uf } } } pagination { currentPage lastPage total hasMore } } }`;
+async function coletarLeilotech(log, dominios) {
+  const itens = [];
+  dominios = dominios || dominiosDaPlataforma('Leilotech');
+  let sitesOk = 0, erros = 0;
+  for (const dom of dominios) {
+    let pagina = 1, ultima = 1, doSite = 0;
+    while (pagina <= ultima && pagina <= 40) {
+      let d;
+      try {
+        const r = await fetch(`https://${dom}/go/graphql`, { method: 'POST', headers: { 'Content-Type': 'application/json', 'User-Agent': UA, Origin: 'https://' + dom, Referer: `https://${dom}/` }, body: JSON.stringify({ operationName: null, query: Q_LEILOTECH, variables: { page: pagina, perPage: 50 } }) });
+        d = await r.json();
+      } catch (e) { if (erros++ < 5) log.push(`Leilotech ${dom}: erro ${String(e).slice(0, 80)}`); break; }
+      if (!d || !d.data || !d.data.leiloesHome) { if (erros++ < 5) log.push(`Leilotech ${dom}: resposta sem dados ${JSON.stringify(d && d.errors || d).slice(0, 220)}`); break; }
+      const lh = d.data.leiloesHome;
+      ultima = (lh.pagination && lh.pagination.lastPage) || 1;
+      for (const a of lh.items || []) {
+        if (a.status && !/ABERTO|ATIVO|EM_ANDAMENTO/i.test(a.status)) continue;
+        // próxima data de praça/encerramento que ainda não passou
+        const agora = Date.now();
+        const datas = [...(a.pracas || []).filter((x) => !x.realizado).map((x) => x.data), a.endsAt, a.startsAt].filter(Boolean).map((x) => Date.parse(x)).filter((x) => x >= agora - 3600e3).sort((x, y) => x - y);
+        if (!datas.length) continue;
+        const dataIso = new Date(datas[0] - 3 * 3600e3).toISOString().slice(0, 10);
+        if (dataIso > DATA_LIMITE || dataIso < HOJE) continue;
+        const pl = a.primaryLote || {};
+        const titulo = limpar(pl.titulo || a.title);
+        const categoria = classificarLivre(titulo);
+        if (!categoria) continue;
+        const veiculo = VEICULOS.includes(categoria);
+        const loc = a.location || pl.location || {};
+        const [marca, modelo] = veiculo ? marcaModeloDoTitulo(titulo) : ['', ''];
+        const valor = (pl.valores || []).find((v) => v > 0) || pl.avaliacao || '';
+        itens.push({
+          marca, modelo, estado: loc.uf || '', cidade: bonitaCidade(loc.city || ''),
+          data: dataIso, imagem: pl.coverImageUrl || a.coverImageUrl || '',
+          link: a.lotesCount > 1 || !pl.id ? `https://${dom}/leilao/${a.id}/${a.slug}` : `https://${dom}/lote/${pl.id}/${pl.slug}`,
+          titulo, site: dom, valor, fonte: 'Leilotech', categoria, ano: veiculo ? anoDoTitulo(titulo) : '',
+          tipoLeilao: tipoLeilaoGenerico(/JUDICIAL/i.test(a.tipo || '') && !/EXTRA/i.test(a.tipo || ''), (a.comitente && a.comitente.nome) || '', titulo, categoria),
+          origem: (a.comitente && a.comitente.nome) || dom
+        });
+        doSite++;
+      }
+      pagina++;
+      await dormir(150);
+    }
+    if (doSite) sitesOk++;
+  }
+  log.push(`Leilotech: ${itens.length} itens de ${sitesOk} sites (${dominios.length} sites na lista)`);
+  return itens;
+}
+
 async function paginarSuperbid(filtro, rotulo, log, itens, tax, maxPaginas, opc) {
   opc = opc || {};
   const ordem = opc.ordem || 'endDate:asc';
@@ -351,7 +442,7 @@ function csv(itens) {
 async function principal() {
   const log = [DIAS_A_FRENTE ? `Período: de ${HOJE} até ${DATA_LIMITE} (${DIAS_A_FRENTE} dias)` : 'Período: sem limite de data'];
   let todos = [];
-  for (const [nome, fn] of [['Leilo', coletarLeilo], ['Superbid', coletarSuperbid]]) {
+  for (const [nome, fn] of [['Leilo', coletarLeilo], ['Leilotech', coletarLeilotech], ['Superbid', coletarSuperbid]]) {
     try { todos = todos.concat(await fn(log)); } catch (e) { log.push(`${nome}: ERRO ${String(e).slice(0, 200)}`); }
   }
   todos = todos.filter((i) => !i.data || i.data <= DATA_LIMITE);
@@ -373,4 +464,4 @@ async function principal() {
   console.log(log.join('\n'), '\nTotal', todos.length, porCat);
 }
 if (require.main === module) principal();
-module.exports = { tipoLeilaoSuperbid, tipoLeilaoLeilo, coletarLeilo, coletarSuperbid, marcaModeloDoTitulo, anoDoTitulo, classificarSuperbid, csv };
+module.exports = { coletarLeilotech, classificarLivre, tipoLeilaoSuperbid, tipoLeilaoLeilo, coletarLeilo, coletarSuperbid, marcaModeloDoTitulo, anoDoTitulo, classificarSuperbid, csv };
