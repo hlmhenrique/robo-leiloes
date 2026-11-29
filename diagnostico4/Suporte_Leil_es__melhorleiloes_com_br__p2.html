@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head><script>(function(){
+var o=XMLHttpRequest.prototype.open;XMLHttpRequest.prototype.open=function(m,u){try{var s=String(u),i=s.indexOf('/api/public/servertime');if(i>0&&s.indexOf(location.origin)!==0){arguments[1]=location.origin+s.slice(i);}}catch(e){}return o.apply(this,arguments);};
+document.addEventListener('click',function(e){var t=e.target;if(!t||!t.closest)return;var m=document.querySelector('.modal-startHabilitacao');if(!m)return;
+if(t.closest('.cta-habilite')){e.preventDefault();m.classList.add('ativo');}
+else if(t.closest('.modal-startHabilitacao .fundo')||t.closest('.modal-startHabilitacao .close-modal')){m.classList.remove('ativo');}});
+function p2(n){return(n<10?'0':'')+n}
+function tick(){if(typeof data_==='undefined'||!data_)return;var alvo=new Date(String(data_)).getTime();if(isNaN(alvo))return;var r=Math.max(0,Math.floor((alvo-Date.now())/1000));
+var d=Math.floor(r/86400),h=Math.floor(r%86400/3600),mi=Math.floor(r%3600/60),se=r%60;
+[['.time-dd',d],['.time-hh',h],['.time-mm',mi],['.time-ss',se]].forEach(function(x){var els=document.querySelectorAll('.time-count '+x[0]);for(var k=0;k<els.length;k++)els[k].textContent=p2(x[1]);});}
+var iv=null;function iniciar(){if(iv||!document.querySelector('.time-count'))return;tick();iv=setInterval(tick,1000);}
+document.addEventListener('DOMContentLoaded',function(){iniciar();if(!iv){var ob=new MutationObserver(function(){iniciar();if(iv)ob.disconnect();});ob.observe(document.body,{childList:true,subtree:true});}});
+})();</script><script>(function(){var N=window.WebSocket,CL="melhorleiloes.com.br";if(!N||!CL)return;
+function W(u,p){u=String(u);if(/realtime-v2\./.test(u)&&!/[?&]client=/.test(u)){u+=(u.indexOf('?')<0?(/\/$/.test(u)?'?':'/?'):'&')+'client='+encodeURIComponent(CL);}
+var ws=p!==undefined?new N(u,p):new N(u);
+var vistos={};function resumo(j){try{var L=window.lote,d=j.data;if(j.type!=='lance'||!L||!d||!d.lote||d.lote.id!==L.id||vistos[d.id])return;vistos[d.id]=1;
+setTimeout(function(){if(L.lanceAtual&&+L.valorLanceAtual>+d.valor)return;L.lanceAtual=d;L.valorLanceAtual=String(d.valor);L.totalLances=typeof d.lote.totalLances==='number'?d.lote.totalLances:(+L.totalLances||0)+1;},0);}catch(x){}}
+function emb(fn){return function(e){try{var j=JSON.parse(e.data);if(j&&j._client===CL){delete j._client;e=new MessageEvent('message',{data:JSON.stringify(j),origin:e.origin});}if(j)resumo(j);}catch(x){}return fn.call(this,e);};}
+var d=Object.getOwnPropertyDescriptor(N.prototype,'onmessage');
+Object.defineProperty(ws,'onmessage',{configurable:true,get:function(){return d.get.call(ws);},set:function(fn){d.set.call(ws,typeof fn==='function'?emb(fn):fn);}});
+var ael=ws.addEventListener;ws.addEventListener=function(t,fn,o){return ael.call(ws,t,t==='message'&&typeof fn==='function'?emb(fn):fn,o);};
+return ws;}
+W.prototype=N.prototype;['CONNECTING','OPEN','CLOSING','CLOSED'].forEach(function(k){W[k]=N[k];});window.WebSocket=W;})();</script>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+                    <link rel="shortcut icon" href="https://static.suporteleiloes.com.br/melhorleiloescombr/arquivos-avulsos/1/file-6a0735fdd3c78-6a0735fdd8782.png">
+        
+                
+        <link rel="stylesheet" href="/libs/fontawesome/css/all.min.css">
+
+                    <title>Melhor Leiloes</title>
+                <script type="text/javascript">
+            var isLogado = false;
+        </script>
+
+                    <link rel="stylesheet" href="/build/app.97754772.css">
+
+            <style>
+                :root {
+                    --main-color-primary: #c80909;
+                    --main-color-secondary: #3445c5;
+                }
+            </style>
+        
+                
+        <!-- HTML5 shim and Respond.js for IE8 support of HTML5 elements and media queries -->
+        <!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
+        <!--[if lt IE 9]>
+        <script src="https://oss.maxcdn.com/html5shiv/3.7.2/html5shiv.min.js"></script>
+        <script src="https://oss.maxcdn.com/respond/1.4.2/respond.min.js"></script>
+        <![endif]-->
+    </head>
+    <body>
+        <section class="pag-login">
+            <div class="center">
+                <div class="cont-left">
+                    <div class="cont-logo">
+                        <a href="/" class="logo" style="background-image: url('https://static.suporteleiloes.com.br/melhorleiloescombr/arquivos-avulsos/1/file-6a073158d9b89-6a073158db2c9.png');">Título Site</a>
+                    </div>
+
+                                        <form method="POST" action="/login">
+                        <h1>Entrar</h1>
+
+                        
+                        <div class="c-input">
+                            <label for="username">CPF/CNPJ, E-mail ou Login</label>
+                            <input type="text" name="username" id="username" required placeholder="Preencha CPF/CNPJ, E-mail ou Login" tabindex="1" autofocus>
+                        </div>
+
+                        <div class="c-input mb-0">
+                            <label for="lpassword">Senha de acesso</label>
+                            <input id="lpassword" type="password" name="password" placeholder="Preencha sua senha" tabindex="2" required>
+
+                            <div class="c-view">
+                                <input type="checkbox" id="show-password" style="display: none;">
+                                <label for="show-password" id="lview">
+                                    <span id="lview" class="show-pass">
+                                        <i class="fa-solid fa-eye-slash"></i>
+                                    </span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="cont-recuperar">
+                            <a href="/recuperar-senha" class="a-recuperar">Esqueci a senha</a>
+                        </div>
+
+                        <input type="hidden" name="redirect" value="">
+                        <button type="submit">Entrar</button>
+
+                        <p>Ainda não tem uma conta? <a href="https://melhorleiloes.com.br/painel/cadastro">Cadastre-se</a></p>
+
+                        <div class="c-actions">
+                            <a href="/politica-de-privacidade">Política de Privacidade</a>
+
+                            <a href="/termos-uso">Termos de Uso</a>
+                        </div>
+                    </form>
+                    
+                    <div class="f-login">
+                        <p class="copy">&copy; 2026</p>
+                        <p class="p-dev">Tecnologia <a href="https://suporteleiloes.com.br" target="_blank">Suporte Leilões</a></p>
+                    </div>
+                </div>
+
+                <div class="cont-right">
+                    <img src="/build/images/samples/bg-lei2.fd807d9e.jpg">
+                </div>
+            </div>
+        </section>
+
+                    <script src="/build/runtime.7576e7bf.js"></script><script src="/build/0.a11e63ec.js"></script><script src="/build/1.6edd98df.js"></script><script src="/build/app.c60458b6.js"></script>
+            <script src="/build/login.060a10b7.js"></script>
+            <link rel="stylesheet" href="/css/extra.css?version=1778857489">
+            </body>
+</html>

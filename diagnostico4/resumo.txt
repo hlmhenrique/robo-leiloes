@@ -1,0 +1,97 @@
+Suporte Leilões | melhorleiloes.com.br | home 200 | 53 links internos | baixando 10
+    p1 200 https://melhorleiloes.com.br/
+    p2 200 https://melhorleiloes.com.br/login
+    p3 200 https://melhorleiloes.com.br/painel/cadastro
+    p4 200 https://melhorleiloes.com.br/eventos/leilao/11/veiculo-com-direito-a-documento-der-itanhaem
+    p5 200 https://api.whatsapp.com/send?text=VEICULO%20COM%20DIREITO%20A%20DOCUMENTO%20-%20DER%20-%20ITANHAEM%20-%20https://melhorleiloes.com.br/eventos/leilao/11/veiculo-com-direito-a-documento-der-itanhaem
+    p6 400 https://www.facebook.com/sharer/sharer.php?u=https://melhorleiloes.com.br/eventos/leilao/11/veiculo-com-direito-a-documento-der-itanhaem
+    p7 200 https://twitter.com/intent/tweet?text=VEICULO%20COM%20DIREITO%20A%20DOCUMENTO%20-%20DER%20-%20ITANHAEM&url=https://melhorleiloes.com.br/eventos/leilao/11/veiculo-com-direito-a-documento-der-itanhaem
+    p8 0 mailto:?subject=VEICULO%20COM%20DIREITO%20A%20DOCUMENTO%20-%20DER%20-%20ITANHAEM&body=https://melhorleiloes.com.br/eventos/leilao/11/veiculo-com-direito-a-documento-der-itanhaem
+    p9 200 https://melhorleiloes.com.br/eventos/leilao/12/veiculo-sucata-aproveitavel-der-itanhaem
+    p10 200 https://api.whatsapp.com/send?text=VEICULO%20SUCATA%20APROVEITAVEL%20-%20DER%20-%20ITANHAEM%20-%20https://melhorleiloes.com.br/eventos/leilao/12/veiculo-sucata-aproveitavel-der-itanhaem
+Suporte Leilões | djanirleiloes.com.br | home 200 | 0 links internos | baixando 0
+Suporte Leilões | buaizleiloes.com.br | home 200 | 51 links internos | baixando 10
+    p1 200 https://buaizleiloes.com.br/
+    p2 200 https://buaizleiloes.com.br/login
+    p3 200 https://buaizleiloes.com.br/painel/cadastro
+    p4 200 https://www.buaizleiloes.com.br/quem-somos
+    p5 200 https://buaizleiloes.com.br/eventos/leilao/663/casa-residencia-serra-es-banestes-banco-s-a/lote
+    p6 200 https://api.whatsapp.com/send?text=CASA%20RESIDENCIA%20SERRA/ES%20-%20BANESTES%20BANCO/S.A%20-%20https://buaizleiloes.com.br/eventos/leilao/663/casa-residencia-serra-es-banestes-banco-s-a/lote
+    p7 400 https://www.facebook.com/sharer/sharer.php?u=https://buaizleiloes.com.br/eventos/leilao/663/casa-residencia-serra-es-banestes-banco-s-a/lote
+    p8 200 https://twitter.com/intent/tweet?text=CASA%20RESIDENCIA%20SERRA/ES%20-%20BANESTES%20BANCO/S.A&url=https://buaizleiloes.com.br/eventos/leilao/663/casa-residencia-serra-es-banestes-banco-s-a/lote
+    p9 0 mailto:?subject=CASA%20RESIDENCIA%20SERRA/ES%20-%20BANESTES%20BANCO/S.A&body=https://buaizleiloes.com.br/eventos/leilao/663/casa-residencia-serra-es-banestes-banco-s-a/lote
+    p10 200 https://buaizleiloes.com.br/eventos/leilao/662/lote-de-terreno-urbano-sao-mateus-es-banestes-banco-s-a/lote
+Leilões BR | jcleiloeiro.com | home 200 | 2 links internos | baixando 2
+    p1 200 https://jcleiloeiro.com/listacatalogo.asp
+    p2 200 https://jcleiloeiro.com/catalogo.asp
+Leilões BR | casaamarelaleiloes.net.br | home 200 | 11 links internos | baixando 2
+    p1 200 https://casaamarelaleiloes.net.br/contato.asp
+    p2 200 https://casaamarelaleiloes.net.br/default.asp
+Leilões BR | e-leiloeiro.com.br | home 200 | 0 links internos | baixando 0
+Biasi/Bidgo/Leilão Pro | oscarleiloes.com.br | home 200 | 0 links internos | baixando 0
+Biasi/Bidgo/Leilão Pro | bsbleiloes.com.br | home 200 | 69 links internos | baixando 10
+    p1 200 https://www.bsbleiloes.com.br/
+    p2 200 https://www.bsbleiloes.com.br/manifest.json
+    p3 200 https://www.bsbleiloes.com.br/leilao/auditorio-360
+    p4 200 https://www.bsbleiloes.com.br/arrematante/redefinir-senha
+    p5 200 https://www.bsbleiloes.com.br/arrematante/cadastro
+    p6 200 https://www.bsbleiloes.com.br/leilao/proximos
+    p7 200 https://www.bsbleiloes.com.br/leilao/lotes/diversos
+    p8 200 https://www.bsbleiloes.com.br/leilao/lotes/veiculos
+    p9 200 https://www.bsbleiloes.com.br/leilao/leilao-construtora-ceilandia-parte-2/lotes/card
+    p10 200 https://www.bsbleiloes.com.br/leilao/leilao-construtora-ceilandia-parte-2/planilha
+Biasi/Bidgo/Leilão Pro | morescoleiloes.com.br | home 200 | 70 links internos | baixando 10
+    p1 200 https://www.morescoleiloes.com.br/
+    p2 200 https://www.morescoleiloes.com.br/manifest.json
+    p3 200 https://www.morescoleiloes.com.br/leilao/auditorio-360
+    p4 200 https://www.morescoleiloes.com.br/arrematante/redefinir-senha
+    p5 200 https://www.morescoleiloes.com.br/arrematante/cadastro
+    p6 200 https://www.morescoleiloes.com.br/leilao/proximos
+    p7 200 https://www.morescoleiloes.com.br/leilao/lotes/imoveis
+    p8 200 https://www.morescoleiloes.com.br/leilao/lotes/diversos
+    p9 200 https://www.morescoleiloes.com.br/leilao/peugeot-206-2008/lotes/lista
+    p10 200 https://www.morescoleiloes.com.br/leilao/peugeot-206-2008/planilha
+Leilotech | arrematabem.com.br | home 200 | 28 links internos | baixando 6
+    p1 200 https://arrematabem.com.br/
+    p2 200 https://arrematabem.com.br/agenda
+    p3 200 https://arrematabem.com.br/leilao/719/itens-para-escritorio
+    p4 200 https://arrematabem.com.br/lote/1332/itens-para-escritorio
+    p5 200 https://arrematabem.com.br/leilao/707/01-uma-mesa-em-inox-medindo-350x120m
+    p6 200 https://arrematabem.com.br/lote/1319/01-uma-mesa-em-inox-medindo-350x120m
+Leilotech | bringelleiloes.com.br | home 200 | 18 links internos | baixando 6
+    p1 200 https://bringelleiloes.com.br/
+    p2 200 https://bringelleiloes.com.br/agenda
+    p3 200 https://bringelleiloes.com.br/leilao/75/lote-de-174872-m2-no-condominio-horizontal-monte-sinai-trindadego
+    p4 200 https://bringelleiloes.com.br/lote/137/lote-174872-m2-no-condominio-horizontal-monte-sinai-em-trindadego
+    p5 200 https://bringelleiloes.com.br/leilao/86/casa-268-condominio-atibaia-b-goiania
+    p6 200 https://bringelleiloes.com.br/lote/148/casa-residencial-no-268-do-residencial-atibaia-b-em-goiania
+Leilotech | jorgemarcoleiloes.com.br | home 200 | 10 links internos | baixando 6
+    p1 200 https://jorgemarcoleiloes.com.br/
+    p2 200 https://jorgemarcoleiloes.com.br/agenda
+    p3 200 https://jorgemarcoleiloes.com.br/leilao/9/2a-vara-civel-da-comarca-de-tijucas-santa-catarina
+    p4 200 https://jorgemarcoleiloes.com.br/lote/87/apartamento-301-bl-2b
+    p5 200 https://jorgemarcoleiloes.com.br/leilao/8/vara-criminal-de-santa-helena-parana
+    p6 200 https://jorgemarcoleiloes.com.br/lote/86/sucata-inservivel-motocicleta-impkenton-110-anomodelo-20222022-placa-956aaog-paraguai
+Leilões Judiciais / Deonizia | galvanileiloes.com.br | home 200 | 9 links internos | baixando 4
+    p1 200 https://galvanileiloes.com.br/index/manifest
+    p2 200 https://galvanileiloes.com.br/index/politica-privacidade
+    p3 200 https://galvanileiloes.com.br/
+    p4 200 https://galvanileiloes.com.br/usuario
+Leilões Judiciais / Deonizia | deonizialeiloes.com.br | home 200 | 22 links internos | baixando 8
+    p1 200 https://deonizialeiloes.com.br/index/manifest
+    p2 200 https://deonizialeiloes.com.br/index/politica-privacidade
+    p3 200 https://deonizialeiloes.com.br/usuario
+    p4 200 https://deonizialeiloes.com.br/
+    p5 200 https://deonizialeiloes.com.br/leilao/index/veiculos
+    p6 200 https://deonizialeiloes.com.br/leilao/index/equipamentos
+    p7 200 https://deonizialeiloes.com.br/usuario/download
+    p8 200 https://deonizialeiloes.com.br/usuario/busca-documento
+Leilões Judiciais / Deonizia | leiloesjudiciaisbahia.com.br | home 200 | 22 links internos | baixando 8
+    p1 200 https://leiloesjudiciaisbahia.com.br/index/manifest
+    p2 200 https://leiloesjudiciaisbahia.com.br/index/politica-privacidade
+    p3 200 https://leiloesjudiciaisbahia.com.br/usuario
+    p4 200 https://leiloesjudiciaisbahia.com.br/
+    p5 200 https://leiloesjudiciaisbahia.com.br/leilao/index/veiculos
+    p6 200 https://leiloesjudiciaisbahia.com.br/leilao/index/equipamentos
+    p7 200 https://leiloesjudiciaisbahia.com.br/usuario/download
+    p8 200 https://leiloesjudiciaisbahia.com.br/usuario/busca-documento

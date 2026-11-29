@@ -1,0 +1,2420 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <script>
+(function () {
+    var ua = navigator.userAgent || '';
+    var isIpad = /iPad/.test(ua) || (/Macintosh/.test(ua) && (navigator.maxTouchPoints > 1 || 'ontouchend' in document));
+    if (!isIpad || /(?:^|;\s*)lp_ipad=1(?:;|$)/.test(document.cookie)) {
+        return;
+    }
+    var secure = location.protocol === 'https:' ? '; secure' : '';
+    document.cookie = 'lp_ipad=1; path=/; max-age=31536000; samesite=lax' + secure;
+    if (!/(?:^|;\s*)lp_ipad=1(?:;|$)/.test(document.cookie)) {
+        return;
+    }
+    window.location.reload();
+})();
+</script>
+        <meta charset="UTF-8">
+                <meta name="application-name" content="BSB Leilões" />
+                <meta name="description" content="Site do leiloeiro oficial de Brasília/DF - BSB Leilões - Cadastre-se. Participe agora mesmo dos nossos Leilões Online e dê o seu lance!" />
+                        <meta name="keywords" content="leilao, leiloes, imoveis, veiculos, carros, casas, apartamentos, venda, direta, lance, bens, avalicao, minimo, usados, material, escritorio, ar, condicionado, on-line, lances, cadeira, eletronicos, vende, eletrodomesticos, leiloeiro, caminhoes, televisores, computadores, judiciais, extra, fazendas" />
+                <link rel="canonical" href="https://www.bsbleiloes.com.br/" />
+                <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+        <meta http-equiv="content-language" content="pt-br" />
+        <meta name="author" content="Leilão Pro - https://www.leilao.pro" />
+        <meta name="copyright" content="© 2026 Leilão Pro" />
+        <meta name="robots" content="index,follow">
+        <meta name="rating" content="general" />
+        <meta name="googlebot" content="all"/>
+        <meta name="rating" content="general"/>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
+        <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+        <meta http-equiv="Pragma" content="no-cache" />
+        <meta http-equiv="Expires" content="0" />
+                <meta property="og:title" content="BSB Leilões" />
+        <meta property="og:type" content="website" />
+        <meta property="og:url" content="https://www.bsbleiloes.com.br" />
+        <meta property="og:image" content="https://www.bsbleiloes.com.br/build/images/logo_face.png" />
+        <meta property="og:locale" content="pt_BR">
+                        <link rel="shortcut icon" type="image/x-icon" href="/favicon.ico" />
+        <link rel="apple-touch-icon" sizes="57x57" href="/apple-icon-57x57.png">
+        <link rel="apple-touch-icon" sizes="60x60" href="/apple-icon-60x60.png">
+        <link rel="apple-touch-icon" sizes="72x72" href="/apple-icon-72x72.png">
+        <link rel="apple-touch-icon" sizes="76x76" href="/apple-icon-76x76.png">
+        <link rel="apple-touch-icon" sizes="114x114" href="/apple-icon-114x114.png">
+        <link rel="apple-touch-icon" sizes="120x120" href="/apple-icon-120x120.png">
+        <link rel="apple-touch-icon" sizes="144x144" href="/apple-icon-144x144.png">
+        <link rel="apple-touch-icon" sizes="152x152" href="/apple-icon-152x152.png">
+        <link rel="apple-touch-icon" sizes="180x180" href="/apple-icon-180x180.png">
+        <link rel="shortcut icon" type="image/png" sizes="192x192"  href="/android-icon-192x192.png">
+        <link rel="shortcut icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+        <link rel="shortcut icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
+        <link rel="shortcut icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+        <link rel="manifest" href="/manifest.json">
+        <meta name="msapplication-TileColor" content="#ffffff">
+        <meta name="msapplication-TileImage" content="/ms-icon-144x144.png">
+        <meta name="theme-color" content="#ffffff">
+        <title>Cadastro -  BSB Leilões</title>
+        
+                                                        
+                        <script>
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            
+            // Define consentimento padrão como negado (LGPD compliance)
+            gtag('consent', 'default', {
+                'analytics_storage': 'denied',
+                'ad_storage': 'denied',
+                'wait_for_update': 500
+            });
+        </script>
+                
+                <script>
+            window.leilaoproConfig = {
+                gtmEnabled: false,
+                gtmId: '',
+                gaId: 'G-ZJXKJ0TVVE',
+                metaEnabled: false,
+                metaPixelId: ''
+            };
+        </script>
+        
+                        <link rel="stylesheet" href="/build/680.719b0a9f.css"><link rel="stylesheet" href="/build/379.f33d76b5.css"><link rel="stylesheet" href="/build/app.53280364.css">
+            
+        
+    <style>
+        input[type=text] { 
+            text-transform: uppercase;
+        }
+        input[type=password] {
+            text-transform: none;
+        }
+        input#username { 
+            text-transform: none;
+        }
+        input#email { 
+            text-transform: none;
+        }
+        input#arrematante_registration_username { 
+            text-transform: none;
+        }
+        input#arrematante_registration_email { 
+            text-transform: none;
+        }
+        /* Campos de senha - manter case original */
+        input[id*="plainPassword"],
+        input[id*="password"] {
+            text-transform: none !important;
+        }
+        ::-webkit-input-placeholder { /* WebKit browsers */
+            text-transform: none;
+        }
+        :-moz-placeholder { /* Mozilla Firefox 4 to 18 */
+            text-transform: none;
+        }
+        ::-moz-placeholder { /* Mozilla Firefox 19+ */
+            text-transform: none;
+        }
+        :-ms-input-placeholder { /* Internet Explorer 10+ */
+            text-transform: none;
+        }
+        ::placeholder { /* Recent browsers */
+            text-transform: none;
+        }
+        /* Material Kit: erros de validação (reforço — app.scss sobrescrevia has-danger) */
+        .form-error ul {
+            padding-left: 0;
+            margin: 0.25rem 0 0;
+        }
+        .form-error ul li {
+            list-style: none;
+            color: #f44336;
+            font-size: 0.85rem;
+            font-weight: 500;
+        }
+        .form-group.has-danger .form-help {
+            color: #999;
+        }
+        .form-group.has-danger label,
+        .form-group.has-danger .bmd-label-floating {
+            color: #f44336 !important;
+        }
+        .form-group.has-danger .form-control,
+        .form-group.has-danger.is-focused .form-control,
+        .form-group.is-focused.has-danger .form-control,
+        .form-group.has-danger .form-control:focus {
+            background-image: linear-gradient(to top, #f44336 2px, rgba(244, 67, 54, 0) 2px), linear-gradient(to top, #d2d2d2 1px, rgba(210, 210, 210, 0) 1px) !important;
+        }
+        #contrato_adesao {
+            font-size: 16px;
+            line-height: 1.7;
+            text-align: justify;
+            margin-bottom: 1.5rem;
+        }
+        
+        #contrato_adesao p {
+            font-size: 16px !important;
+            margin-bottom: 0.9rem;
+            text-indent: 0;
+        }
+        
+        #contrato_adesao h1, #contrato_adesao h2, #contrato_adesao h3, 
+        #contrato_adesao h4, #contrato_adesao h5, #contrato_adesao h6 {
+            font-weight: bold;
+            margin-bottom: 1rem;
+            line-height: 1.3;
+        }
+        
+        #contrato_adesao h1 { font-size: 2.2rem; }
+        #contrato_adesao h2 { font-size: 1.9rem; }
+        #contrato_adesao h3 { font-size: 1.6rem; margin-left:10px; }
+        #contrato_adesao h4 { font-size: 1.3rem; margin-left:10px; }
+        #contrato_adesao h5 { font-size: 1.1rem; }
+        #contrato_adesao h6 { font-size: 1rem; }
+
+        #contrato_adesao strong, #contrato_adesao b {
+            font-weight: 700;
+        }
+
+        #contrato_adesao em, #contrato_adesao i {
+            font-style: italic;
+        }
+
+        #contrato_adesao ul, #contrato_adesao ol {
+            margin: 1rem 0 1.5rem 2rem;
+            padding-left: 0;
+        }
+
+        #contrato_adesao li {
+            margin-bottom: 0.5rem;
+            line-height: 1.6;
+        }
+
+        #contrato_adesao blockquote {
+            border-left: 4px solid #3498db;
+            margin: 1.5rem 0;
+            padding: 1rem 1.5rem;
+            background-color: #ecf0f1;
+            font-style: italic;
+        }
+
+        #contrato_adesao a {
+            text-decoration: underline;
+            transition: color 0.3s ease;
+        }
+
+        #contrato_adesao a:hover {
+            text-decoration: none;
+        }
+
+        #contrato_adesao table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 1.5rem 0;
+        }
+
+        #contrato_adesao th, #contrato_adesao td {
+            border: 1px solid #bdc3c7;
+            padding: 0.75rem;
+            text-align: left;
+        }
+
+        #contrato_adesao th {
+            background-color: #ecf0f1;
+            font-weight: bold;
+        }
+
+        #contrato_adesao img {
+            max-width: 100%;
+            height: auto;
+            margin: 1rem 0;
+            border-radius: 4px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        #contrato_adesao pre {
+            background-color: #f8f9fa;
+            border: 1px solid #e9ecef;
+            border-radius: 4px;
+            padding: 1rem;
+            overflow-x: auto;
+            font-family: 'Courier New', monospace;
+            font-size: 14px;
+            line-height: 1.4;
+        }
+
+        #contrato_adesao code {
+            background-color: #f8f9fa;
+            padding: 0.2rem 0.4rem;
+            border-radius: 3px;
+            font-family: 'Courier New', monospace;
+            font-size: 14px;
+        }
+
+        #contrato_adesao hr {
+            border: none;
+            height: 2px;
+            background: linear-gradient(to right, #3498db, #2ecc71);
+            margin: 2rem 0;
+        }
+        
+        @media (max-width: 768px) {
+            #contrato_adesao {
+                font-size: 15px;
+                line-height: 1.6;
+                text-align: left;
+            }
+
+            #contrato_adesao h1 { font-size: 1.8rem; }
+            #contrato_adesao h2 { font-size: 1.6rem; }
+            #contrato_adesao h3 { font-size: 1.4rem; }
+            #contrato_adesao h4 { font-size: 1.2rem; }
+        }
+        
+        .hover-zoom {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .hover-zoom:hover {
+            transform: scale(1.05);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.2) !important;
+        }
+        
+        .content-image {
+            transition: transform 0.3s ease;
+        }
+        
+        .content-image:hover {
+            transform: scale(1.02);
+        }
+    </style>
+        <link href="https://fonts.googleapis.com/icon?family=Material+Icons&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css?family=Frank+Ruhl+Libre|Rajdhani|Roboto|Roboto+Slab|Open+Sans|Open+Sans+Condensed:300&display=swap" rel="stylesheet"> 
+        <script src="/bundles/leilaoprocore/js/popper.min.js"></script>
+                        <script src="/build/runtime.e10fd8a8.js"></script><script src="/build/680.91bad20f.js"></script><script src="/build/68.5299e5c9.js"></script><script src="/build/379.6d104f6e.js"></script><script src="/build/app.1952be26.js"></script>
+            
+        
+    <script>
+        $(document).ready(function(){
+            // Material Kit: destaca campos com erro (classe has-danger no form-group)
+            var $firstInvalid = null;
+            $('.form-group.bmd-form-group').each(function () {
+                var $group = $(this);
+                var hasError = $.trim($group.find('.form-error').text()) !== '';
+                if (!hasError) {
+                    return;
+                }
+                $group.addClass('has-danger is-filled');
+                $group.find('.form-control, .selectpicker').addClass('form-control-danger');
+                if (!$firstInvalid) {
+                    $firstInvalid = $group;
+                }
+            });
+            if ($firstInvalid && $firstInvalid.length) {
+                $('html, body').animate({ scrollTop: Math.max(0, $firstInvalid.offset().top - 120) }, 400);
+                $firstInvalid.find('input, select, textarea').filter(':visible').first().trigger('focus');
+            }
+            $(document).on('input change', '.form-group.has-danger .form-control, .form-group.has-danger .selectpicker', function () {
+                var $group = $(this).closest('.form-group');
+                $group.removeClass('has-danger');
+                $group.find('.form-control, .selectpicker').removeClass('form-control-danger');
+            });
+
+            $('input[type=submit]').click(function () {
+                // Lista de campos que devem ser convertidos para maiúsculas
+                var fieldsToUppercase = [
+                    '#nome', '#sobrenome', '#nomeContato', '#nacionalidade', 
+                    '#profissao', '#bairro', '#cidade', '#logradouro', 
+                    '#complemento', '#conjugeNome', '#conjugeSobrenome', 
+                    '#conjugeNacionalidade', '#conjugeProfissao', '#rg',
+                    '#ie', '#telefone', '#celular'
+                ];
+                
+                // Converte campos específicos para maiúsculas
+                fieldsToUppercase.forEach(function(field) {
+                    $(field).val(function(i, val) {
+                        return val ? val.toUpperCase() : val;
+                    });
+                });
+                
+                // Também converte todos os inputs de texto que não sejam email, username, password ou campos específicos
+                $('input[type=text]').not('#email, #username, #arrematante_registration_username, #arrematante_registration_email, input[type=password], input[id*="plainPassword"], input[id*="password"], #cpf, #cnpj, #cep, #numero, #cpf_contato, #conjugeCpf, #conjugeRg, #data_nascimento').each(function() {
+                    $(this).val(function(i, val) {
+                        return val ? val.toUpperCase() : val;
+                    });
+                });
+            });
+
+            $('.dados_conjuge').hide();
+            $('.cdv').hide();
+            $('.ie, .cnpj_nro').hide();
+            $('.estado_civil').hide();
+            $('.nome_contato, .cpf_contato').hide();
+
+            function fisica(){
+                $('.rg, .cpf_nro').show();
+                $('.nome').show();
+                $('.sobrenome').show();
+                $('.estado_civil').show();
+                $('.nacionalidade_profissao').show();
+                $('.nome_contato, .cpf_contato').hide();
+                $('.ie, .cnpj_nro').hide();
+                $('.cdv').hide();
+                $('.field_cnpj').prop('required', false);                
+                $('.field_cpf').prop('required', true);  
+                $('.field_cpf_contato').prop('required', false);  
+                $('.field_rg').prop('required', true);                
+                $('.field_sobrenome').prop('required', true);
+                $('.field_estado_civil').prop('required', true);
+                $('.field_nacionalidade').prop('required', true);
+                $('.field_profissao').prop('required', true);
+                $('.field_nome_contato').prop('required', false); 
+
+                $(".field_estado_civil").selectpicker('val', 'Solteiro');
+                $('.field_estado_civil').selectpicker('refresh');
+
+                $(".nome label").html('<label for="arrematante_registration_nome">* Nome</label>');
+                $(".data_nascimento label").html('<label for="arrematante_registration_data_nascimento">* Data de Nascimento</label>');
+            }
+
+            function juridica(){
+                $('.rg, .cpf_nro').hide();
+                $('.nome').show();
+                $('.sobrenome').hide();
+                $('.estado_civil').hide();
+                $('.nacionalidade_profissao').hide();
+                $('.nome_contato, .cpf_contato').show();
+                $('.ie, .cnpj_nro').show();
+                $('.cdv').show();
+                $('.field_cnpj').prop('required', true);                
+                $('.field_cpf').prop('required', false);                
+                $('.field_cpf_contato').prop('required', true);                
+                $('.field_rg').prop('required', false);                
+                $('.field_sobrenome').prop('required', false);                
+                $('.field_estado_civil').prop('required', false);
+                $('.field_nacionalidade').prop('required', false);
+                $('.field_profissao').prop('required', false);
+                $('.field_nome_contato').prop('required', true);
+
+                $(".field_estado_civil").selectpicker('val', 'Solteiro');
+                $('.field_estado_civil').selectpicker('refresh');
+
+                $(".nome label").html('<label for="arrematante_registration_nome">* Razão Social</label>');
+                $(".data_nascimento label").html('<label for="arrematante_registration_data_nascimento">* Data de Nascimento do Representante Legal</label>');
+            }
+
+            function mostra_conjuge(){
+                $('.dados_conjuge').show();
+                $('.field_conjuge_nome').prop('required', true);                
+                $('.field_conjuge_sobrenome').prop('required', true);                
+                $('.field_conjuge_rg').prop('required', true);                
+                $('.field_conjuge_cpf').prop('required', true);                
+                $('.field_conjuge_nacionalidade').prop('required', true);                
+                $('.field_conjuge_profissao').prop('required', true);                
+                $('.field_regime_bens').prop('required', true);                
+            }
+
+            function esconde_conjuge(){
+                $('.dados_conjuge').hide();
+                $('.field_conjuge_nome').prop('required', false);                
+                $('.field_conjuge_sobrenome').prop('required', false);                
+                $('.field_conjuge_rg').prop('required', false);                
+                $('.field_conjuge_cpf').prop('required', false);   
+                $('.field_conjuge_nacionalidade').prop('required', false);                
+                $('.field_conjuge_profissao').prop('required', false); 
+                $('.field_regime_bens').prop('required', false);                
+            }
+
+
+            $('.field_tipo_pessoa').on('changed.bs.select', function (e, clickedIndex) {
+                if(clickedIndex === 0){
+                    fisica();
+                } else if(clickedIndex === 1) {
+                    juridica();
+                    esconde_conjuge();
+                }
+            });
+
+            $('.field_estado_civil').on('changed.bs.select', function (e, clickedIndex) {
+                if(clickedIndex === 1 || clickedIndex === 2){
+                    mostra_conjuge();
+                } else {
+                    esconde_conjuge();
+                }
+            });
+
+            var selected_tipo_pessoa = $(".field_tipo_pessoa option:selected").val();
+            var selected_estado_civil = $( ".field_estado_civil option:selected" ).text();
+
+            if(selected_tipo_pessoa === 'Pessoa Física'){
+                fisica();
+            }else if(selected_tipo_pessoa === 'Pessoa Jurídica'){
+                juridica();
+                esconde_conjuge();
+            }
+
+            if(selected_estado_civil === 'Casado' || selected_estado_civil === 'União Estável'){
+                mostra_conjuge();
+            }else {
+                esconde_conjuge();
+            }
+
+            // ===== VALIDAÇÃO DE FORÇA DE SENHA =====
+            
+            const passwordInput = $('#arrematante_registration_plainPassword_first');
+            const passwordConfirmInput = $('#arrematante_registration_plainPassword_second');
+            const strengthContainer = $('#password-strength-container');
+            const strengthBar = $('#password-strength-bar');
+            const strengthText = $('#password-strength-text');
+            const requirementsDiv = $('#password-requirements');
+            const matchIndicator = $('#password-match-indicator');
+            const matchText = $('#password-match-text');
+
+            // Função para verificar requisitos da senha
+            function checkPasswordStrength(password) {
+                const requirements = {
+                    length: password.length >= 8,
+                    lowercase: /[a-z]/.test(password),
+                    uppercase: /[A-Z]/.test(password),
+                    number: /[0-9]/.test(password),
+                    special: /[!@#$%^&*()_+\-=\[\]{};':"\\|,.<>\/?]/.test(password)
+                };
+
+                // Atualizar indicadores visuais dos requisitos
+                updateRequirement('req-length', requirements.length);
+                updateRequirement('req-lowercase', requirements.lowercase);
+                updateRequirement('req-uppercase', requirements.uppercase);
+                updateRequirement('req-number', requirements.number);
+                updateRequirement('req-special', requirements.special, true); // opcional
+
+                // Calcular força (requisitos obrigatórios)
+                const mandatoryMet = requirements.length && requirements.lowercase && 
+                                   requirements.uppercase && requirements.number;
+                const allMet = mandatoryMet && requirements.special;
+
+                let strength = 0;
+                let strengthLabel = '';
+                let strengthColor = '';
+
+                if (!password) {
+                    strength = 0;
+                } else if (allMet) {
+                    strength = 100;
+                    strengthLabel = 'Forte';
+                    strengthColor = '#28a745'; // verde
+                } else if (mandatoryMet) {
+                    strength = 75;
+                    strengthLabel = 'Boa';
+                    strengthColor = '#17a2b8'; // azul
+                } else {
+                    const metCount = Object.values(requirements).filter(Boolean).length;
+                    strength = (metCount / 4) * 50; // máximo 50% se não atender requisitos básicos
+                    strengthLabel = 'Fraca';
+                    strengthColor = '#dc3545'; // vermelho
+                }
+
+                return { strength, strengthLabel, strengthColor, mandatoryMet };
+            }
+
+            // Função para atualizar indicador de requisito
+            function updateRequirement(elemId, isMet, isOptional = false) {
+                const elem = $('#' + elemId);
+                if (isMet) {
+                    elem.css('color', '#28a745');
+                    elem.find('i').removeClass('fa-times fa-info-circle').addClass('fa-check');
+                } else {
+                    if (isOptional) {
+                        elem.css('color', '#6c757d');
+                        elem.find('i').removeClass('fa-times fa-check').addClass('fa-info-circle');
+                    } else {
+                        elem.css('color', '#dc3545');
+                        elem.find('i').removeClass('fa-check fa-info-circle').addClass('fa-times');
+                    }
+                }
+            }
+
+            // Evento de digitação na senha
+            passwordInput.on('input keyup', function() {
+                const password = $(this).val();
+                
+                if (password.length === 0) {
+                    strengthContainer.hide();
+                    requirementsDiv.hide();
+                    return;
+                }
+
+                strengthContainer.show();
+                requirementsDiv.show();
+
+                const result = checkPasswordStrength(password);
+                
+                strengthBar.css({
+                    'width': result.strength + '%',
+                    'background-color': result.strengthColor
+                });
+                
+                strengthText.text(result.strengthLabel).css('color', result.strengthColor);
+
+                // Verificar correspondência com confirmação
+                checkPasswordMatch();
+            });
+
+            // Evento de digitação na confirmação de senha
+            passwordConfirmInput.on('input keyup', function() {
+                checkPasswordMatch();
+            });
+
+            // Função para verificar se as senhas coincidem
+            function checkPasswordMatch() {
+                const password = passwordInput.val();
+                const passwordConfirm = passwordConfirmInput.val();
+
+                if (!passwordConfirm || passwordConfirm.length === 0) {
+                    matchIndicator.hide();
+                    return;
+                }
+
+                matchIndicator.show();
+
+                if (password === passwordConfirm) {
+                    matchText.html('<i class="fas fa-check-circle"></i> As senhas coincidem')
+                             .css('color', '#28a745')
+                             .css('font-weight', 'bold');
+                } else {
+                    matchText.html('<i class="fas fa-times-circle"></i> As senhas não coincidem')
+                             .css('color', '#dc3545')
+                             .css('font-weight', 'bold');
+                }
+            }
+
+            // Validação no submit do formulário de cadastro (não interceptar login do topo / busca)
+            $('#arrematante_registration').on('submit', function(e) {
+                const password = passwordInput.val();
+                const result = checkPasswordStrength(password);
+                
+                if (!result.mandatoryMet) {
+                    e.preventDefault();
+                    $.confirm({
+                        title: '<i class="fas fa-exclamation-triangle" style="color: #000 !important;"></i> <span style="color: #000 !important;">Senha Inválida</span>',
+                        content: '<div style="text-align: left;color: #000 !important;">' +
+                                 '<p><b>A senha não atende aos requisitos mínimos de segurança:</b></p>' +
+                                 '<ul style="list-style: none; padding-left: 0;color: #000 !important;">' +
+                                 '<li><i class="fas fa-check text-success"></i> Mínimo de 8 caracteres</li>' +
+                                 '<li><i class="fas fa-check text-success"></i> Pelo menos uma letra minúscula</li>' +
+                                 '<li><i class="fas fa-check text-success"></i> Pelo menos uma letra maiúscula</li>' +
+                                 '<li><i class="fas fa-check text-success"></i> Pelo menos um número</li>' +
+                                 '</ul></div>',
+                        type: 'red',
+                        typeAnimated: true,
+                        buttons: {
+                            ok: {
+                                text: 'OK',
+                                btnClass: 'btn-danger'
+                            }
+                        }
+                    });
+                    return false;
+                }
+
+                const passwordConfirm = passwordConfirmInput.val();
+                if (password !== passwordConfirm) {
+                    e.preventDefault();
+                    $.confirm({
+                        title: '<i class="fas fa-exclamation-triangle"></i> Senhas Não Coincidem',
+                        content: 'As senhas informadas não são iguais. Por favor, verifique os campos de senha e confirmação.',
+                        type: 'orange',
+                        typeAnimated: true,
+                        buttons: {
+                            ok: {
+                                text: 'OK',
+                                btnClass: 'btn-warning',
+                                action: function() {
+                                    passwordConfirmInput.focus();
+                                }
+                            }
+                        }
+                    });
+                    return false;
+                }
+            });
+
+        });
+    </script>
+        <script src="/bundles/leilaoprocore/js/eventsource.min.js"></script>
+        <script src="https://js.pusher.com/7.0/pusher.min.js"></script>
+        <script src="https://cdn.onesignal.com/sdks/OneSignalSDK.js" async=""></script>
+<script>
+  var OneSignal = window.OneSignal || [];
+  OneSignal.push(function() {
+    OneSignal.init({
+      appId: "fe095652-7a4e-43f7-a31d-2419d92ef330",
+      promptOptions: {
+        /* These prompt options values configure both the HTTP prompt and the HTTP popup. */
+        /* actionMessage limited to 90 characters */
+        actionMessage: "Gostariamos de lhe notificar sobre nossos próximos leilões.",
+        /* acceptButtonText limited to 15 characters */
+        acceptButtonText: "PERMITIR",
+        /* cancelButtonText limited to 15 characters */
+        cancelButtonText: "NÃO, OBRIGADO!"
+      }
+    });
+    OneSignal.showSlidedownPrompt();
+  });
+</script>
+        <script> 
+            var $buoop = {required:{e:-4,f:-5,o:-6,s:-3,c:-6},insecure:true,unsupported:true,api:2022.10, text: "SEU NAVEGADOR, {brow_name}, ESTÁ DESATUALIZADO E O SITE NÃO VAI FUNCIONAR CORRETAMENTE! POR FAVOR, ATUALIZE ANTES DE CONTINUAR! <a{up_but}>ATUALIZAR NAVEGADOR</a>",reminder: 0, noclose:true }; 
+            function $buo_f(){ 
+             var e = document.createElement("script"); 
+             e.src = "//browser-update.org/update.min.js"; 
+             document.body.appendChild(e);
+            };
+            try {document.addEventListener("DOMContentLoaded", $buo_f,false)}
+            catch(e){window.attachEvent("onload", $buo_f)}
+        </script>
+        
+        <script>
+            function playSound(filename){
+                var mp3Source = '<source src="' + filename + '" type="audio/mpeg">';
+                var embedSource = '<embed hidden="true" autostart="true" loop="false" src="' + filename +'">';
+                document.getElementById("sound").innerHTML='<audio autoplay="autoplay">' + mp3Source + embedSource + '</audio>';
+            }
+        </script>
+        <script>
+            function CurrencyFormat(number)
+            {
+               var decimalplaces = 2;
+               var decimalcharacter = ",";
+               var thousandseparater = ".";
+               number = parseFloat(number);
+               var sign = number < 0 ? "-" : "";
+               var formatted = new String(number.toFixed(decimalplaces));
+               if( decimalcharacter.length && decimalcharacter != "." ) { formatted = formatted.replace(/\./,decimalcharacter); }
+               var integer = "";
+               var fraction = "";
+               var strnumber = new String(formatted);
+               var dotpos = decimalcharacter.length ? strnumber.indexOf(decimalcharacter) : -1;
+               if( dotpos > -1 )
+               {
+                  if( dotpos ) { integer = strnumber.substr(0,dotpos); }
+                  fraction = strnumber.substr(dotpos+1);
+               }
+               else { integer = strnumber; }
+               if( integer ) { integer = String(Math.abs(integer)); }
+               while( fraction.length < decimalplaces ) { fraction += "0"; }
+               temparray = new Array();
+               while( integer.length > 3 )
+               {
+                  temparray.unshift(integer.substr(-3));
+                  integer = integer.substr(0,integer.length-3);
+               }
+               temparray.unshift(integer);
+               integer = temparray.join(thousandseparater);
+               return sign + integer + decimalcharacter + fraction;
+            }
+            
+            function numberToReal(numero) {
+                var numero = numero.toFixed(2).split('.');
+                numero[0] = "R$ " + numero[0].split(/(?=(?:...)*$)/).join('.');
+                return numero.join(',');
+            }
+        </script>
+        <script>
+            $(document).ready(function(){
+                function verificaConexao(){
+                    var online = navigator.onLine; // true ou false, (há, não há conexão à internet)
+                    if(online === false) {
+                        $.confirm({
+                            title: 'SEM CONEXÃO',
+                            content: 'VOCÊ NÃO ESTÁ CONECTADO À INTERNET, VERIFIQUE SUA CONEXÃO',
+                            icon: 'fas fa-exclamation-triangle',
+                            theme: 'modern',
+                            type: 'red',
+                            autoClose: 'fecharAction|5000',
+                            buttons: {
+                                fecharAction: {
+                                    text: 'FECHAR',
+                                    action: function () {}
+                                }
+                            }
+                        });
+                    }
+                };    
+
+                setInterval(function(){
+                    verificaConexao();
+                }, 10000);
+            });
+        </script>
+        <!-- CSS -->
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orestbida/cookieconsent@3/dist/cookieconsent.css">
+    </head>
+    <body>
+                
+        <div id="topo">
+    <div id="navbar-container">
+                    <div class="navigation-leilao" style="background-image: url('/uploads/media/default/0001/54/babcf9a61392de76fd93499e795866d024188ef8.png');">
+                    <div id="menu-header" class="d-none d-sm-block">
+                <div class="container-fluid">
+                    <div class="row">
+                        <div class="col-4 my-auto">
+                            <a href="/leilao/auditorio-360"><i class="demo-icon icon-360-2"></i></a>
+                        </div>
+                        <div class="col-8 my-auto">
+                            <ul class="list-inline float-right">
+                                                                                                    <li class="list-inline-item"><i class="fas fa-phone"></i> <a target="_blank" href="tel:61994452031">(61) 99445-2031</a> | </li>
+                                                                                                    <li class="list-inline-item"><a target="_blank" href="https://itunes.apple.com/br/app/bsb-leil%C3%B5es/id1465196897?mt=8"><i class="fa-brands fa-app-store"></i></a></li>
+                                                                                                    <li class="list-inline-item"><a target="_blank" href="https://play.google.com/store/apps/details?id=br.com.artisticweb.bsbleiloes"><i class="fa-brands fa-google-play"></i></a></li>
+                                                                                                    <li class="list-inline-item"><a target="_blank" href="https://www.facebook.com/Bsbleiloes"><i class="fa-brands fa-facebook"></i></a></li>
+                                                                                                                                                                                                    <li class="list-inline-item"><a target="_blank" href="https://www.youtube.com/@bsbleiloescasadeleiloes4171"><i class="fa-brands fa-youtube"></i></a></li>
+                                                                <li class="list-inline-item"><a href="/cdn-cgi/l/email-protection#ceacbdaca2aba7a2a1abbd8ea9a3afa7a2e0ada1a3"><i class="fas fa-envelope"></i></a></li>
+                                                                    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+                                        $(document).ready(function(){  
+                                            // Toggle password functionality
+                                            $('[data-toggle-password-topo]').off('click.topoToggle').on('click.topoToggle', function() {
+                                                var container = $(this).closest('.password-toggle-topo-container');
+                                                var passwordInput = container.find('input[type="password"], input[type="text"]');
+                                                var showIcon = $(this).find('.show-password');
+                                                var hideIcon = $(this).find('.hide-password');
+
+                                                if (passwordInput.length) {
+                                                    if (passwordInput.attr('type') === 'password') {
+                                                        passwordInput.attr('type', 'text');
+                                                        showIcon.hide();
+                                                        hideIcon.show();
+                                                    } else {
+                                                        passwordInput.attr('type', 'password');
+                                                        showIcon.show();
+                                                        hideIcon.hide();
+                                                    }
+                                                }
+                                            });
+                                            
+                                            // Prevenir que o dropdown feche ao clicar no formulário
+                                            $('.dropdown-menu.dropdown-login').on('click', function(e) {
+                                                e.stopPropagation();
+                                            });
+                                        });
+                                    </script>
+                                    <!-- Dropdown do login -->
+                                    <li class="list-inline-item ml-4 dropdown">
+                                        <button type="button" class="btn btn-dark btn-round dropdown-toggle" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                            <i class="material-icons">account_circle</i> 
+                                            LOGIN
+                                        </button>
+                                        <div class="dropdown-menu dropdown-menu-right dropdown-login p-3" style="min-width: 300px;">
+                                            <!-- Formulário de login dentro do dropdown -->
+                                            <form id="form-login-topo" class="form mb-0" method="post" action="/arrematante/login">
+                                                <div class="form-group bmd-form-group pt-0 mb-3">
+                                                    <div class="input-group">
+                                                        <div class="input-group-prepend">
+                                                            <span class="input-group-text">
+                                                                <i class="material-icons">account_circle</i>
+                                                            </span>
+                                                        </div>
+                                                        <input type="text" class="form-control" id="username" name="_username" value="" placeholder="Usuário ou Email" required>
+                                                    </div>
+                                                </div>
+                                                <div class="form-group bmd-form-group mb-3 pt-0">
+                                                    <div class="input-group password-toggle-topo-container" style="position: relative;">
+                                                        <div class="input-group-prepend">
+                                                            <span class="input-group-text">
+                                                                <i class="material-icons">lock</i>
+                                                            </span>
+                                                        </div>
+                                                        <input type="password" class="form-control" id="topo_password" name="_password" placeholder="Senha" style="padding-right:45px;" required>
+                                                        <button type="button" class="password-toggle-topo-btn" 
+                                                                        style="position: absolute; right: 10px; top: 50%; transform: translateY(-50%); background: none; border: none; cursor: pointer; color: inherit; font-size: 18px; z-index: 10; padding: 5px; display: flex; align-items: center; justify-content: center;"
+                                                                        data-toggle-password-topo>
+                                                                <span class="show-password"><i class="fas fa-eye-slash"></i></span>
+                                                                <span class="hide-password" style="display: none;"><i class="fas fa-eye"></i></span>
+                                                        </button>
+                                                        <input type="hidden" name="_csrf_token" value="39e585c9ca623bcfb140c531681.2uNXZvLoCw7JGZ-g2e1vc2KGW0dbDz-u_U8i885vmEg.kq4aLYaOXVuva-7WidgmCQa-bBViTGmeknlyh-Mg1HughTwvq6tJTKtb3g">
+                                                                                                                <input type="hidden" name="_target_path" id="topo_target_path" value="/arrematante/cadastro">
+                                                        <script>
+                                                            (function () {
+                                                                var form = document.getElementById('form-login-topo');
+                                                                var el = document.getElementById('topo_target_path');
+                                                                if (!el) return;
+                                                                var sync = function () {
+                                                                    el.value = window.location.pathname + window.location.search + window.location.hash;
+                                                                };
+                                                                sync();
+                                                                if (form) {
+                                                                    form.addEventListener('submit', sync);
+                                                                }
+                                                            })();
+                                                        </script>
+                                                    </div>
+                                                </div>
+                                                <div class="form-check form-check-inline">
+                                                    <label class="form-check-label">
+                                                        <input type="checkbox" id="_remember_me" name="_remember_me" class="form-check-input"> Permanecer conectado
+                                                        <span class="form-check-sign">
+                                                            <span class="check"></span>
+                                                        </span>
+                                                    </label>
+                                                </div>  
+                                                <div class="form-group bmd-form-group pt-0">
+                                                    <div class="text-right">
+                                                        <a href="/arrematante/redefinir-senha">Esqueceu a senha?</a>
+                                                    </div>
+                                                </div>
+                                                <div class="text-center">
+                                                    <button type="submit" form="form-login-topo" class="btn btn-block btn-primary btn-round">ENTRAR</button>
+                                                </div>
+                                            </form>
+                                            <p class="text-center text-muted my-2 mb-0" style="font-size:.85rem;">ou</p>
+                                            <button type="button" class="btn btn-block btn-dark btn-round" id="btnPasskeyLoginTopo">
+                                                <i class="fa-solid fa-key"></i> Entrar com Chave de Segurança
+                                            </button>
+                                            <p id="passkey-status-topo" class="text-center text-muted mt-2 mb-0" style="font-size:.85rem; min-height:18px;"></p>
+                                        </div>
+                                    </li>
+                                    <script>
+                                    (function () {
+                                        var passkeyBtn = document.getElementById('btnPasskeyLoginTopo');
+                                        var status = document.getElementById('passkey-status-topo');
+                                        if (!passkeyBtn) return;
+
+                                        if (!window.PublicKeyCredential) {
+                                            passkeyBtn.disabled = true;
+                                            status.textContent = 'Passkey não suportada neste navegador.';
+                                            return;
+                                        }
+
+                                        passkeyBtn.addEventListener('click', async function () {
+                                            passkeyBtn.disabled = true;
+                                            status.className = 'text-center text-muted mt-2 mb-0';
+                                            status.textContent = 'Aguardando autenticador…';
+
+                                            try {
+                                                var optRes = await fetch('/arrematante/passkey/login/options', {
+                                                    method: 'POST',
+                                                    headers: { 'X-Requested-With': 'XMLHttpRequest' }
+                                                });
+                                                if (!optRes.ok) throw new Error('Falha ao obter opções.');
+                                                var args = await optRes.json();
+                                                var pubKey = args.publicKey;
+                                                pubKey.challenge = _b64ToBuffer(pubKey.challenge);
+                                                if (pubKey.allowCredentials) {
+                                                    pubKey.allowCredentials = pubKey.allowCredentials.map(function (c) {
+                                                        return Object.assign({}, c, { id: _b64ToBuffer(c.id) });
+                                                    });
+                                                }
+
+                                                var assertion = await navigator.credentials.get({ publicKey: pubKey });
+                                                var body = {
+                                                    id: assertion.id,
+                                                    rawId: _bufToB64(assertion.rawId),
+                                                    type: assertion.type,
+                                                    response: {
+                                                        clientDataJSON: _bufToB64(assertion.response.clientDataJSON),
+                                                        authenticatorData: _bufToB64(assertion.response.authenticatorData),
+                                                        signature: _bufToB64(assertion.response.signature),
+                                                        userHandle: assertion.response.userHandle ? _bufToB64(assertion.response.userHandle) : null
+                                                    }
+                                                };
+
+                                                var verRes = await fetch('/arrematante/passkey/login/verify?_target_path=' + encodeURIComponent(window.location.href), {
+                                                    method: 'POST',
+                                                    headers: { 'Content-Type': 'application/json', 'X-Requested-With': 'XMLHttpRequest' },
+                                                    body: JSON.stringify(body),
+                                                    redirect: 'follow'
+                                                });
+
+                                                if (verRes.redirected) {
+                                                    window.location.href = verRes.url;
+                                                    return;
+                                                }
+                                                if (verRes.ok) {
+                                                    window.location.href = window.location.href;
+                                                    return;
+                                                }
+                                                var err = await verRes.json().catch(function () { return {}; });
+                                                throw new Error(err.error || 'Falha na autenticação.');
+                                            } catch (e) {
+                                                status.className = 'text-center text-danger mt-2 mb-0';
+                                                status.textContent = e.name === 'NotAllowedError' ? 'Operação cancelada.' : (e.message || 'Erro.');
+                                                passkeyBtn.disabled = false;
+                                            }
+                                        });
+
+                                        function _b64ToBuffer(b64url) {
+                                            var b64 = b64url.replace(/-/g, '+').replace(/_/g, '/');
+                                            while (b64.length % 4) b64 += '=';
+                                            var bin = atob(b64);
+                                            var buf = new Uint8Array(bin.length);
+                                            for (var i = 0; i < bin.length; i++) buf[i] = bin.charCodeAt(i);
+                                            return buf.buffer;
+                                        }
+                                        function _bufToB64(buf) {
+                                            var bytes = new Uint8Array(buf);
+                                            var bin = '';
+                                            bytes.forEach(function (b) { bin += String.fromCharCode(b); });
+                                            return btoa(bin).replace(/\+/g, '-').replace(/\//g, '_').replace(/=/g, '');
+                                        }
+                                    })();
+                                    </script>
+                                    <li class="list-inline-item"><a class="btn btn-dark btn-round" href="/arrematante/cadastro"><i class="fas fa-user-plus"></i> CADASTRE-SE</a></li>
+                                                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <nav class="navbar navbar-default navbar-expand-lg">
+              <div class="container-fluid">
+                <div class="navbar-translate">
+                    <a class="navbar-brand d-block d-sm-none" href="#0">BSB Leilões</a>
+                    <button class="navbar-toggler" type="button" data-toggle="collapse" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="sr-only">Toggle navigation</span>
+                        <span class="navbar-toggler-icon"></span>
+                        <span class="navbar-toggler-icon"></span>
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                </div>
+                <div class="collapse navbar-collapse">
+                    <ul id="menu-principal" class="navbar-nav">
+                        <li class="nav-item nav-home">
+                            <a href="/" class="nav-link">HOME</a>
+                        </li>
+                                                    <li class="nav-item nav-leiloes dropdown">
+                                <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownMenuLeiloes" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                  LEILÕES
+                                </a>
+                                <div class="dropdown-menu" aria-labelledby="navbarDropdownMenuLeiloes">
+                                    <a href="/leilao/proximos" class="dropdown-item">PRÓXIMOS</a>
+                                    <a href="/leilao/encerrados" class="dropdown-item">ENCERRADOS</a>
+                                </div>
+                            </li>
+                                                <li class="nav-item nav-venda-direta">
+                            <a href="/venda-direta" class="nav-link">VENDA DIRETA</a>
+                        </li>
+                        <li class="nav-item nav-quem-somos">
+                                                            <a href="/quem-somos" class="nav-link">QUEM SOMOS</a>
+                                                    </li>
+                        <li class="nav-item nav-quero-vender">
+                            <a href="/quero-vender" class="nav-link">QUERO VENDER</a>
+                        </li>
+                                                                            <li class="nav-item nav-videos">
+                                                                <a href="https://www.youtube.com/@bsbleiloescasadeleiloes4171" class="nav-link" target="_blank" rel="noopener">VÍDEOS</a>
+                            </li>
+                            
+                        <li class="nav-item nav-contato">
+                            <a href="/contato" class="nav-link">CONTATO</a>
+                        </li>
+                    </ul>
+
+                    <form class="form-inline ml-auto" method="get" action="/busca-avancada">
+                        <div class="form-group no-border">
+                          <input type="text" name="busca" class="form-control" placeholder="Busca">
+                        </div>
+                        <button type="submit" class="btn btn-white btn-just-icon btn-round">
+                            <i class="material-icons">search</i>
+                        </button>
+                    </form>
+                </div>
+              </div>
+            </nav>
+            <div class="container-fluid">
+              <div class="row">    
+                    <div class="col-12 col-md-6 col-lg-4 my-auto">
+                        <a href="/">
+                                                            <img loading="lazy" src="/uploads/media/default/0004/94/962256ed3018d6eb7aca6aa780294b8d90a0cd36.png" alt="BSB Leilões" class="img-fluid logotipo" />
+                                                    </a>
+                    </div>
+                    <div class="d-none d-lg-block col-lg-4 col-xl-5">
+
+                    </div>
+                    <div id="login" class="d-none d-md-block col-md-6 col-lg-4 col-xl-3">
+                              
+                    </div>
+                </div>
+            </div>  
+        </div>
+    </div>
+                                                                                                                                                                                                                                                                                                                                    
+                                
+        <div id="menu-categorias-novo" class="container-fluid d-none d-sm-block" style="padding: 20px 15px; position: relative;">
+            <div class="row">
+                <div class="col-12">
+                    <div class="categoria-carousel-wrapper" style="position: relative; width: 100%;">
+                        <!-- Botão anterior -->
+                        <button class="carousel-btn carousel-btn-prev" onclick="scrollCarousel('prev')">
+                            <i class="fas fa-chevron-left"></i>
+                        </button>
+                        
+                        <!-- Container do carrossel -->
+                        <div class="categoria-carousel-container" id="categoria-carousel">
+                            <div class="categoria-carousel-track" id="carousel-track">
+                                                                                                        <div class="categoria-card">
+                                        <a href="/leilao/lotes/diversos" class="categoria-link">
+                                            <div class="categoria-icon">
+                                                <i class="fas fas fa-laptop"></i>
+                                            </div>
+                                            <div class="categoria-text">
+                                                DIVERSOS
+                                            </div>
+                                            <div class="categoria-count">
+                                                613 itens
+                                            </div>
+                                        </a>
+                                    </div>
+                                                                                                        <div class="categoria-card">
+                                        <a href="/leilao/lotes/veiculos" class="categoria-link">
+                                            <div class="categoria-icon">
+                                                <i class="fas fas fa-car-side"></i>
+                                            </div>
+                                            <div class="categoria-text">
+                                                VEÍCULOS
+                                            </div>
+                                            <div class="categoria-count">
+                                                2 itens
+                                            </div>
+                                        </a>
+                                    </div>
+                                                                                                        <div class="categoria-card">
+                                        <a href="/leilao/lotes/imoveis" class="categoria-link">
+                                            <div class="categoria-icon">
+                                                <i class="fas fas fa-hotel"></i>
+                                            </div>
+                                            <div class="categoria-text">
+                                                IMÓVEIS
+                                            </div>
+                                            <div class="categoria-count">
+                                                1 item
+                                            </div>
+                                        </a>
+                                    </div>
+                                                                                                        <div class="categoria-card">
+                                        <a href="/leilao/lotes/animais" class="categoria-link">
+                                            <div class="categoria-icon">
+                                                <i class="fas fas fa-horse"></i>
+                                            </div>
+                                            <div class="categoria-text">
+                                                ANIMAIS
+                                            </div>
+                                            <div class="categoria-count">
+                                                0 itens
+                                            </div>
+                                        </a>
+                                    </div>
+                                                                                                        <div class="categoria-card">
+                                        <a href="/leilao/lotes/eletronicos" class="categoria-link">
+                                            <div class="categoria-icon">
+                                                <i class="fas fas fa-tv"></i>
+                                            </div>
+                                            <div class="categoria-text">
+                                                ELETRÔNICOS
+                                            </div>
+                                            <div class="categoria-count">
+                                                0 itens
+                                            </div>
+                                        </a>
+                                    </div>
+                                                                                                        <div class="categoria-card">
+                                        <a href="/leilao/lotes/equipamentos" class="categoria-link">
+                                            <div class="categoria-icon">
+                                                <i class="fas fas fa-plug"></i>
+                                            </div>
+                                            <div class="categoria-text">
+                                                EQUIPAMENTOS
+                                            </div>
+                                            <div class="categoria-count">
+                                                0 itens
+                                            </div>
+                                        </a>
+                                    </div>
+                                                                                                        <div class="categoria-card">
+                                        <a href="/leilao/lotes/maquinas" class="categoria-link">
+                                            <div class="categoria-icon">
+                                                <i class="fas fas fa-tractor"></i>
+                                            </div>
+                                            <div class="categoria-text">
+                                                MÁQUINAS
+                                            </div>
+                                            <div class="categoria-count">
+                                                0 itens
+                                            </div>
+                                        </a>
+                                    </div>
+                                                                                                        <div class="categoria-card">
+                                        <a href="/leilao/lotes/material-de-construcao" class="categoria-link">
+                                            <div class="categoria-icon">
+                                                <i class="fas fas fa-paint-roller"></i>
+                                            </div>
+                                            <div class="categoria-text">
+                                                MATERIAL DE CONSTRUÇÃO
+                                            </div>
+                                            <div class="categoria-count">
+                                                0 itens
+                                            </div>
+                                        </a>
+                                    </div>
+                                                                                                        <div class="categoria-card">
+                                        <a href="/leilao/lotes/sucatas" class="categoria-link">
+                                            <div class="categoria-icon">
+                                                <i class="fas fas fa-oil-can"></i>
+                                            </div>
+                                            <div class="categoria-text">
+                                                SUCATAS
+                                            </div>
+                                            <div class="categoria-count">
+                                                0 itens
+                                            </div>
+                                        </a>
+                                    </div>
+                                                            </div>
+                        </div>
+                        
+                        <!-- Botão próximo -->
+                        <button class="carousel-btn carousel-btn-next" onclick="scrollCarousel('next')">
+                            <i class="fas fa-chevron-right"></i>
+                        </button>
+                    </div>
+                </div>                
+            </div>                 
+        </div>
+        <style>
+            /* Garantir que os botões do carrossel sejam sempre visíveis */
+            .carousel-btn {
+                display: flex !important;
+                position: absolute;
+                z-index: 1000;
+                background: rgba(255, 255, 255, 0.95) !important;
+                border: none !important;
+                border-radius: 50% !important;
+                width: 50px;
+                height: 50px;
+                align-items: center;
+                justify-content: center;
+                font-size: 20px;
+                color: #007bff !important;
+                cursor: pointer;
+                transition: all 0.3s ease;
+                box-shadow: 0 4px 15px rgba(0,0,0,0.15) !important;
+            }
+            .carousel-btn:hover {
+                background: white !important;
+                transform: scale(1.1);
+                box-shadow: 0 6px 20px rgba(0,0,0,0.2) !important;
+            }
+            .carousel-btn-prev {
+                left: 10px !important;
+                top: 50%;
+                transform: translateY(-50%);
+            }
+            .carousel-btn-next {
+                right: 10px !important;
+                top: 50%;
+                transform: translateY(-50%);
+            }
+            /* Garantir o posicionamento correto do wrapper */
+            .categoria-carousel-wrapper {
+                position: relative !important;
+                min-height: 120px;
+            }
+        </style>
+        <script>
+            let currentPosition = 0;
+            let cardWidth = 0;
+            let visibleCards = 0;
+            let totalCards = 0;
+            
+            function initCarousel() {
+                const container = document.getElementById('categoria-carousel');
+                const track = document.getElementById('carousel-track');
+                const cards = track ? track.querySelectorAll('.categoria-card') : [];
+                const prevBtn = document.querySelector('.carousel-btn-prev');
+                const nextBtn = document.querySelector('.carousel-btn-next');
+                
+                if (!container || !track || cards.length === 0) {
+                    console.log('Carrossel de categorias: Elementos não encontrados ou sem cards');
+                    return;
+                }
+                
+                // Resetar posição para o início
+                currentPosition = 0;
+                track.style.transform = 'translateX(0)';
+                
+                totalCards = cards.length;
+                
+                // Calcular dimensões considerando larguras variáveis dos cards
+                const containerWidth = container.offsetWidth;
+                
+                // Calcular largura total necessária para todos os cards
+                let totalCardsWidth = 0;
+                let maxCardWidth = 0;
+                
+                cards.forEach((card, index) => {
+                    const cardStyle = getComputedStyle(card);
+                    const cardWidth = card.offsetWidth + parseFloat(cardStyle.marginLeft) + parseFloat(cardStyle.marginRight);
+                    totalCardsWidth += cardWidth;
+                    maxCardWidth = Math.max(maxCardWidth, cardWidth);
+                    
+                    // Para o gap entre os cards (15px conforme CSS)
+                    if (index < cards.length - 1) {
+                        totalCardsWidth += 15;
+                    }
+                });
+                
+                // Usar a maior largura de card como referência para navegação
+                cardWidth = maxCardWidth || 150; // fallback
+                
+                // Calcular quantos cards cabem visualmente (mais conservador)
+                visibleCards = Math.floor(containerWidth / cardWidth);
+                
+                // Verificar se o conteúdo transborda o container
+                const needsCarousel = totalCardsWidth > containerWidth;
+                
+                // Sempre mostrar os botões inicialmente
+                if (prevBtn && nextBtn) {
+                    prevBtn.style.display = 'flex';
+                    nextBtn.style.display = 'flex';
+                    
+                    // Verificar se realmente precisa dos botões baseado no overflow
+                    if (!needsCarousel) {
+                        // Se não transbordar, centralizar cards e desabilitar botões
+                        track.style.justifyContent = 'center';
+                        prevBtn.style.opacity = '0.3';
+                        nextBtn.style.opacity = '0.3';
+                        prevBtn.style.cursor = 'not-allowed';
+                        nextBtn.style.cursor = 'not-allowed';
+                        prevBtn.disabled = true;
+                        nextBtn.disabled = true;
+                    } else {
+                        // Habilitar navegação
+                        track.style.justifyContent = 'flex-start';
+                        prevBtn.disabled = false;
+                        nextBtn.disabled = false;
+                        // Ajustar visibleCards baseado na necessidade real
+                        visibleCards = Math.max(1, Math.floor(totalCards * containerWidth / totalCardsWidth));
+                    }
+                }
+                
+                updateButtonsState();
+            }
+            
+            function scrollCarousel(direction) {
+                const track = document.getElementById('carousel-track');
+                const prevBtn = document.querySelector('.carousel-btn-prev');
+                const nextBtn = document.querySelector('.carousel-btn-next');
+                
+                // Não fazer nada se os botões estão desabilitados
+                if ((direction === 'prev' && prevBtn && prevBtn.disabled) || 
+                    (direction === 'next' && nextBtn && nextBtn.disabled)) {
+                    return;
+                }
+                
+                const maxPosition = Math.max(0, totalCards - visibleCards);
+                
+                if (direction === 'next' && currentPosition < maxPosition) {
+                    currentPosition++;
+                } else if (direction === 'prev' && currentPosition > 0) {
+                    currentPosition--;
+                }
+                
+                const translateX = -(currentPosition * cardWidth);
+                track.style.transform = `translateX(${translateX}px)`;
+                
+                updateButtonsState();
+            }
+            
+            function updateButtonsState() {
+                const prevBtn = document.querySelector('.carousel-btn-prev');
+                const nextBtn = document.querySelector('.carousel-btn-next');
+                const maxPosition = Math.max(0, totalCards - visibleCards);
+                
+                if (prevBtn && nextBtn) {
+                    // Se os botões estão desabilitados (sem necessidade de carrossel), não alterar estado
+                    if (prevBtn.disabled) {
+                        return;
+                    }
+                    
+                    // Atualizar estado dos botões baseado na posição atual
+                    if (currentPosition === 0) {
+                        prevBtn.style.opacity = '0.5';
+                        prevBtn.style.cursor = 'not-allowed';
+                    } else {
+                        prevBtn.style.opacity = '1';
+                        prevBtn.style.cursor = 'pointer';
+                    }
+                    
+                    if (currentPosition >= maxPosition) {
+                        nextBtn.style.opacity = '0.5';
+                        nextBtn.style.cursor = 'not-allowed';
+                    } else {
+                        nextBtn.style.opacity = '1';
+                        nextBtn.style.cursor = 'pointer';
+                    }
+                }
+            }
+            
+            // Inicializar quando a página carregar
+            document.addEventListener('DOMContentLoaded', function() {
+                // Delay pequeno para garantir que os estilos CSS foram aplicados
+                setTimeout(initCarousel, 100);
+            });
+            
+            // Garantir inicialização após carregamento completo
+            window.addEventListener('load', function() {
+                setTimeout(initCarousel, 200);
+            });
+            
+            // Reinicializar no resize
+            window.addEventListener('resize', function() {
+                // Resetar para o início
+                currentPosition = 0;
+                const track = document.getElementById('carousel-track');
+                if (track) {
+                    track.style.transform = 'translateX(0)';
+                    track.style.justifyContent = 'flex-start';
+                }
+                
+                // Resetar estado dos botões
+                const prevBtn = document.querySelector('.carousel-btn-prev');
+                const nextBtn = document.querySelector('.carousel-btn-next');
+                if (prevBtn && nextBtn) {
+                    prevBtn.disabled = false;
+                    nextBtn.disabled = false;
+                    prevBtn.style.opacity = '1';
+                    nextBtn.style.opacity = '1';
+                    prevBtn.style.cursor = 'pointer';
+                    nextBtn.style.cursor = 'pointer';
+                }
+                
+                // Delay para garantir que as dimensões sejam recalculadas
+                setTimeout(initCarousel, 150);
+            });
+            
+            // Suporte para navegação por teclado
+            document.addEventListener('keydown', function(e) {
+                if (e.key === 'ArrowLeft') {
+                    scrollCarousel('prev');
+                } else if (e.key === 'ArrowRight') {
+                    scrollCarousel('next');
+                }
+            });
+            
+            // Suporte para swipe em dispositivos touch
+            let startX = 0;
+            let currentX = 0;
+            let isDragging = false;
+            
+            const track = document.getElementById('carousel-track');
+            if (track) {
+                track.addEventListener('touchstart', function(e) {
+                    startX = e.touches[0].clientX;
+                    isDragging = true;
+                });
+                
+                track.addEventListener('touchmove', function(e) {
+                    if (!isDragging) return;
+                    currentX = e.touches[0].clientX;
+                });
+                
+                track.addEventListener('touchend', function() {
+                    if (!isDragging) return;
+                    
+                    const diffX = startX - currentX;
+                    if (Math.abs(diffX) > 50) { // Minimum swipe distance
+                        if (diffX > 0) {
+                            scrollCarousel('next');
+                        } else {
+                            scrollCarousel('prev');
+                        }
+                    }
+                    
+                    isDragging = false;
+                });
+            }
+        </script>
+                    
+</div>
+        
+            
+    
+    
+    <div id="conteudo" class="container-fluid">
+        <div class="row">
+            <div class="col-12 ml-auto mr-auto">
+                                    <nav aria-label="breadcrumb" role="navigation" class="modern-breadcrumb">
+                        <ol class="breadcrumb">
+                          <li class="breadcrumb-item"><a href="/"><i class="fa fa-home fa-fw"></i> HOME</a></li>
+                          <li class="breadcrumb-item active" aria-current="page">CADASTRO</li>
+                        </ol>
+                    </nav>
+                      
+                <div class="card card-conteudo card-cadastro">
+                    <div class="card-body">
+                        <div class="row">
+                            <div class="col-12">
+                                <h2 class="card-title">CADASTRO</h2>
+                                <p>Utilize o formulário abaixo para efetuar seu cadastro. Campos com <span class="text-danger"><b>*</b></span> são de preencimento obrigatório. No campo e-mail se possível evite utilizar emails <b>hotmail.com</b>, <b>live.com</b> e <b>outlook.com</b>, eventualmente os emails do sistema são bloqueados por estes provedores.</p>
+                                <p class="text-danger"><b>ATENÇÃO, após o preenchimento dos dados será necessário o envio de documentos, para que o cadastro seja aprovado é necessário que sejam observados os seguintes itens:</b></p>
+                                <div class="alert alert-warning">
+                                    1 - Os arquivos enviados devem estar legíveis<br>
+                                    2 - O Comprovante de Endereço não poderá ser superior a 30 dias da data do cadastro.<br>
+                                    3 - O comprovante deverá estar em nome do titular do cadastro ou ter em anexo declaração do terceiro que o mesmo tem residência no endereço declarado.<br>
+                                    4 - É proibido juntar imagens diferente dos documentos solicitados, sob pena de não homologação do cadastro.
+                                </div>
+                            </div>
+                        </div>
+                        <form name="arrematante_registration" method="post">
+                            <div class="row">
+                                <div class="col-12">
+                                                                    </div>
+                            </div>
+                            <div class="row">    
+                                <div class="col-12">
+                                    <h2><i class="far fa-user-circle"></i> DADOS PESSOAIS</h2>
+                                </div>
+                            </div>
+                            <div class="row">    
+                                <div class="col-12">
+                                    <div class="form-group bmd-form-group">
+                                        <select id="arrematante_registration_tipo" name="arrematante_registration[tipo]" class="field_tipo_pessoa selectpicker" data-style="select-with-transition"><option value="Pessoa Física">Pessoa Física</option><option value="Pessoa Jurídica">Pessoa Jurídica</option></select>
+                                        
+                                        <div class="form-error">
+                                            
+                                        </div>
+                                    </div>
+                                </div>    
+                                <div class="col-12 cdv">
+                                    <div class="form-check">
+                                        <label class="form-check-label">
+                                            <input type="checkbox" id="arrematante_registration_cdv" name="arrematante_registration[cdv]" class="form-check-input" value="1" />
+                                            <label for="arrematante_registration_cdv">Marque esta opção caso seja Centro de Desmanche de Veículos</label>
+                                            <span class="form-check-sign">
+                                                <span class="check"></span>
+                                            </span>
+                                        </label>
+                                    </div>
+                                </div>         
+                            </div>    
+                            <div class="row">
+                                <div class="col-12 col-sm-6">
+                                    <div class="form-group bmd-form-group nome">
+                                        <label for="nome" class="bmd-label-floating"><label for="arrematante_registration_nome" class="required">* Nome</label></label>
+                                        <input type="text" id="arrematante_registration_nome" name="arrematante_registration[nome]" required="required" class="form-control" />
+                                        
+                                        <div class="form-error">
+                                            
+                                        </div>
+                                    </div>
+                                </div>    
+                                <div class="col-12 col-sm-6">
+                                    <div class="form-group bmd-form-group sobrenome">
+                                        <label for="sobrenome" class="bmd-label-floating"><label for="arrematante_registration_sobrenome" class="required">* Sobrenome</label></label>
+                                        <input type="text" id="arrematante_registration_sobrenome" name="arrematante_registration[sobrenome]" required="required" class="form-control field_sobrenome" />
+                                        
+                                        <div class="form-error">
+                                            
+                                        </div>
+                                    </div>
+                                    <div class="form-group bmd-form-group cnpj_nro">
+                                        <label for="cnpj" class="bmd-label-floating"><label for="arrematante_registration_cnpj" class="required">* CNPJ</label></label>
+                                            <script>
+        $(document).ready(function(){
+            jQuery('#arrematante_registration_cnpj').on('input', function() {
+                let raw = $(this).val().replace(/[.\/-]/g, '').toUpperCase();
+                let valor = '';
+
+                // 12 primeiras posições: alfanumérico (0-9, A-Z); DV (13ª e 14ª): apenas números
+                for (let i = 0; i < raw.length && valor.length < 14; i++) {
+                    let char = raw[i];
+
+                    if (valor.length < 12) {
+                        if (/^[0-9A-Z]$/.test(char)) {
+                            valor += char;
+                        }
+                    } else if (/^[0-9]$/.test(char)) {
+                        valor += char;
+                    }
+                }
+
+                let formatado = '';
+
+                if (valor.length > 0) {
+                    formatado = valor.substring(0, 2);
+
+                    if (valor.length > 2) {
+                        formatado += '.' + valor.substring(2, 5);
+
+                        if (valor.length > 5) {
+                            formatado += '.' + valor.substring(5, 8);
+
+                            if (valor.length > 8) {
+                                formatado += '/' + valor.substring(8, 12);
+
+                                if (valor.length > 12) {
+                                    formatado += '-' + valor.substring(12, 14);
+                                }
+                            }
+                        }
+                    }
+                }
+
+                $(this).val(formatado);
+            });
+        });
+    </script>
+    <input type="text" id="arrematante_registration_cnpj" name="arrematante_registration[cnpj]" required="required" class="form-control field_cnpj" />
+
+                                        
+                                        <div class="form-error">
+                                            
+                                        </div>
+                                    </div>    
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col-12 col-sm-3">
+                                    <div class="form-group bmd-form-group data_nascimento">
+                                        <label for="data_nascimento" class="bmd-label-floating"><label for="arrematante_registration_data_nascimento" class="required">* Data de Nascimento</label></label>
+                                        <input type="text" id="arrematante_registration_data_nascimento" name="arrematante_registration[data_nascimento]" required="required" class="form-control field_data_nascimento data" />
+                                        
+                                        <div class="form-error">
+                                            
+                                        </div>      
+                                    </div>      
+                                </div> 
+                                <div class="col-12 col-sm-5">
+                                    <div class="form-group bmd-form-group cpf_nro">
+                                        <label for="cpf" class="bmd-label-floating"><label for="arrematante_registration_cpf" class="required">* CPF</label></label>
+                                            <script>
+        $(document).ready(function(){  
+            jQuery('#arrematante_registration_cpf').on('input', function() {
+                let valor = $(this).val().replace(/\D/g, ''); // Remove tudo que não for dígito
+                let formatado = '';
+
+                if (valor.length > 0) {
+                  formatado = valor.substring(0, 3); // Primeiros 3 dígitos
+
+                  if (valor.length > 3) {
+                    formatado += '.' + valor.substring(3, 6); // Adiciona o primeiro ponto
+
+                    if (valor.length > 6) {
+                      formatado += '.' + valor.substring(6, 9); // Adiciona o segundo ponto
+
+                      if (valor.length > 9) {
+                        formatado += '-' + valor.substring(9, 11); // Adiciona o hífen
+                      }
+                    }
+                  }
+                  $(this).val(formatado.substring(0,14)); // garante o limite de caracteres (incluindo pontos e traço)
+                } else {
+                     $(this).val(formatado); // Garante que o campo fique vazio se nada foi digitado.
+                }
+              });
+        });
+    </script>
+    <input type="text" id="arrematante_registration_cpf" name="arrematante_registration[cpf]" required="required" class="form-control field_cpf" />  
+
+                                        
+                                        <div class="form-error">
+                                            
+                                        </div>
+                                    </div>
+                                    <div class="form-group bmd-form-group nome_contato">
+                                        <label for="nome_contato" class="bmd-label-floating"><label for="arrematante_registration_nomeContato" class="required">* Nome do Representante Legal</label></label>
+                                        <input type="text" id="arrematante_registration_nomeContato" name="arrematante_registration[nomeContato]" required="required" class="field_nome_contato form-control" />
+                                        
+                                        <div class="form-error">
+                                            
+                                        </div>
+                                    </div>       
+                                </div>    
+                                <div class="col-12 col-sm-4">
+                                    <div class="form-group bmd-form-group rg">
+                                        <label for="rg" class="bmd-label-floating"><label for="arrematante_registration_rg" class="required">* RG</label></label>
+                                        <input type="text" id="arrematante_registration_rg" name="arrematante_registration[rg]" required="required" class="form-control field_rg" />
+                                        
+                                        <div class="form-error">
+                                            
+                                        </div>
+                                    </div>
+                                    <div class="form-group bmd-form-group cpf_contato">
+                                        <label for="nome_contato" class="bmd-label-floating"><label for="arrematante_registration_cpf_contato" class="required">* CPF do Representante Legal</label></label>
+                                            <script>
+        $(document).ready(function(){  
+            jQuery('#arrematante_registration_cpf_contato').on('input', function() {
+                let valor = $(this).val().replace(/\D/g, ''); // Remove tudo que não for dígito
+                let formatado = '';
+
+                if (valor.length > 0) {
+                  formatado = valor.substring(0, 3); // Primeiros 3 dígitos
+
+                  if (valor.length > 3) {
+                    formatado += '.' + valor.substring(3, 6); // Adiciona o primeiro ponto
+
+                    if (valor.length > 6) {
+                      formatado += '.' + valor.substring(6, 9); // Adiciona o segundo ponto
+
+                      if (valor.length > 9) {
+                        formatado += '-' + valor.substring(9, 11); // Adiciona o hífen
+                      }
+                    }
+                  }
+                  $(this).val(formatado.substring(0,14)); // garante o limite de caracteres (incluindo pontos e traço)
+                } else {
+                     $(this).val(formatado); // Garante que o campo fique vazio se nada foi digitado.
+                }
+              });
+        });
+    </script>
+    <input type="text" id="arrematante_registration_cpf_contato" name="arrematante_registration[cpf_contato]" required="required" class="form-control field_cpf_contato" />  
+
+                                        
+                                        <div class="form-error">
+                                            
+                                        </div>
+                                    </div>       
+                                </div>
+                            </div>            
+                            <div class="row nacionalidade_profissao">
+                                <div class="col-12 col-sm-6">
+                                    <div class="form-group bmd-form-group">
+                                        <label for="nacionalidade" class="bmd-label-floating"><label for="arrematante_registration_nacionalidade" class="required">* Nacionalidade</label></label>
+                                        <input type="text" id="arrematante_registration_nacionalidade" name="arrematante_registration[nacionalidade]" required="required" class="form-control field_nacionalidade" />
+                                        
+                                        <div class="form-error">
+                                            
+                                        </div>
+                                    </div>
+                                </div>    
+                                <div class="col-12 col-sm-6">
+                                    <div class="form-group bmd-form-group">
+                                        <label for="profissao" class="bmd-label-floating"><label for="arrematante_registration_profissao" class="required">* Profissão</label></label>
+                                        <input type="text" id="arrematante_registration_profissao" name="arrematante_registration[profissao]" required="required" class="form-control field_profissao" />
+                                        
+                                        <div class="form-error">
+                                            
+                                        </div>
+                                    </div>
+                                </div>  
+                            </div>
+                            <div class="row">
+                                <div class="col-12 col-sm-6">
+                                    <div class="form-group bmd-form-group ie">
+                                        <label for="ie" class="bmd-label-floating"><label for="arrematante_registration_ie">Inscrição Estadual</label></label>
+                                        <input type="text" id="arrematante_registration_ie" name="arrematante_registration[ie]" class="form-control" />
+                                        
+                                        <div class="form-error">
+                                            
+                                        </div>
+                                    </div>
+                                </div>    
+                                <div class="col-12 col-sm-6">
+                                    
+                                </div>  
+                            </div>
+                            <div class="row">
+                                <div class="col-12 col-sm-6">
+                                    <div class="form-group bmd-form-group estado_civil">
+                                        <select id="arrematante_registration_estadoCivil" name="arrematante_registration[estadoCivil]" class="selectpicker field_estado_civil" data-style="select-with-transition"><option value="Solteiro">Solteiro</option><option value="Casado">Casado</option><option value="União Estável">União Estável</option><option value="Separado">Separado</option><option value="Divorciado">Divorciado</option><option value="Viúvo">Viúvo</option></select>
+                                        
+                                        <div class="form-error">
+                                            
+                                        </div>
+                                    </div>
+                                </div> 
+                            </div>
+                            <div class="row dados_conjuge">    
+                                <div class="col-12">
+                                    <h2><i class="fas fa-user-friends"></i> DADOS DO CÔNJUGE</h2>
+                                </div>
+                            </div>
+                            <div class="row dados_conjuge">
+                                <div class="col-12 col-sm-6">
+                                    <div class="form-group bmd-form-group">
+                                        <select id="arrematante_registration_regimeBens" name="arrematante_registration[regimeBens]" required="required" class="form-control field_regime_bens"><option value="" selected="selected">* Selecione o regime de bens</option><option value="Regime de Separação de Bens">Regime de Separação de Bens</option><option value="Comunhão Parcial de Bens">Comunhão Parcial de Bens</option><option value="Comunhão Universal de Bens">Comunhão Universal de Bens</option><option value="Participação Final nos Aquestos">Participação Final nos Aquestos</option><option value="Regime de União Estável">Regime de União Estável</option></select>
+                                        <div class="form-error">
+                                            
+                                        </div>
+                                    </div>
+                                </div>  
+                            </div>
+                            <div class="row dados_conjuge">
+                                <div class="col-12 col-sm-6">
+                                    <div class="form-group bmd-form-group">
+                                        <label for="conjuge_nome" class="bmd-label-floating"><label for="arrematante_registration_conjugeNome" class="required">* Cônjuge Nome</label></label>
+                                        <input type="text" id="arrematante_registration_conjugeNome" name="arrematante_registration[conjugeNome]" required="required" class="field_conjuge_nome form-control" />
+                                        
+                                        <div class="form-error">
+                                            
+                                        </div>
+                                    </div>
+                                </div>    
+                                <div class="col-12 col-sm-6">
+                                    <div class="form-group bmd-form-group">
+                                        <label for="conjuge_sobrenome" class="bmd-label-floating"><label for="arrematante_registration_conjugeSobrenome" class="required">* Cônjuge Sobrenome</label></label>
+                                        <input type="text" id="arrematante_registration_conjugeSobrenome" name="arrematante_registration[conjugeSobrenome]" required="required" class="field_conjuge_sobrenome form-control" />
+                                        
+                                        <div class="form-error">
+                                            
+                                        </div>
+                                    </div>
+                                </div>  
+                            </div>
+                            <div class="row dados_conjuge">
+                                <div class="col-12 col-sm-6">
+                                    <div class="form-group bmd-form-group">
+                                        <label for="conjuge_cpf" class="bmd-label-floating"><label for="arrematante_registration_conjugeCpf" class="required">* Cônjuge CPF</label></label>
+                                            <script>
+        $(document).ready(function(){  
+            jQuery('#arrematante_registration_conjugeCpf').on('input', function() {
+                let valor = $(this).val().replace(/\D/g, ''); // Remove tudo que não for dígito
+                let formatado = '';
+
+                if (valor.length > 0) {
+                  formatado = valor.substring(0, 3); // Primeiros 3 dígitos
+
+                  if (valor.length > 3) {
+                    formatado += '.' + valor.substring(3, 6); // Adiciona o primeiro ponto
+
+                    if (valor.length > 6) {
+                      formatado += '.' + valor.substring(6, 9); // Adiciona o segundo ponto
+
+                      if (valor.length > 9) {
+                        formatado += '-' + valor.substring(9, 11); // Adiciona o hífen
+                      }
+                    }
+                  }
+                  $(this).val(formatado.substring(0,14)); // garante o limite de caracteres (incluindo pontos e traço)
+                } else {
+                     $(this).val(formatado); // Garante que o campo fique vazio se nada foi digitado.
+                }
+              });
+        });
+    </script>
+    <input type="text" id="arrematante_registration_conjugeCpf" name="arrematante_registration[conjugeCpf]" required="required" class="form-control field_conjuge_cpf" />  
+
+                                        
+                                        <div class="form-error">
+                                            
+                                        </div>
+                                    </div>
+                                </div>  
+                                <div class="col-12 col-sm-6">
+                                    <div class="form-group bmd-form-group">
+                                        <label for="conjuge_rg" class="bmd-label-floating"><label for="arrematante_registration_conjugeRg" class="required">* Cônjuge RG</label></label>
+                                        <input type="text" id="arrematante_registration_conjugeRg" name="arrematante_registration[conjugeRg]" required="required" class="field_conjuge_rg form-control" />
+                                        
+                                        <div class="form-error">
+                                            
+                                        </div>
+                                    </div>
+                                </div>        
+                            </div>
+                            <div class="row dados_conjuge">
+                                <div class="col-12 col-sm-6">
+                                    <div class="form-group bmd-form-group">
+                                        <label for="conjuge_nacionalide" class="bmd-label-floating"><label for="arrematante_registration_conjugeNacionalidade" class="required">* Cônjuge Nacionalidade</label></label>
+                                        <input type="text" id="arrematante_registration_conjugeNacionalidade" name="arrematante_registration[conjugeNacionalidade]" required="required" class="form-control field_conjuge_nacionalidade" />
+                                        
+                                        <div class="form-error">
+                                            
+                                        </div>
+                                    </div>
+                                </div>  
+                                <div class="col-12 col-sm-6">
+                                    <div class="form-group bmd-form-group">
+                                        <label for="conjuge_profissao" class="bmd-label-floating"><label for="arrematante_registration_conjugeProfissao" class="required">* Cônjuge Profissão</label></label>
+                                        <input type="text" id="arrematante_registration_conjugeProfissao" name="arrematante_registration[conjugeProfissao]" required="required" class="form-control field_conjuge_profissao" />
+                                        
+                                        <div class="form-error">
+                                            
+                                        </div>
+                                    </div>
+                                </div>        
+                            </div>
+                            <div class="row">    
+                                <div class="col-12">
+                                    <h2><i class="far fa-address-card"></i> DADOS DE CONTATO</h2>
+                                </div>
+                            </div>            
+                            <div class="row">            
+                                <div class="col-12 col-sm-6">
+                                    <div class="form-group bmd-form-group">
+                                        <label for="cep" class="bmd-label-floating"><label for="arrematante_registration_cep">CEP</label></label>
+                                            <script>
+        $(document).ready(function(){ 
+            jQuery('#arrematante_registration_cep').on('input', function() {
+                let valor = $(this).val().replace(/\D/g, ''); // Remove tudo que não é dígito
+                let formatado = '';
+
+                if (valor.length > 0) {
+                  formatado = valor.substring(0, 5); // XXXXX
+
+                  if (valor.length > 5) {
+                    formatado += '-' + valor.substring(5, 8); // XXXXX-XXX
+                  }
+                    $(this).val(formatado.substring(0,9));
+                } else {
+                    $(this).val(formatado);
+                }
+            });
+
+            var typingTimer;                //timer identifier
+            var doneTypingInterval = 100;  //time in ms
+            var $input = jQuery('#arrematante_registration_cep');
+            var $form = $input.closest('form');
+
+            // Função para limpar os campos de endereço
+            function limparCamposEndereco() {
+                $form.find('.field_logradouro').val('');            
+                $form.find('.field_bairro').val('');            
+                $form.find('.field_cidade').val('');
+                $form.find('.field_uf').val('');
+            }
+
+            //on keyup, start the countdown
+            $input.on('keyup', function () {
+                clearTimeout(typingTimer);
+                typingTimer = setTimeout(doneTyping, doneTypingInterval);
+            });
+
+            //on keydown, clear the countdown 
+            $input.on('keydown', function (e) {
+                // Ignora a tecla Tab (código 9)
+                if (e.keyCode !== 9) {
+                    clearTimeout(typingTimer);
+                    limparCamposEndereco();
+                }
+            });
+
+            //user is "finished typing," do something
+            function doneTyping () {
+                var cep = jQuery('#arrematante_registration_cep').val();
+                if(cep.length >= 8){
+                    var $mensagem = $input.closest('.form-group').find('.mensagem');
+                    $mensagem.show().html('<i class="fas fa-sync fa-spin"></i> Buscando Dados');
+
+                    $.ajax({
+                        url : '/leilaopro_cep/consulta_cep',
+                        type : 'POST',
+                        data: 'cep=' + cep,
+                        dataType: 'json',
+                        success: function(data){
+                            if(data.success === true){
+                                $mensagem.hide();
+                                
+                                // Preenche os campos relacionados ao endereço no formulário
+                                $form.find('.field_logradouro').val(data.logradouro);
+                                $form.find('.field_bairro').val(data.bairro);
+                                $form.find('.field_cidade').val(data.cidade);
+                                $form.find('.field_uf').val(data.uf);
+                                
+                                // Se houver algum select2, dispara o evento de mudança
+                                if ($form.find('.field_uf').hasClass('select2-hidden-accessible')) {
+                                    $form.find('.field_uf').trigger('change');
+                                }
+                            } else {
+                                $mensagem.show().html('<span class="text-danger">CEP não encontrado, preencha manualmente os dados do logradouro</span>');                                
+                            }                        
+                        },
+                        error: function() {
+                            $mensagem.show().html('<span class="text-danger">Erro ao consultar o CEP. Tente novamente ou preencha manualmente.</span>');
+                        }
+                    });
+                }
+            }
+        });
+    </script>
+    <div class="input-group">
+        <input type="text" id="arrematante_registration_cep" name="arrematante_registration[cep]" class="form-control" inputmode="numeric" />  
+    </div>
+    <span class="mensagem"></span>    
+
+                                        <div class="form-error">
+                                            
+                                        </div>
+                                    </div>
+                                </div>    
+                                <div class="col-12 col-sm-6">
+                                    <div class="form-group bmd-form-group">
+                                        <select id="arrematante_registration_uf" name="arrematante_registration[uf]" required="required" class="field_uf form-control"><option value="" selected="selected">* Estado</option><option value="AC">AC</option><option value="AL">AL</option><option value="AM">AM</option><option value="AP">AP</option><option value="BA">BA</option><option value="CE">CE</option><option value="DF">DF</option><option value="ES">ES</option><option value="GO">GO</option><option value="MA">MA</option><option value="MG">MG</option><option value="MS">MS</option><option value="MT">MT</option><option value="PA">PA</option><option value="PB">PB</option><option value="PE">PE</option><option value="PI">PI</option><option value="PR">PR</option><option value="RJ">RJ</option><option value="RN">RN</option><option value="RO">RO</option><option value="RR">RR</option><option value="RS">RS</option><option value="SC">SC</option><option value="SE">SE</option><option value="SP">SP</option><option value="TO">TO</option></select>
+                                        <div class="form-error">
+                                            
+                                        </div>
+                                    </div>
+                                </div>    
+                            </div>
+                            <div class="row">
+                                <div class="col-12 col-sm-6">
+                                    <div class="form-group bmd-form-group">
+                                        <label for="bairro" class="bmd-label-floating"><label for="arrematante_registration_bairro" class="required">* Bairro</label></label>
+                                        <input type="text" id="arrematante_registration_bairro" name="arrematante_registration[bairro]" required="required" class="field_bairro form-control" />
+                                        
+                                        <div class="form-error">
+                                            
+                                        </div>
+                                    </div>
+                                </div>  
+                                <div class="col-12 col-sm-6">
+                                    <div class="form-group bmd-form-group">
+                                        <label for="conjuge_cidade" class="bmd-label-floating"><label for="arrematante_registration_cidade" class="required">* Cidade</label></label>
+                                        <input type="text" id="arrematante_registration_cidade" name="arrematante_registration[cidade]" required="required" class="field_cidade form-control" />
+                                        
+                                        <div class="form-error">
+                                            
+                                        </div>
+                                    </div>
+                                </div>        
+                            </div>            
+                            <div class="row">
+                                <div class="col-12 col-sm-6">
+                                    <div class="form-group bmd-form-group">
+                                        <label for="logradouro" class="bmd-label-floating"><label for="arrematante_registration_logradouro" class="required">* Endereço</label></label>
+                                        <input type="text" id="arrematante_registration_logradouro" name="arrematante_registration[logradouro]" required="required" class="field_logradouro form-control" />
+                                        
+                                        <div class="form-error">
+                                            
+                                        </div>
+                                    </div>
+                                </div>  
+                                <div class="col-12 col-sm-3">
+                                    <div class="form-group bmd-form-group">
+                                        <label for="numero" class="bmd-label-floating"><label for="arrematante_registration_numero" class="required">* Número</label></label>
+                                        <input type="text" id="arrematante_registration_numero" name="arrematante_registration[numero]" required="required" class="form-control" />
+                                        
+                                        <div class="form-error">
+                                            
+                                        </div>
+                                    </div>
+                                </div>        
+                                <div class="col-12 col-sm-3">
+                                    <div class="form-group bmd-form-group">
+                                        <label for="complemento" class="bmd-label-floating"><label for="arrematante_registration_complemento">Complemento</label></label>
+                                        <input type="text" id="arrematante_registration_complemento" name="arrematante_registration[complemento]" class="form-control" />
+                                        
+                                        <div class="form-error">
+                                            
+                                        </div>
+                                    </div>
+                                </div>        
+                            </div>
+                            <div class="row">
+                                <div class="col-12 col-sm-6">
+                                    <div class="form-group bmd-form-group">
+                                        <label for="telefone" class="bmd-label-floating"><label for="arrematante_registration_telefone" class="required">* Telefone</label></label>
+                                            <script>
+        $(document).ready(function(){  
+            jQuery('#arrematante_registration_telefone').on('input', function() {
+                let valor = $(this).val().replace(/\D/g, '');
+                let formatado = '';
+
+                if (valor.length <= 11) {
+                  if (valor.length > 2) {
+                    formatado = '(' + valor.substring(0, 2) + ') ' + valor.substring(2);
+                    if (valor.length === 10) {
+                      formatado = formatado.substring(0, 9) + '-' + formatado.substring(9);
+                    } else if (valor.length === 11) {
+                      formatado = formatado.substring(0, 10) + '-' + formatado.substring(10);
+                    }
+                  } else {
+                    formatado = valor;
+                  }
+                } else if (valor.length === 12) {
+                  formatado = valor.substring(0, 4) + ' ' + valor.substring(4, 7) + ' ' + valor.substring(7, 11);
+                } else if (valor.length > 12) {
+                  valor = valor.substring(0,12)
+                  formatado = valor.substring(0, 4) + ' ' + valor.substring(4, 7) + ' ' + valor.substring(7, 11);
+                }
+
+                $(this).val(formatado);
+            });
+        });
+    </script>
+    <input type="text" id="arrematante_registration_telefone" name="arrematante_registration[telefone]" required="required" class="form-control" /> 
+
+                                        
+                                        <div class="form-error">
+                                            
+                                        </div>
+                                    </div>
+                                </div>  
+                                <div class="col-12 col-sm-6">
+                                    <div class="form-group bmd-form-group">
+                                        <label for="celular" class="bmd-label-floating"><label for="arrematante_registration_celular">Whatsapp</label></label>
+                                            <script>
+        $(document).ready(function(){  
+            jQuery('#arrematante_registration_celular').on('input', function() {
+                let valor = $(this).val().replace(/\D/g, '');
+                let formatado = '';
+
+                if (valor.length <= 11) {
+                  if (valor.length > 2) {
+                    formatado = '(' + valor.substring(0, 2) + ') ' + valor.substring(2);
+                    if (valor.length === 10) {
+                      formatado = formatado.substring(0, 9) + '-' + formatado.substring(9);
+                    } else if (valor.length === 11) {
+                      formatado = formatado.substring(0, 10) + '-' + formatado.substring(10);
+                    }
+                  } else {
+                    formatado = valor;
+                  }
+                } else if (valor.length === 12) {
+                  formatado = valor.substring(0, 4) + ' ' + valor.substring(4, 7) + ' ' + valor.substring(7, 11);
+                } else if (valor.length > 12) {
+                  valor = valor.substring(0,12)
+                  formatado = valor.substring(0, 4) + ' ' + valor.substring(4, 7) + ' ' + valor.substring(7, 11);
+                }
+
+                $(this).val(formatado);
+            });
+        });
+    </script>
+    <input type="text" id="arrematante_registration_celular" name="arrematante_registration[celular]" class="form-control" /> 
+
+                                        
+                                        <div class="form-error">
+                                            
+                                        </div>
+                                    </div>
+                                </div>        
+                            </div> 
+                            <div class="row">    
+                                <div class="col-12">
+                                    <h2><i class="fas fa-passport"></i> DADOS DE ACESSO</h2>
+                                </div>
+                            </div> 
+                            <div class="row">
+                                <div class="col-12 col-sm-6">
+                                    <div class="form-group bmd-form-group">
+                                        <label for="username" class="bmd-label-floating"><label for="arrematante_registration_username" class="required">* Nome de Usuário</label></label>
+                                        <input type="text" id="arrematante_registration_username" name="arrematante_registration[username]" required="required" class="form-control" />
+                                        
+                                        <div class="form-help">
+                                            <b class="text-danger">ATENÇÃO:</b> Não preencha este campo com seu nome completo, utilize apenas um apelido, isso evita problemas de privacidade e tentativas de fraude.
+                                        </div>
+                                        <div class="form-error">
+                                            
+                                        </div>
+                                        <div id="username-feedback" class="text-danger"></div>
+                                        <script>
+                                        document.addEventListener('DOMContentLoaded', function() {
+                                            const usernameInput = document.querySelector('#arrematante_registration_username');
+                                            const feedback = document.getElementById('username-feedback');
+                                            let timeout = null;
+
+                                            usernameInput.addEventListener('input', function() {
+                                                clearTimeout(timeout);
+                                                const username = this.value;
+                                                if (username.length < 3) {
+                                                    feedback.textContent = '';
+                                                    return;
+                                                }
+                                                timeout = setTimeout(function() {
+                                                    fetch('/verificar-usuario?username=' + encodeURIComponent(username))
+                                                        .then(response => response.json())
+                                                        .then(data => {
+                                                            if (data.exists) {
+                                                                feedback.innerHTML = 'Nome de usuário já cadastrado. Sugestões: <b>' + data.suggestions.join(', ') + '</b>';
+                                                            } else {
+                                                                feedback.textContent = '';
+                                                            }
+                                                        });
+                                                }, 500);
+                                            });
+                                        });
+                                        </script>
+                                    </div>
+                                </div>  
+                                <div class="col-12 col-sm-6">
+                                    <div class="form-group bmd-form-group">
+                                        <label class="bmd-label-floating required" for="arrematante_registration_email">* Email</label>
+                                        <input type="email" id="arrematante_registration_email" name="arrematante_registration[email]" required="required" class="form-control" />
+                                        
+                                        <div class="form-help">
+                                            Se possível evite utilizar <b class="text-danger">hotmail.com</b>, <b class="text-danger">live.com</b> e <b class="text-danger">outlook.com</b>, eventualmente os emails de nosso sistema são bloqueados por estes provedores e você pode acabar não recebendo nossas notificações.
+                                        </div>
+                                        <div class="form-error">
+                                            
+                                        </div>
+                                    </div>
+                                </div>        
+                            </div>             
+                            <div class="row">
+                                <div class="col-12 col-sm-6">
+                                    <div class="form-group bmd-form-group">
+                                        <label for="password1" class="bmd-label-floating"><label for="arrematante_registration_plainPassword_first" class="required">* Senha</label></label>
+                                                    
+    <div class="password-toggle-container" style="position: relative;">
+        <input type="password" id="arrematante_registration_plainPassword_first" name="arrematante_registration[plainPassword][first]" required="required" class="form-control" data-password-toggle="true" />
+                    <button type="button" class="password-toggle-btn" 
+                    style="position: absolute; right: 10px; top: 50%; transform: translateY(-50%); 
+                           background: none; border: none; cursor: pointer; color: #666; font-size: 18px;
+                           z-index: 10; padding: 5px; display: flex; align-items: center; justify-content: center;"
+                    data-toggle-password>
+                <span class="show-password"><i class="fas fa-eye-slash"></i></span>
+                <span class="hide-password" style="display: none;"><i class="fas fa-eye"></i></span>
+            </button>
+            </div>
+    
+    <script>
+        $(document).ready(function() {
+            // Adiciona CSS para o password toggle se não existir
+            if (!document.querySelector('#password-toggle-styles')) {
+                const style = document.createElement('style');
+                style.id = 'password-toggle-styles';
+                style.textContent = `
+                    .password-toggle-container {
+                        position: relative;
+                    }
+                    
+                    .password-toggle-btn {
+                        position: absolute;
+                        right: 10px;
+                        top: 50%;
+                        transform: translateY(-50%);
+                        background: none;
+                        border: none;
+                        cursor: pointer;
+                        color: #666;
+                        font-size: 18px;
+                        z-index: 10;
+                        padding: 5px;
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+                    }
+                    
+                    .password-toggle-btn:hover {
+                        color: #333;
+                    }
+                    
+                    .password-toggle-container input[type="password"],
+                    .password-toggle-container input[type="text"] {
+                        padding-right: 45px !important;
+                    }
+                `;
+                document.head.appendChild(style);
+            }
+            
+            // Funcionalidade de toggle para este campo específico
+            $('#arrematante_registration_plainPassword_first').closest('.password-toggle-container').find('[data-toggle-password]').off('click.passwordToggle').on('click.passwordToggle', function() {
+                const container = $(this).closest('.password-toggle-container');
+                const passwordInput = container.find('input[type="password"], input[type="text"]');
+                const showIcon = $(this).find('.show-password');
+                const hideIcon = $(this).find('.hide-password');
+                
+                if (passwordInput.length) {
+                    if (passwordInput.attr('type') === 'password') {
+                        passwordInput.attr('type', 'text');
+                        showIcon.hide();
+                        hideIcon.show();
+                    } else {
+                        passwordInput.attr('type', 'password');
+                        showIcon.show();
+                        hideIcon.hide();
+                    }
+                }
+            });
+        });
+    </script>
+
+                                        
+                                        
+                                                                                <div id="password-strength-container" style="margin-top: 10px; display: none;">
+                                            <div style="margin-bottom: 5px;">
+                                                <small><b>Força da senha:</b></small>
+                                            </div>
+                                            <div style="height: 8px; background-color: #e0e0e0; border-radius: 4px; overflow: hidden;">
+                                                <div id="password-strength-bar" style="height: 100%; width: 0%; transition: all 0.3s ease;"></div>
+                                            </div>
+                                            <div id="password-strength-text" style="margin-top: 5px; font-weight: bold; font-size: 12px;"></div>
+                                        </div>
+                                        
+                                                                                <div id="password-requirements" style="margin-top: 10px; font-size: 12px; display: none;">
+                                            <div style="margin-bottom: 5px;"><b>Requisitos mínimos:</b></div>
+                                            <ul style="padding-left: 20px; margin: 0;">
+                                                <li id="req-length" style="color: #dc3545;">
+                                                    <i class="fas fa-times"></i> Mínimo de 8 caracteres
+                                                </li>
+                                                <li id="req-lowercase" style="color: #dc3545;">
+                                                    <i class="fas fa-times"></i> Pelo menos uma letra minúscula
+                                                </li>
+                                                <li id="req-uppercase" style="color: #dc3545;">
+                                                    <i class="fas fa-times"></i> Pelo menos uma letra maiúscula
+                                                </li>
+                                                <li id="req-number" style="color: #dc3545;">
+                                                    <i class="fas fa-times"></i> Pelo menos um número
+                                                </li>
+                                                <li id="req-special" style="color: #6c757d;">
+                                                    <i class="fas fa-info-circle"></i> Caractere especial (recomendado)
+                                                </li>
+                                            </ul>
+                                        </div>
+                                        
+                                        <div class="form-error">
+                                            
+                                        </div>
+                                    </div>
+                                </div>  
+                                <div class="col-12 col-sm-6">
+                                    <div class="form-group bmd-form-group">
+                                        <label for="password2" class="bmd-label-floating"><label for="arrematante_registration_plainPassword_second" class="required">* Confirmar Senha</label></label>
+                                                    
+    <div class="password-toggle-container" style="position: relative;">
+        <input type="password" id="arrematante_registration_plainPassword_second" name="arrematante_registration[plainPassword][second]" required="required" class="form-control" data-password-toggle="true" />
+                    <button type="button" class="password-toggle-btn" 
+                    style="position: absolute; right: 10px; top: 50%; transform: translateY(-50%); 
+                           background: none; border: none; cursor: pointer; color: #666; font-size: 18px;
+                           z-index: 10; padding: 5px; display: flex; align-items: center; justify-content: center;"
+                    data-toggle-password>
+                <span class="show-password"><i class="fas fa-eye-slash"></i></span>
+                <span class="hide-password" style="display: none;"><i class="fas fa-eye"></i></span>
+            </button>
+            </div>
+    
+    <script>
+        $(document).ready(function() {
+            // Adiciona CSS para o password toggle se não existir
+            if (!document.querySelector('#password-toggle-styles')) {
+                const style = document.createElement('style');
+                style.id = 'password-toggle-styles';
+                style.textContent = `
+                    .password-toggle-container {
+                        position: relative;
+                    }
+                    
+                    .password-toggle-btn {
+                        position: absolute;
+                        right: 10px;
+                        top: 50%;
+                        transform: translateY(-50%);
+                        background: none;
+                        border: none;
+                        cursor: pointer;
+                        color: #666;
+                        font-size: 18px;
+                        z-index: 10;
+                        padding: 5px;
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+                    }
+                    
+                    .password-toggle-btn:hover {
+                        color: #333;
+                    }
+                    
+                    .password-toggle-container input[type="password"],
+                    .password-toggle-container input[type="text"] {
+                        padding-right: 45px !important;
+                    }
+                `;
+                document.head.appendChild(style);
+            }
+            
+            // Funcionalidade de toggle para este campo específico
+            $('#arrematante_registration_plainPassword_second').closest('.password-toggle-container').find('[data-toggle-password]').off('click.passwordToggle').on('click.passwordToggle', function() {
+                const container = $(this).closest('.password-toggle-container');
+                const passwordInput = container.find('input[type="password"], input[type="text"]');
+                const showIcon = $(this).find('.show-password');
+                const hideIcon = $(this).find('.hide-password');
+                
+                if (passwordInput.length) {
+                    if (passwordInput.attr('type') === 'password') {
+                        passwordInput.attr('type', 'text');
+                        showIcon.hide();
+                        hideIcon.show();
+                    } else {
+                        passwordInput.attr('type', 'password');
+                        showIcon.show();
+                        hideIcon.hide();
+                    }
+                }
+            });
+        });
+    </script>
+
+                                        
+                                        
+                                                                                <div id="password-match-indicator" style="margin-top: 10px; display: none;">
+                                            <small id="password-match-text"></small>
+                                        </div>
+                                        
+                                        <div class="form-error">
+                                            
+                                        </div>
+                                    </div>
+                                </div>        
+                            </div>
+                            <h3><i class="fa fa-file fa-fw"></i>CONTRATO E TERMO DE ADESÃO PARA PARTICIPAÇÃO EM LEILÃO ELETRÔNICO </h3>    
+                            <div class="row">
+                                <div class="col-12">
+                                    <div id="contrato_adesao">
+                                                                                    <p>O presente contrato de adesão e de compra e venda descreve os termos e condições para a participação do usuário nos leilões disponíveis no site. Ao clicar no link "Li, Aceito os Termos e Condições.", o USUÁRIO declara estar ciente e de acordo com as condições estabelecidas neste contrato. O esclarecimento de qualquer dúvida poderá ser realizado por BSB LEILÕES através de nossa central de atendimento online, e-mail: <a href="/cdn-cgi/l/email-protection#e88a9b8a848d8184878d9ba88f85898184c68b8785"><span class="__cf_email__" data-cfemail="4b293829272e2227242e380b2c262a222765282426">[email&#160;protected]</span></a>, ou ligando para o telefone: (61) 99445-2031 (em dias úteis – das 08h00min às 12h00min / das 13h30min às 18h00min).</p> 
+
+                                            <h3>CAPACIDADE</h3> 
+                                            <p>Para estar habilitado a ofertar lances no site https://www.bsbleiloes.com.br, o USUÁRIO declara possuir capacidade civil plena para contratar e realizar operações financeiras. Menores de 18 anos e pessoas consideradas legalmente incapazes estão impedidas de participar.</p>
+                                            
+                                            <h3>LEILÃO</h3>
+                                            <p>O(a) Leiloeiro(a) Oficial realizará os pregões em data e horário divulgados em edital e no site. A comissão do leiloeiro não está inclusa no valor do lance e deve ser paga acrescida ao valor da arrematação e demais despesas informadas no lote.</p>
+                                            
+                                            <h3>CADASTRO E SEGURANÇA</h3>
+                                            <p>O USUÁRIO deverá fazer o cadastramento no site com seus dados pessoais, sendo essencial, para tanto, preencher todos os campos obrigatórios de forma precisa e clara. O usuário deverá atualizar o cadastro, sempre que necessário ou quando solicitado por BSB LEILÕES. Do USUÁRIO não será cobrado nenhum valor sobre o cadastramento, o qual é gratuito, ficando responsável civil e criminalmente pelas informações preenchidas no cadastro.</p>
+                                            
+                                            <p><strong>Senha e Segurança:</strong> A senha escolhida pelo usuário é pessoal e intransferível, a qual não poderá ser utilizada para outras finalidades não autorizadas. Em hipótese alguma o USUÁRIO fornecerá sua senha a terceiros e se compromete a não divulgá-la a quem quer que seja.</p>
+                                            
+                                            <p><strong>Responsabilidade:</strong> O USUÁRIO terá total responsabilidade e se obriga por todos os lanços registrados em seu nome, respondendo civil e criminalmente por todos os lances efetuados.</p>
+                                            
+                                            <p><strong>Uso Indevido:</strong> No caso de uso não autorizado da sua senha, o USUÁRIO deverá enviar, imediatamente, um e-mail para BSB LEILÕES (E-mail: <a href="/cdn-cgi/l/email-protection#224051404e474b4e4d475162454f434b4e0c414d4f"><span class="__cf_email__" data-cfemail="b4d6c7d6d8d1ddd8dbd1c7f4d3d9d5ddd89ad7dbd9">[email&#160;protected]</span></a>) comunicando o fato.</p>
+                                            
+                                            <p><strong>LGPD e Privacidade:</strong> Ao se cadastrar, o USUÁRIO declara estar ciente e de acordo com a nossa Política de Privacidade, autorizando o tratamento de seus dados pessoais para fins de execução deste contrato e cumprimento de obrigações legais.</p>
+                                            
+                                            <p>BSB LEILÕES poderá limitar, cancelar ou suspender o cadastro definitivamente, de qualquer usuário que não cumprir as condições estabelecidas no presente contrato.</p>
+                                            
+                                            <h3>VISITAÇÃO</h3>
+                                            <p>Os bens móveis (veículos, máquinas, equipamentos e outros bens) a serem levados a leilão estarão em exposição nos locais indicados na descrição de cada lote (no site), para visitação dos interessados, nos dias e horários determinados que antecederem os leilões ou por fotos (meramente ilustrativas) exibidas no site https://www.bsbleiloes.com.br. O USUÁRIO poderá fazer uma vistoria no local com um técnico ou avaliador de sua confiança, para saber o estado real de conservação dos bens (veículos, máquinas, equipamentos e etc.) de seu interesse, bem como a verificação dos documentos existentes etc. Os imóveis porventura leiloados serão vendidos através de fotos da fachada, visto que o (a) Leiloeiro (a) não possui as chaves dos mesmos ou acesso às suas dependências.</p>
+                                            
+                                            <h3>ESTADO DOS BENS (VENDA "AD CORPUS")</h3>
+                                            <p>OS BENS SERÃO VENDIDOS NO ESTADO E CONSERVAÇÃO EM QUE SE ENCONTRAM, SEM GARANTIA, inclusive quanto a câmbio e motor (para veículos) que porventura não sejam originais de fábrica, ficando a sua regularização por conta do USUÁRIO, isentando assim o Comitente e o (a) Leiloeiro (a) que é mero mandatário, de quaisquer defeitos ou vícios ocultos.</p> 
+
+                                            <p><strong>Veículos:</strong> Os bens serão vendidos no estado em que se encontram. No caso de veículo, os tributos, encargos, multas, IPVA e o Seguro Obrigatório poderão ser livre de ônus OU o pagamento será de responsabilidade do USUÁRIO, e cabe ao USUÁRIO verificar isto com antecedência.</p>
+
+                                            <p><strong>Imóveis (Venda "Ad Corpus"):</strong> No caso de bens imóveis, os mesmos serão alienados no estado em que se encontram, sendo que as áreas mencionadas nos editais, catálogos e outros veículos de comunicação, são meramente enunciativas, e repetitivas das dimensões constantes do registro imobiliário, devendo o USUÁRIO se cientificar previamente de todas as circunstâncias e características, que os envolvem, não se responsabilizando o Comitente, o (a) Leiloeiro (a) e BSB LEILÕES por eventuais diferenças de áreas, isto é, o USUÁRIO adquire o imóvel como este se apresenta, como um todo, independentemente de suas exatas e verdadeiras dimensões, sejam elas quais forem (venda em caráter "ad corpus"), não podendo exigir complemento de área, reclamar por eventuais mudanças nas disposições internas dos cômodos dos imóveis apregoados, ocupação por terceiros, averbações de benfeitorias e quaisquer outras irregularidades que porventura possam existir com relação aos imóveis arrematados.<br>
+                                            Em caso de anulação do Leilão, os valores pagos serão devolvidos tão logo determinado pelo comitente.</p>  
+
+                                            <p>Os riscos e as despesas decorrentes de impostos, taxas, condomínios, etc., dos imóveis arrematados, deverão ser verificados com antecedência pelo  USUÁRIO, que poderá receber o bem “livre de ônus” OU arcar com os débitos anteriores a arrematação, de acordo com a descrição do lote.<br>
+                                            O USUÁRIO deverá se cientificar previamente das exigências e restrições de uso impostas pela legislação e órgãos públicos municipal, estadual e federal, no tocante a preservação ambiental, saneamento, uso do solo e zoneamento, e ainda das obrigações e dos direitos decorrentes das convenções e especificações de condomínio, quando for o caso, às quais estará obrigado a respeitar por força da arrematação do imóvel. O Comitente não responde por eventual contaminação do solo ou subsolo.</p>
+                                            <h3>VENDA E LANCES</h3>
+                                        <p>Os lotes serão vendidos "um a um", a quem oferecer maior lance, desde que o valor do lance seja igual ou superior ao preço mínimo determinado pelo Comitente.</p>  
+
+                                            <p>Todos os lances captados durante o leilão serão inseridos no site, possibilitando a todos os usuários o acompanhamento online do leilão.</p>
+
+                                            <p>O contrato autoriza ao USUÁRIO fazer mais de uma oferta de compra ou lance de compra para um mesmo bem, prevalecendo sempre o maior lance ofertado. Não há custo algum para o USUÁRIO lançar sua(s) oferta(s) de compra no site https://www.bsbleiloes.com.br, a não ser que seu lance de compra seja vencedor, então arcará com a comissão do (a) Leiloeiro (a) que incidirá sobre o valor do bem e a ser pago, juntamente com o valor do bem arrematado e eventuais despesas para a promoção do Leilão (bens oriundos da Fazenda Pública Estadual).</p>
+                                            
+                                            <h4>Sistema de Lances Eletrônicos</h4>
+                                            <p>O sistema Leilão PRO utiliza tecnologia de transmissão em tempo real. No entanto:</p>
+                                            
+                                            <p><strong>Latência:</strong> O USUÁRIO declara estar ciente de que a velocidade de envio do lance depende da qualidade de sua conexão à internet.</p>
+                                            
+                                            <p><strong>Lances em Trânsito:</strong> BSB LEILÕES, nem o (a) Leiloeiro (a) se responsabilizam por quaisquer lances que estejam "em trânsito" após o lote ser dado como "Encerrado" na tela do site, independentemente do motivo técnico.</p>
+                                            
+                                            <p><strong>Indisponibilidade do Sistema:</strong> O acesso pode sofrer interrupções por fatores externos (falhas na rede mundial de computadores). Nesses casos, a responsabilidade não será atribuída ao Leiloeiro ou à tecnologia.</p>
+
+                                            <p>Até o dia anterior ao leilão, os profissionais de BSB LEILÕES, estarão à disposição dos interessados para auxiliar no esclarecimento das possíveis dúvidas sobre o funcionamento do leilão, sendo que os mesmos poderão ser contatados através do telefone ou email, disponíveis na seção "Contato" do site.<br>
+                                            Aceita a oferta ou lance de compra, o USUÁRIO receberá de BSB LEILÕES um email ou telefonema, com a confirmação da compra.</p>
+
+                                            <h3>FORMAS DE PAGAMENTO E RETIRADA</h3>
+                                            <p><strong>Formas de Pagamento Aceitas:</strong> PIX, Transferência Bancária (TED) ou Dinheiro  (conforme edital).</p>
+                                            
+                                            <h4>Pagamento e Documentação</h4>
+                                            <p>O preço do lote arrematado, as despesas informadas e a comissão do (a) Leiloeiro (a), e eventualmente débitos informados que recaiam sobre o lote, deverão ser pagos com alguma das formas de pagamento aceitas.<br>
+                                            <strong>DOCUMENTOS:</strong> O prazo para a homologação do leilão e expedição da documentação necessária à transferência de propriedade não são determinados ou previstos pelo (a) Leiloeiro (a). Ao seu exclusivo custo, o USUÁRIO assume a responsabilidade de transferência da propriedade do veículo para o seu nome, no prazo máximo de 30 (trinta) dias contados da data do recebimento da Carta de Arrematação.<br>
+                                            O USUÁRIO declara estar ciente de que o veículo está sendo arrematado, no estado que se encontra, sem garantia, revisão e que não está coberto pelo prazo de garantia do fabricante e assim isentando o Comitente e o (a) Leiloeiro (a) de qualquer responsabilidade, inclusive por vícios ou defeitos, ocultos ou não, considerando-se que o mesmo teve oportunidade de vistoriar o bem, conforme os editais.<br>  
+                                            Serão de responsabilidade do USUÁRIO todas as providências e despesas necessárias à transferência dos imóveis, tais como: imposto de transmissão, foro, laudêmio, taxas, alvarás, certidões, escrituras, emolumentos cartorários, registros, averbações de qualquer natureza, ainda que em nome do Comitente.<br>
+                                            O USUÁRIO não poderá alegar desconhecimento das condições, características do estado de conservação dos imóveis adquiridos. O USUÁRIO ficará responsável por quaisquer débitos existentes em relação ao imóvel, tais como, água, luz, gás, IPTU, ITR, INCRA, CCIR e condomínio, após a data do leilão. Os imóveis que apresentarem irregularidades, tais como: ocupação e invasão de terceiros, construção ou demolição não averbada e construção averbada a menor, a regularização, bem como a desocupação e a regularização serão de responsabilidade do USUÁRIO (exceto para os imóveis que possuam torre de transmissão).</p>
+                                            
+                                            <p><strong>Inadimplência:</strong> O não pagamento do lote, da comissão ou das taxas no prazo estipulado ensejará o cancelamento da venda e a aplicação de sanções judiciais, além de bloqueio definitivo no sistema.</p>
+
+                                            <h4>Retirada dos Bens</h4>
+                                            <p>O bem arrematado e pago, deverá, obrigatoriamente, ser retirado do pátio de BSB LEILÕES no prazo máximo de 05 (cinco) dias, a partir do aviso de homologação da venda OU, no caso de leilões extrajudiciais, deverá ser efetuada a retirada no endereço onde se encontrar armazenado o bem no prazo estipulado pelo comitente, sob pena de ser cobrada uma taxa de estadia diária, a ser paga no ato da retirada.</p>
+
+                                            <p>O Comitente, o (a) Leiloeiro (a) e BSB LEILÕES, não responderão por qualquer despesa resultante da retirada e transporte dos bens, bem como, por multas resultantes do seu transporte, cabendo ao USUÁRIO. Eventuais despesas, outros impostos ou taxas correrão por conta do USUÁRIO. Pátios dos Comitentes Vendedores: A retirada deverá ser agendada previamente com BSB LEILÕES, e o USUÁRIO, se necessário, deverá: 1) Seguir as orientações e diretrizes gerais para visitantes; 2)<br>
+                                            Assinar Termo de Responsabilidade e cumprir as exigências contidas neste; 3) Providenciar: Equipamentos de Proteção Individual (EPI's), Atestado de Saúde Ocupacional (ASO) e outros documentos ou 

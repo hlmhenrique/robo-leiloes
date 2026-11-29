@@ -1,0 +1,782 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head><script>(function(){
+var o=XMLHttpRequest.prototype.open;XMLHttpRequest.prototype.open=function(m,u){try{var s=String(u),i=s.indexOf('/api/public/servertime');if(i>0&&s.indexOf(location.origin)!==0){arguments[1]=location.origin+s.slice(i);}}catch(e){}return o.apply(this,arguments);};
+document.addEventListener('click',function(e){var t=e.target;if(!t||!t.closest)return;var m=document.querySelector('.modal-startHabilitacao');if(!m)return;
+if(t.closest('.cta-habilite')){e.preventDefault();m.classList.add('ativo');}
+else if(t.closest('.modal-startHabilitacao .fundo')||t.closest('.modal-startHabilitacao .close-modal')){m.classList.remove('ativo');}});
+function p2(n){return(n<10?'0':'')+n}
+function tick(){if(typeof data_==='undefined'||!data_)return;var alvo=new Date(String(data_)).getTime();if(isNaN(alvo))return;var r=Math.max(0,Math.floor((alvo-Date.now())/1000));
+var d=Math.floor(r/86400),h=Math.floor(r%86400/3600),mi=Math.floor(r%3600/60),se=r%60;
+[['.time-dd',d],['.time-hh',h],['.time-mm',mi],['.time-ss',se]].forEach(function(x){var els=document.querySelectorAll('.time-count '+x[0]);for(var k=0;k<els.length;k++)els[k].textContent=p2(x[1]);});}
+var iv=null;function iniciar(){if(iv||!document.querySelector('.time-count'))return;tick();iv=setInterval(tick,1000);}
+document.addEventListener('DOMContentLoaded',function(){iniciar();if(!iv){var ob=new MutationObserver(function(){iniciar();if(iv)ob.disconnect();});ob.observe(document.body,{childList:true,subtree:true});}});
+})();</script><script>(function(){var N=window.WebSocket,CL="melhorleiloes.com.br";if(!N||!CL)return;
+function W(u,p){u=String(u);if(/realtime-v2\./.test(u)&&!/[?&]client=/.test(u)){u+=(u.indexOf('?')<0?(/\/$/.test(u)?'?':'/?'):'&')+'client='+encodeURIComponent(CL);}
+var ws=p!==undefined?new N(u,p):new N(u);
+var vistos={};function resumo(j){try{var L=window.lote,d=j.data;if(j.type!=='lance'||!L||!d||!d.lote||d.lote.id!==L.id||vistos[d.id])return;vistos[d.id]=1;
+setTimeout(function(){if(L.lanceAtual&&+L.valorLanceAtual>+d.valor)return;L.lanceAtual=d;L.valorLanceAtual=String(d.valor);L.totalLances=typeof d.lote.totalLances==='number'?d.lote.totalLances:(+L.totalLances||0)+1;},0);}catch(x){}}
+function emb(fn){return function(e){try{var j=JSON.parse(e.data);if(j&&j._client===CL){delete j._client;e=new MessageEvent('message',{data:JSON.stringify(j),origin:e.origin});}if(j)resumo(j);}catch(x){}return fn.call(this,e);};}
+var d=Object.getOwnPropertyDescriptor(N.prototype,'onmessage');
+Object.defineProperty(ws,'onmessage',{configurable:true,get:function(){return d.get.call(ws);},set:function(fn){d.set.call(ws,typeof fn==='function'?emb(fn):fn);}});
+var ael=ws.addEventListener;ws.addEventListener=function(t,fn,o){return ael.call(ws,t,t==='message'&&typeof fn==='function'?emb(fn):fn,o);};
+return ws;}
+W.prototype=N.prototype;['CONNECTING','OPEN','CLOSING','CLOSED'].forEach(function(k){W[k]=N[k];});window.WebSocket=W;})();</script>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+        <link rel="shortcut icon" href="https://static.suporteleiloes.com.br/melhorleiloescombr/arquivos-avulsos/1/file-6a0735fdd3c78-6a0735fdd8782.png">
+    
+    <link rel="stylesheet" href="/libs/fontawesome/css/all.min.css">
+    <script type="text/javascript">
+        var isLogado = false;
+    </script>
+
+                    
+
+        <title>VEICULO SUCATA APROVEITAVEL - DER - ITANHAEM - Leilão</title>
+
+                <link rel="stylesheet" href="/build/app.97754772.css">
+        <style>
+            :root {
+                --main-color-primary: #c80909;
+                --main-color-secondary: #3445c5;
+            }
+            .logo {
+                background-image: url('https://static.suporteleiloes.com.br/melhorleiloescombr/arquivos-avulsos/1/file-6a073158d9b89-6a073158db2c9.png');
+            }
+            @media screen and (max-width: 767px) {
+                                .logo {
+                    background-image: url('https://static.suporteleiloes.com.br/melhorleiloescombr/arquivos-avulsos/1/file-6a073158d9b89-6a073158db2c9.png');
+                }
+                            }
+        </style>
+    
+    <link rel="stylesheet" href="/build/home.7f01fea9.css">
+
+        
+
+    <!-- HTML5 shim and Respond.js for IE8 support of HTML5 elements and media queries -->
+    <!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
+    <!--[if lt IE 9]>
+    <script src="https://oss.maxcdn.com/html5shiv/3.7.2/html5shiv.min.js"></script>
+    <script src="https://oss.maxcdn.com/respond/1.4.2/respond.min.js"></script>
+    <![endif]-->
+</head>
+<body>
+<header>
+    <div class="center">
+        <div class="cont-logo">
+            <a href="/" class="logo">Melhor Leiloes</a>
+        </div>
+
+        <div class="cont-middle">
+            <div class="cont-left">
+                <div class="menu-mobile show-mobile">
+        <a href="/login" class="btn-auth-mobile">Entrar</a>
+        <a href="/buscador" class="btn-mobile-search">
+        <i class="fa-light fa-magnifying-glass"></i>
+    </a>
+    <a href="/agenda" class="btn-mobile-calendar">
+        <i class="fa-light fa-calendar-check"></i>
+    </a>
+    <a class="btn-mobile-menu">
+        <i class="fa-regular fa-bars closed"></i>
+        <i class="fa-solid fa-times opened"></i>
+    </a>
+
+    <div id="menu-mobile" class="menu-mobile-global">
+        <div class="menu-mobile-content">
+            <div class="auth">
+                                    <a href="https://melhorleiloes.com.br/painel/cadastro" class="btn-auth btn-conta">Criar conta</a>
+                    <a href="/login" class="btn-auth btn-login">Entrar</a>
+                            </div>
+            <h4>Site</h4>
+            <ul class="mobile-categorias">
+                <li>
+                    <a href="/agenda">Agenda</a>
+                </li>
+                <li>
+                    <a href="/quem-somos">Quem Somos</a>
+                </li>
+                <li>
+                    <a href="/fale-conosco">Contato</a>
+                </li>
+            </ul>
+            <h4>Busca por categoria</h4>
+            <ul class="mobile-categorias">
+                            </ul>
+        </div>
+    </div>
+
+</div>
+                <div class="cont-search">
+                    <form method="get" action="/buscador" id="globalBusca">
+                        <input type="text" name="busca" id="globalBuscaInput" placeholder="O que está buscando?" autocomplete="off">
+                        <button type="submit">
+                            <i class="fa-light fa-magnifying-glass"></i>
+                        </button>
+                    </form>
+                </div>
+
+                <div class="cont-nav">
+                                        <div class="cont-navExplore">
+    <form id="buscadorHeaderForm" method="get" action="/buscador">
+        <div class="row-01">
+            <div class="c-input c-input-ad i-busca">
+                <label for="palavra-chave">Busca por palavra-chave</label>
+                <input id="palavra-chave" type="text" name="busca" value="" placeholder="Buscar por uma palavra específica">
+            </div><!---->
+<!--            <div class="c-input c-input-ad i-id">
+                <label for="palavra-chave">ID</label>
+                <input id="id" type="text" name="id" value="" placeholder="Buscar por uma palavra específica">
+            </div>-->
+
+            <div class="c-input c-input-ad i-categoria">
+                <label for="categoria">Categoria</label>
+                <select id="categoria" name="categoria">
+                    <option value="0" disabled selected>Todas as categorias</option>
+                </select>
+            </div><!---->
+
+            <div class="c-input c-input-ad i-subcategoria">
+                <label for="subcategoria">Subcategoria</label>
+                <select id="subcategoria" name="subcategoria">
+                    <option value="0" disabled selected>Todas as categorias</option>
+                </select>
+            </div><!---->
+
+            <div class="c-input c-input-ad i-estados">
+                <label for="uf">Estados</label>
+                <select id="uf" name="uf">
+                    <option value="0" disabled selected>Todos os estados</option>
+                </select>
+            </div><!---->
+
+            <div class="c-input c-input-ad i-cidades">
+                <label for="cidade">Cidade</label>
+                <select id="cidade" name="cidade">
+                    <option value="0" disabled selected>Todas as cidades</option>
+                </select>
+            </div><!---->
+        </div>
+
+        <div class="row-02">
+            <div class="c-input c-input-ad i-bairros">
+                <label for="bairro">Bairro</label>
+                <select id="bairro" name="bairro">
+                    <option value="0" disabled selected>Todos o bairros</option>
+                </select>
+            </div><!---->
+
+            <div class="c-input c-input-ad i-comitentes">
+                <label for="comitente">Comitente</label>
+                <select name="comitente" id="comitente">
+                    <option value="0" disabled selected>Todos os comitentes</option>
+                </select>
+            </div><!---->
+
+            <div class="c-input-ad c-checkbox">
+                <label>
+                    <input type="checkbox" name="judicial" value="1" >
+                    <span>Judiciais</span>
+                </label>
+
+                <label>
+                    <input type="checkbox" name="extrajudicial" value="1" >
+                    <span>Extrajudiciais</span>
+                </label>
+            </div><!---->
+
+            <div class="c-input c-input-ad i-valores">
+                <div class="v-1">
+                    <label for="valorInicial">Faixa de valor</label>
+                    <input id="valorInicial" type="text" name="valorInicial" placeholder="0,00"  value="">
+                    <small>R$</small>
+                </div>
+
+                <span>até</span>
+
+                <div class="v-2">
+                    <label for="valorFinal" class="label-reset">Faixa de valor</label>
+                    <input id="valorFinal" type="text" name="valorFinal" placeholder="0,00" value="">
+                    <small>R$</small>
+                </div>
+            </div><!---->
+        </div>
+
+        <div class="row-03 row-03-input">
+            <div class="c-input c-input-ad i-id">
+<!--                <label for="palavra-chave">BUSCAR POR ID:</label>-->
+                <input id="id" type="text" name="id" value="" placeholder="Buscar por ID de Lote ou Leilão">
+            </div>
+             <!-- @TODO -->
+            <button type="submit">Pesquisar</button>
+        </div>
+    </form>
+</div>                    
+                    <div class="cont-nav ps-r show-desktop">
+                        <div class="nav-item show-navCategorias">
+                            <a><!--<span>Explore por</span> -->Categorias</a>
+                            <i class="fa-solid fa-chevron-down"></i>
+                        </div>
+
+                        <div class="cont-navCategoria">
+                            <ul class="menu">
+                                                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="cont-nav ps-r">
+                    <div class="nav-item itemLink">
+                        <a href="/quem-somos"><!--<span>Saiba</span> -->Quem Somos</a>
+                    </div>
+
+                    
+                    <div class="cont-navMore">
+                        <ul class="menu">
+                            <li class="nav-home">
+                                <a href="/">Home</a>
+                            </li>
+
+                            <li class="nav-quemSomos">
+                                <a href="#">Quem Somos</a>
+                            </li>
+
+                            <li class="nav-agenda">
+                                <a href="#eventos">Eventos</a>
+                            </li>
+
+                            
+                            <li class="nav-contato">
+                                <a href="/fale-conosco">Fale Conosco</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="cont-right">
+                <div class="cont-actions">
+                    
+                                    </div>
+
+                <div class="cont-auth show-desktop">
+                                            <a href="/login" class="btn-auth btn-login">Entrar</a>
+                    <a href="https://melhorleiloes.com.br/painel/cadastro" class="btn-auth btn-conta">Criar conta</a>
+                                    </div>
+            </div>
+        </div>
+    </div><!-- END Center -->
+</header>
+    <section class="section-resumoEvento">
+        <div class="center">
+            <div class="row-01">
+                <ul class="pwd-pag pwd-evento-12">
+                    <li class="pwd-l1">
+                        <a href="/">Home</a>
+                    </li>
+                    <span class="pwd-span-01">
+                        <i class="fa-solid fa-chevron-right"></i>
+                    </span>
+                    <li class="pwd-l2">
+                        <a href="/#leiloes">Leilões</a> <!-- @TODO: Venda direta? -->
+                    </li>
+                    <span class="pwd-span-02">
+                        <i class="fa-solid fa-chevron-right"></i>
+                    </span>
+                    <li class="pwd-l3">
+                                                    <a href="#">Extrajudiciais</a>
+                                            </li>
+                    <span class="pwd-span-03">
+                        <i class="fa-solid fa-chevron-right"></i>
+                    </span>
+                    <li class="pwd-l4">
+                        <a class="ativo">Leilão ID 12 / 12/2026</a>
+                    </li>
+                </ul>
+
+                <div class="c-actions">
+                    <span class="btn-action show-share">
+                        <i class="fa-regular fa-share-nodes"></i>Compartilhe
+                    </span>
+
+                    <a href="/fale-conosco" class="btn-action">
+                        <i class="fa-regular fa-circle-info"></i>Dúvidas e contato
+                    </a>
+
+                                        
+                    <div class="list-shareOptions">
+                        <ul>
+                            <li>
+                                <a href="https://www.facebook.com/sharer/sharer.php?u=https://melhorleiloes.com.br/eventos/leilao/12/veiculo-sucata-aproveitavel-der-itanhaem">
+                                    <i class="fa-brands fa-facebook-f" style="font-size: 12.5px; width: 7.31px; height: 11.7px;"></i>
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="https://twitter.com/intent/tweet?text=VEICULO SUCATA APROVEITAVEL - DER - ITANHAEM&url=https://melhorleiloes.com.br/eventos/leilao/12/veiculo-sucata-aproveitavel-der-itanhaem">
+                                    <i class="fa-brands fa-x-twitter" style="font-size: 13px; width: 13px; height: 13px;"></i>
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="mailto:?subject=VEICULO SUCATA APROVEITAVEL - DER - ITANHAEM&body=https://melhorleiloes.com.br/eventos/leilao/12/veiculo-sucata-aproveitavel-der-itanhaem">
+                                    <i class="fa-regular fa-envelopes-bulk" style="font-size: 12.5px; width: 13.5px; height: 13.5px;"></i>
+                                </a>
+                            </li>
+
+                            <li style="margin-right: 10px;">
+                                <a href="https://api.whatsapp.com/send?text=VEICULO SUCATA APROVEITAVEL - DER - ITANHAEM - https://melhorleiloes.com.br/eventos/leilao/12/veiculo-sucata-aproveitavel-der-itanhaem">
+                                    <i class="fa-brands fa-whatsapp" style="font-size: 13.5px; width: 11.81px; height: 14px;"></i>
+                                </a>
+                            </li>
+
+                            <li>
+                                <a class="cont-copiaLink">
+                                    <p>https://melhorleiloes.com.br/eventos/leilao/12/veiculo-sucata-aproveitavel-der-itanhaem</p>
+                                    <i class="fa-solid fa-link" style="font-size: 12.5px; width: 14.81px; height: 12px;"></i>
+
+                                    <small>Link copiado!</small>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div><!---->
+        </div>
+    </section>
+
+    <section class="section-resumoEvento rm-pad">
+    <div class="center">
+        <div class="row-02">
+            <div class="c-left">
+                <a>
+                    <div class="cont-img">
+                                                <img src="https://static.suporteleiloes.com.br/melhorleiloescombr/leiloes/12/sl-leilao-12-6ab2e53b35c7a-6ab2e53b3a1d2.jpg" alt="Capa do leilão ID 12">
+                                            </div>
+
+                                    </a>
+            </div>
+
+            <div class="c-right">
+                <h1>VEICULO SUCATA APROVEITAVEL - DER - ITANHAEM</h1>
+                <a href="/painel/#/auditorio/12" class="sl-aud-m">Entrar no Auditório Virtual</a>                <p></p>
+                
+                                    <ul class="cont-datas">
+                        <li>
+                            <div class="line-1">
+                                <strong>Leilão</strong>
+                            </div>
+                            <div class="line-2">
+                                <div class="col-line">
+                                    <strong></strong>
+                                    <span>A data será disponibilizada em breve</span>
+                                </div>
+                            </div>
+                        </li>
+                    </ul>
+                
+                                    <div class="c-actions">
+                                                <a href="/login?redirect=https://melhorleiloes.com.br/eventos/leilao/12/veiculo-sucata-aproveitavel-der-itanhaem" class="action-item a-habilite cta-habilite_"><strong>Faça login</strong>&nbsp;para se habilitar</a>
+                                                                        <a href="/painel/#/auditorio/12" class="action-item a-auditorio sl-aud">Acesse o Auditório Virtual</a>
+                        <style>.section-resumoEvento .row-02 .c-right .c-actions .action-item.a-auditorio.sl-aud{height:auto;min-width:max-content;min-height:44px;padding:4px 14px;background:#c9302c;border-color:#c9302c;color:#fff;font-weight:700;text-align:center}.sl-aud-m{display:none}@media(max-width:719px){.section-resumoEvento .row-02 .c-right .c-actions .action-item.a-auditorio.sl-aud{display:none}.sl-aud-m{display:flex;align-items:center;justify-content:center;min-height:46px;margin:12px 0;padding:8px 14px;border-radius:6px;background:#c9302c;color:#fff;font-size:15px;font-weight:700;text-align:center}}.sl-aud-dot{width:9px;height:9px;border-radius:50%;background:#fff;margin-right:9px;flex:none;display:inline-block;animation:slAud 1.6s infinite}@keyframes slAud{0%{box-shadow:0 0 0 0 rgba(255,255,255,.65)}70%,100%{box-shadow:0 0 0 8px rgba(255,255,255,0)}}</style>
+                                                                                <!--                    <a href="#" class="action-item a-edital a-semEdital">Edital em Breve</a>-->
+                        
+                                                                    </div>
+                            </div>
+        </div><!---->
+    </div><!-- END Center -->
+
+    </section><!-- END Section Resumo Evento -->
+
+
+    <script type="text/javascript">
+    var leilaoId = 12;
+    var loteId = null;
+</script>
+<div id="app-habilitador"></div>
+    <main class="main-evento">
+    <div class="fundo-fill"></div>
+
+    <div class="center">
+        <aside class="full-filter ativo">
+            <h6>Filtros</h6>
+
+            <span class="close-fill">
+                <i class="fa-regular fa-xmark"></i>
+            </span>
+
+            <div class="body-fill">
+                <form name="filtrosForm" method="get">
+    
+    
+    
+    
+    
+    </form>            </div>
+        </aside>
+
+        <div class="full-itensCont ativo">
+                            <section class="section-destaques ajuste-destaque-pag">
+                </section>
+            
+            <section class="section-itensEvento">
+                <div class="r-center">
+                    <div class="row-actions">
+                        <div class="c-left">
+                                                                                                                <p>Exibindo <strong>1</strong> a <strong>0</strong> de <strong>0</strong> itens. Página <strong>1 de 0</strong>.</p>
+                        </div>
+
+                        <div class="c-right">
+                                                        <form class="action-numLote" action="/assistente/buscadorLote/">
+                                <label>Ir para o lote:</label>
+                                <input name="leilao" type="hidden" value="12">
+                                <input name="criterio" type="hidden" value="numero">
+                                <input type="text" name="valor" placeholder="Número">
+                                <button type="submit">Ir</button>
+                            </form>
+                            
+                            <div class="action-order">
+                                <form class="action-order">
+                                    <span>Ordenar por:</span>
+
+                                    <select name="order" class="auto-submit">
+                                        
+                                        <option value="numero" >Número do Lote</option>
+                                        <option value="menorValor" >Menor Valor</option>
+                                        <option value="maiorValor" >Maior Valor</option>
+                                        <option value="maisVistos" >Mais Vistos</option>
+                                        <option value="ufCidade" >Cidade/UF</option>
+                                                                            </select>
+                                </form>
+                            </div>
+
+                            <div class="action-type">
+                                <span>Tipo da lista:</span>
+
+                                <a class="btn-type show-typeList ativo">
+                                    <i class="fa-solid fa-grid-2"></i>
+                                </a>
+
+                                <a class="btn-type show-typeGrid">
+                                    <i class="fa-solid fa-list"></i>
+                                </a>
+                            </div>
+
+                            <span class="show-more">
+                                <i class="fa-regular fa-sliders"></i>
+                                Filtros
+                            </span>
+                        </div>
+                    </div>
+
+                    <div class="cont-listCards flex-itens ajusteIsFilter">
+                                            </div>
+
+                    <div class="row-actions row-end">
+                        <div class="c-left">
+                            <p>Exibindo <strong>1</strong> a <strong>0</strong> de <strong>0</strong> itens. Página <strong>1 de 0</strong>.</p>
+                        </div>
+
+                        <div class="c-right">
+                            <div class="action-order">
+                                <form name="pageForm" method="get">
+                                    <span>Pular para página:</span>
+
+                                    <select name="page" class="auto-submit">
+                                                                                                                            <option value="1" selected>
+                                                Página 1
+                                            </option>
+                                                                                    <option value="0" >
+                                                Página 0
+                                            </option>
+                                                                            </select>
+                                </form>
+                            </div>
+
+                            
+<ul class="default-pagination">
+
+        <li class="type-arrow arrow-left double-left">
+                    <a class="disabled">
+                <i class="fa-solid fa-chevrons-left"></i>
+            </a>
+            </li>
+
+        <li class="type-arrow arrow-left">
+                    <a class="disabled">
+                <i class="fa-solid fa-chevron-left"></i>
+            </a>
+            </li>
+
+            
+            <li class="type-number">
+                            <a class="isCurrent"><span>1</span></a>
+                    </li>
+            <li class="type-number">
+                            <a href="?page=0"><span>0</span></a>
+                    </li>
+    
+        <li class="type-arrow arrow-right">
+                    <a class="disabled">
+                <i class="fa-solid fa-chevron-right"></i>
+            </a>
+            </li>
+
+        <li class="type-arrow arrow-right double-right">
+                    <a class="disabled">
+                <i class="fa-solid fa-chevrons-right"></i>
+            </a>
+            </li>
+
+</ul>
+                        </div>
+                    </div>
+                </div>
+            </section><!-- END Section List -->
+        </div>
+    </div><!-- END Center -->
+</main>
+    <div class="c-left-whats">
+        <a href="https://wa.me/5511956801200" target="_blank">
+            <img src="/build/images/whats.22d66ffd.png">
+        </a>
+    </div>
+
+    <div class="c-right-whats">
+        <a href="https://wa.me/5511956801200" target="_blank">
+            <span>Precisa de ajuda?</span>
+            <small>Entre em contato conosco.</small>
+        </a>
+    </div>
+
+<footer>
+    <div class="center">
+        <div class="row-1">
+            <div class="c-left">
+                <div class="cont-logoFooter">
+                    <a href="/" class="logo-footer" style="background-image: url('https://static.suporteleiloes.com.br/melhorleiloescombr/arquivos-avulsos/1/file-6a073158d9b89-6a073158db2c9.png');">Melhor Leiloes</a>
+                </div>
+            </div>
+
+            <div class="c-right">
+                <div class="col col-01">
+                    <h6>Institucional</h6>
+
+                    <ul class="ul-footer">
+                        <li class="lf-01">
+                            <a href="/quem-somos">Quem Somos</a>
+                        </li>
+
+                        <li class="lf-02">
+                            <a href="/duvidas-frequentes">Dúvidas Frequentes</a>
+                        </li>
+
+                        <li class="lf-03">
+                            <a href="/imprensa">Imprensa</a>
+                        </li>
+
+                        <li class="lf-04">
+                            <a href="/legislacao">Legislação</a>
+                        </li>
+                    </ul>
+                </div><!-- END Col 01 -->
+
+                <div class="col col-02">
+                    <h6>Leilões</h6>
+
+                    <ul class="ul-footer">
+                        <li class="lf-05">
+                            <a href="/leiloes-judiciais">Judiciais</a>
+                        </li>
+
+                        <li class="lf-06">
+                            <a href="/leiloes-extrajudiciais">Extrajudiciais</a>
+                        </li>
+
+                        <li class="lf-07">
+                            <a href="/agenda">Agenda</a>
+                        </li>
+
+                        <li class="lf-08">
+                            <a href="https://melhorleiloes.com.br/painel/#/live">Auditório virtual</a>
+                        </li>
+                    </ul>
+                </div><!-- END Col 02 -->
+
+                <div class="col col-03">
+                    <h6>Contato</h6>
+
+                    <ul class="ul-footer">
+                        <li class="lf-09">
+                            <a href="/fale-conosco">Fale Conosco</a>
+                        </li>
+
+                        <li class="lf-10">
+                            <a href="/trabalhe-conosco">Trabalhe Conosco</a>
+                        </li>
+                    </ul>
+                </div><!-- END Col 03 -->
+
+                <div class="col col-04">
+                                            <a href="https://wa.me/5511956801200" target="_blank" class="a1">
+                            (11)95680-1200
+                            <i class="fa-brands fa-whatsapp"></i>
+                        </a>
+                    
+                                                                                                <a href="tel:11956801200" class="a1" style="margin-top: 8px;">
+                                (11) 95680-1200
+                                                                    <i class="fa-solid fa-phone" style="font-size: 14px;"></i>
+                                                            </a>
+                                            
+                    <br>
+
+                                                                                                <a href="mailto:contato@melhorleiloes.com.br" class="a2">contato@melhorleiloes.com.br</a>
+                                            
+                    <br>
+
+                    <p class="p1">Rua Quinze de Novembro, n°269, centro histórico, São Paulo  - SP&nbsp;<br>CEP 01013-001</p>
+
+                    <p class="p2">
+                        <strong>Leiloeiro Oficial</strong>
+                        
+                    </p>
+
+                    <div class="logo-desenvolvimento">
+                        <a href="https://www.suporteleiloes.com.br" class="logo-sl" target="_blank">Suporte Leilões</a>
+                    </div>
+                </div><!-- END Col 04 -->
+            </div>
+        </div><!---->
+
+        <div class="row-2">
+            <div class="f-left">
+                <p class="copy">&copy; 2026-present - Todos os direitos reservados</p>
+
+                <a href="/politica-de-privacidade">Política de Privacidade</a>
+                <a href="/aviso-de-cookies">Aviso de Cookies</a>
+                <a href="/termos-uso">Termos de Uso</a>
+            </div>
+
+            <div class="f-right">
+                <ul class="lista-social">
+                                        <li>
+                        <a href="" target="_blank">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+                    </li>
+                    
+                    
+                                            <li>
+                            <a href="" target="_blank">
+                                <i class="fa-brands fa-facebook-f"></i>
+                            </a>
+                        </li>
+                    
+                                    </ul>
+            </div>
+        </div><!---->
+    </div><!-- END Center -->
+</footer>
+<section class="cont-cookies cookie ativo" id="cookie-banner">
+    <div class="c-left">
+        <h5>Aviso de cookies</h5>
+
+        <p>Utilizamos cookies para que o site possa funcionar, para melhorar a sua navegação, personalizar conteúdo
+            apresentado a você, bem como para obter informações estatísticas sobre o uso do site. Saiba mais no <a
+                    href="/aviso-de-cookies">Aviso de Cookies</a></p>
+    </div>
+
+    <div class="c-right">
+        <a class="a-aceite" id="aceitarTodosCookies">Aceitar todos os cookies</a>
+        <a id="btnCookieDef" href="#" class="a-preferencias">Preferências de cookies</a>
+    </div>
+</section>
+
+<section class="cont-cookies definicoes" id="cookie-config">
+    <div class="c-left">
+        <h5>Configurações de cookies</h5>
+
+        <form id="cookie-form">
+            <div class="cookie-form-item">
+                <label>
+                    <input type="checkbox" checked disabled>
+                    Cookies Essenciais (obrigatórios)
+                </label>
+            </div>
+            <div class="cookie-form-item">
+                <label>
+                    <input type="checkbox" checked id="analytics">
+                    Cookies de Análise (Google Analytics, etc)
+                </label>
+            </div>
+            <div class="cookie-form-item">
+                <label>
+                    <input type="checkbox" checked id="marketing">
+                    Cookies de Marketing (Remarketing, Facebook Ads, etc)
+                </label>
+            </div>
+            <div class="cookie-buttons">
+                <button type="button" id="preferenciaCookiesBtn">Salvar Preferências</button>
+                <a href="#" class="fechar-janela-cookies">Cancelar</a>
+            </div>
+        </form>
+    </div>
+</section>
+<section class="modal-redirectLeilao">
+	<div class="fundo"></div>
+
+	<div class="cont-redirectLeilao">
+		<div class="bg-panel">
+			<h6>Redirecionamento de site</h6>
+
+			<h5>Atenção:</h5>
+			<p>Você será redirecionado para o site responsável pelo leilão solicitado.</p>
+			<p>Sendo assim, para participar deste leilão, será necessário cadastrar-se e habilitar-se no site de destino.</p>
+
+			<div class="flex-actions">
+				<span class="cta cta-cancele">Cancelar</span>
+				<a class="cta btn-action">Continuar</a>
+			</div>
+		</div>
+	</div>
+</section>
+
+
+        <script type="text/javascript">
+                    var SL_USER = null;
+            </script>
+    <script src="/build/runtime.7576e7bf.js"></script><script src="/build/0.a11e63ec.js"></script><script src="/build/1.6edd98df.js"></script><script src="/build/app.c60458b6.js"></script>
+    <link rel="stylesheet" href="/css/extra.css?version=1778857489">
+        <script type="text/javascript">
+        (function (d,w,s,e) {var z = d.createElement(s);z.src = e;z.async = true;d.body.appendChild(z);})(document,window,'script', 'https://static.suporteleiloes.com.br/stats/client.js');
+                var stat = function (entity, entityId, event = null) {
+            try {
+                if (!event) {
+                    event = SL_EVENT_TYPES.LOAD_PAGE
+                }
+                /* eslint-disable */
+                SLEventClient && SLEventClient(event, entity, entityId, window && window.location.href || document && document.URL, SL_USER ? SL_USER.id : null)
+            } catch (e) {
+                console.error(e)
+            }
+        }
+    </script>
+
+    <script src="/build/home.9dc395e4.js"></script>
+    <script src="/build/evento.ca530d1a.js"></script>
+    <script src="/build/2.8968f2a0.js"></script><script src="/build/evento-filter.086e80b5.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            setTimeout(function () {
+                stat('leilao', 12);
+            });
+        }, 200);
+    </script>
+<script>(function(){try{var k='sl_visitor',v='';try{v=localStorage.getItem(k)||'';if(!v){v=((window.crypto&&crypto.randomUUID&&crypto.randomUUID())||(Date.now()+''+Math.floor(Math.random()*1e9).toString(36))).replace(/[^a-zA-Z0-9-]/g,'');localStorage.setItem(k,v);}}catch(e){}
+var c={"t":"leilao","id":12,"mi":"melhorleiloes.com.br"};c.v=v;var b=JSON.stringify(c),u="https://api-v2.suporteleiloes.com.br/api/website/v2/visitas/registrar";
+if(navigator.sendBeacon&&navigator.sendBeacon(u,new Blob([b],{type:'text/plain'})))return;
+fetch(u,{method:'POST',keepalive:true,credentials:'omit',headers:{'Content-Type':'text/plain'},body:b}).catch(function(){});}catch(e){}})();</script></body>
+</html>
