@@ -1,0 +1,62 @@
+Sites Leilão Pro abertos: 59
+
+=== oscarleiloes.com.br
+  home: status 200, 82945 bytes, 0 lotes, 0 bens venda direta
+  veiculos: status 200, 86891 bytes, 0 lotes, 0 bens venda direta
+  veiculos_p2: status 200, 86904 bytes, 0 lotes, 0 bens venda direta
+  proximos: status 200, 88683 bytes, 0 lotes, 0 bens venda direta
+  venda_direta: status 200, 82085 bytes, 0 lotes, 0 bens venda direta
+
+=== bsbleiloes.com.br
+  home: status 200, 400000 bytes, 15 lotes, 6 bens venda direta
+  veiculos: status 200, 135926 bytes, 2 lotes, 0 bens venda direta
+  veiculos_p2: status 200, 135930 bytes, 2 lotes, 0 bens venda direta
+  proximos: status 200, 102605 bytes, 0 lotes, 0 bens venda direta
+  venda_direta: status 200, 99292 bytes, 0 lotes, 6 bens venda direta
+  lote /leilao/3o-leilao-de-novembro-2026/lote_id/148813: status 200, 400000 bytes
+  leilao leilao-construtora-ceilandia-parte-2/lotes/card: status 200, 400000 bytes, 109 lotes
+
+=== morescoleiloes.com.br
+  home: status 200, 261309 bytes, 1 lotes, 1 bens venda direta
+  veiculos: status 200, 114298 bytes, 0 lotes, 0 bens venda direta
+  veiculos_p2: status 200, 114329 bytes, 0 lotes, 0 bens venda direta
+  proximos: status 200, 171140 bytes, 0 lotes, 0 bens venda direta
+  venda_direta: status 200, 111785 bytes, 0 lotes, 1 bens venda direta
+
+=== soleiloes.com.br
+  home: status 200, 400000 bytes, 8 lotes, 2 bens venda direta
+  veiculos: status 200, 96800 bytes, 0 lotes, 0 bens venda direta
+  veiculos_p2: status 200, 96801 bytes, 0 lotes, 0 bens venda direta
+  proximos: status 200, 150090 bytes, 0 lotes, 0 bens venda direta
+  venda_direta: status 200, 96381 bytes, 0 lotes, 2 bens venda direta
+
+=== vgleiloespublicos.com.br
+  home: status 200, 110124 bytes, 0 lotes, 0 bens venda direta
+  veiculos: status 200, 110651 bytes, 0 lotes, 0 bens venda direta
+  veiculos_p2: status 200, 110638 bytes, 0 lotes, 0 bens venda direta
+  proximos: status 200, 117479 bytes, 0 lotes, 0 bens venda direta
+  venda_direta: status 200, 111087 bytes, 0 lotes, 0 bens venda direta
+
+=== ceciliadelzeirleiloes.com.br
+  home: status 200, 163491 bytes, 0 lotes, 0 bens venda direta
+  veiculos: status 200, 148133 bytes, 2 lotes, 0 bens venda direta
+  veiculos_p2: status 200, 148129 bytes, 2 lotes, 0 bens venda direta
+  proximos: status 200, 143328 bytes, 0 lotes, 0 bens venda direta
+  venda_direta: status 200, 113452 bytes, 0 lotes, 0 bens venda direta
+  lote /leilao/leilao-simulacao-31-07-2023-17-36-24/lote_id/5: status 200, 400000 bytes
+
+=== sandroleiloeiro.com.br
+  home: status 200, 170769 bytes, 0 lotes, 0 bens venda direta
+  veiculos: status 200, 400000 bytes, 17 lotes, 0 bens venda direta
+  veiculos_p2: status 200, 400000 bytes, 17 lotes, 0 bens venda direta
+  proximos: status 200, 169041 bytes, 0 lotes, 0 bens venda direta
+  venda_direta: status 200, 110685 bytes, 0 lotes, 0 bens venda direta
+  lote /leilao/prefeitura-municipal-de-bonfinopolis-de-minas-mg/lote_id/723: status 200, 292209 bytes
+
+=== luisleiloeiro.com.br
+  home: status 200, 250165 bytes, 0 lotes, 0 bens venda direta
+  veiculos: status 200, 139301 bytes, 1 lotes, 0 bens venda direta
+  veiculos_p2: status 200, 139313 bytes, 1 lotes, 0 bens venda direta
+  proximos: status 200, 251385 bytes, 0 lotes, 0 bens venda direta
+  venda_direta: status 200, 117991 bytes, 0 lotes, 0 bens venda direta
+  lote /leilao/leilao-judicial-fiat-palio-weekend-1998-em-juiz-de-fora-mg/lote_id/4805: status 200, 238777 bytes
