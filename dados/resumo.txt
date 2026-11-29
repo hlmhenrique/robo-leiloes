@@ -1,9 +1,15 @@
-Atualizado em 2026-11-29T17:14:18.014Z
+Atualizado em 2026-11-29T22:29:14.249Z
 Total: 8986
 Por categoria: {"Carros":1137,"Motos":433,"Utilitários":108,"Sucatas de Veículos":1354,"Caminhões e Ônibus":689,"Imóveis":1259,"Implementos Agrícolas":1089,"Quadriciclos e Outros Veículos":20,"Peças, Reboques e Acessórios":473,"Ferramentas":873,"Informática":722,"Casa e Decoração":504,"Joias e Relógios":184,"Eletrodomésticos":118,"Arte":23}
 Por tipo de leilão: {"Recuperado de financiamento":1034,"Sinistrado - Monta não informada":149,"Extrajudicial / Empresas":3712,"Sinistrado - Sucata":80,"Público / Administrativo (prefeituras)":825,"Judicial":861,"Venda direta":874,"Sinistrado - Grande monta":1,"Órgãos públicos (Detran, Junta Comercial…)":1440,"Sinistrado - Média monta":7,"Sinistrado - Pequena monta":3}
 Período: sem limite de data
 Leilo: 683 itens
+Leilotech arrematabem.com.br: resposta sem dados {"error":"forbidden"}
+Leilotech bringelleiloes.com.br: resposta sem dados {"error":"forbidden"}
+Leilotech jorgemarcoleiloes.com.br: resposta sem dados {"error":"forbidden"}
+Leilotech abrantesleiloes.com: resposta sem dados {"error":"forbidden"}
+Leilotech alleiloes.com.br: resposta sem dados {"error":"forbidden"}
+Leilotech: 0 itens de 0 sites (27 sites na lista)
 Superbid todas: total informado 23965
 Superbid todas: parou na página 100 (limite)
 Superbid todas (mais distantes): total informado 23965
