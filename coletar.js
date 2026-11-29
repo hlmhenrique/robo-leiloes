@@ -157,7 +157,7 @@ const T_EXTRA = 'Extrajudicial / Empresas';
 const RE_SEGURADORA = /(seguro|seguradora|sinistr)/;
 const RE_FINANC = /(banco|financeira|financiamento|financiamentos|sicoob|sicredi|bradesco|santander|itau|omni|\bbv\b|creditas|cooperativa de credito|consorcio|leasing|arrendamento|cnh|servicos financeiros|gm fleet|stellantis)/;
 const RE_PUBLICO = /(prefeitura|municipio|municipal|camara municipal|camara de vereadores)/;
-const RE_ORGAOS = /(detran|departamento estadual de transito|junta comercial|jucesp|jucemg|jucerja|jucepar|receita federal|policia|\bprf\b|exercito|marinha|aeronautica|ministerio|governo do estado|governo federal|secretaria de estado|secretaria da fazenda|tribunal de contas|correios|autarquia|universidade|\binss\b|uniao federal|empresa publica|fundacao|superintendencia|estado d[eoa]s? )/;
+const RE_ORGAOS = /(transito|detran|departamento estadual de transito|junta comercial|jucesp|jucemg|jucerja|jucepar|receita federal|policia|\bprf\b|exercito|marinha|aeronautica|ministerio|governo do estado|governo federal|secretaria de estado|secretaria da fazenda|tribunal de contas|correios|autarquia|universidade|\binss\b|uniao federal|empresa publica|fundacao|superintendencia|estado d[eoa]s? )/;
 function montaDoTexto(t, padrao) {
   if (/grande monta/.test(t)) return 'Sinistrado - Grande monta';
   if (/(media|media) monta|monta media/.test(t)) return 'Sinistrado - Média monta';
@@ -173,6 +173,9 @@ function tipoLeilaoSuperbid(o, categoria, p) {
   const veiculo = VEICULOS.includes(categoria);
   if (/judicial/.test(subs) || (p.judicial && p.judicial.processNumber) || (o.seller && o.seller.courtId) || /tribunal de justica|justica federal|vara (civel|do trabalho|federal)/.test(quem)) return T_JUDICIAL;
   if (/venda direta/.test(norm(a.modalityDesc) + ' ' + subs) || o.isShopping || o.shoppingOfferType) return T_DIRETA;
+  const vendedorPublico = !RE_FINANC.test(quem);
+  if (vendedorPublico && RE_PUBLICO.test(quem)) return T_PUBLICO;
+  if (vendedorPublico && RE_ORGAOS.test(quem)) return T_ORGAOS;
   if (veiculo && (categoria === 'Sucatas de Veículos' || /sinistr|recuperad[oa] de seguradora/.test(texto) || RE_SEGURADORA.test(quem))) return montaDoTexto(texto, categoria === 'Sucatas de Veículos' ? 'Sinistrado - Sucata' : '');
   if (RE_FINANC.test(quem) || /recuperad[oa] de financiamento|retomad[oa]|busca e apreensao|alienacao fiduciaria/.test(texto)) return T_RECUP;
   if (RE_PUBLICO.test(quem) || /prefeitura/.test(texto)) return T_PUBLICO;
