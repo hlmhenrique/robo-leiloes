@@ -280,6 +280,7 @@ async function coletarSuperbid(log) {
   log.push(`Superbid: ${lojas.size} lojas encontradas`);
   for (const [id] of Array.from(lojas.entries())) {
     const tot = await paginarSuperbid('stores.id:' + id, 'loja ' + id, log, itens, null, 100, { quieto: true });
+    if (!DIAS_A_FRENTE && tot > 9900) await paginarSuperbid('stores.id:' + id, 'loja ' + id + ' (ordem inversa)', log, itens, null, 100, { quieto: true, ordem: 'endDate:desc' });
   }
   const linhas = Object.entries(tax).sort((a, b) => b[1].n - a[1].n).map(([k, v]) => `${v.n}\t${k}\t=> ${v.cat}\t(ex.: ${v.ex})`);
   fs.mkdirSync('dados', { recursive: true });
