@@ -79,7 +79,8 @@ const RE_MOTO = /(motocicleta|motoneta|ciclomotor|scooter|\bmoto\b|\bmotos\b)/;
 const RE_ELETRO = /(geladeira|refrigerador|freezer|fogao|cooktop|microondas|micro-ondas|lavadora|lava e seca|lava-loucas|maquina de lavar|secadora|ar condicionado|ar-condicionado|televisao|televisor|\btv\b|smart tv|liquidificador|aspirador|ventilador|cafeteira|fritadeira|air fryer|airfryer|forno eletrico|batedeira|ferro de passar|processador de alimentos|purificador|bebedouro|adega|climatizador|eletrodomestic|depurador|coifa|panela eletrica|sanduicheira|espremedor)/;
 const RE_NAO_ELETRO = /(alta pressao|industrial|rotor|mangueira|\bpiso\b|expositor|camara|exaustor|purificador de ar jd|pecas|sucata)/;
 const RE_NAO_ARTE = /(eletric|pneumatic|distribuicao|empilhadeira|cabine|robo|tinta|eletrostatica|selador|esteira|calcado|maquina)/;
-const RE_ARTE = /(\bquadro\b|\bquadros\b|pintura|escultura|gravura|aquarela|obra de arte|litografia|serigrafia|\bartes\b|artista plastico|oleo sobre tela|acrilica sobre tela)/;
+const RE_INFO = /(notebook|laptop|computador|desktop|\bservidor|servidores|data center|datacenter|monitor|impressora|\bswitch\b|roteador|\bnobreak|no-break|tablet|smartphone|celular|\bhd\b|\bssd\b|firewall|storage|teclado|projetor)/;
+const RE_ARTE = /(antiguidade|antiquario|colecionismo|colecionavel|numismat|filatel|\bquadro\b|\bquadros\b|pintura|escultura|gravura|aquarela|obra de arte|litografia|serigrafia|\bartes\b|artista plastico|oleo sobre tela|acrilica sobre tela)/;
 const RE_JOIAS = /(joia|joias|relogio|relogios|colar|\banel\b|aneis|brinco|pulseira|alianca|diamante|ouro 18|ouro 750|prata 925|bijuteria|caneta|\bbolsa\b|\bbolsas\b)/;
 const RE_CASA = /(sofa|estofado|colchao|guarda-roupa|guarda roupa|armario|\bmesa\b|\bmesas\b|cadeira|poltrona|\brack\b|cortina|tapete|travesseiro|cabeceira|escrivaninha|comoda|criado-mudo|estante|banqueta|aparador|decoracao|cama box|\bcama\b|berco|buffet|penteadeira|\bbau\b|luminaria|lustre|espelho|vitrine|criado mudo)/;
 const RE_FERR = /(ferramenta|rocadeira|\bsolda\b|soldagem|furadeira|parafusadeira|\bserra (circular|fita|tico|eletrica|de bancada|manual|sabre|marmore|copo)|esmerilhadeira|lixadeira|compressor|martelete|motosserra|politriz|soprador|lavadora de alta|\bgerador\b|plaina|tupia|\btorno\b|betoneira|marreta|chave de impacto|chave inglesa|alicate|multimetro|policorte|cortadora|aparador de grama|aparador de cerca|podador|furadeira de bancada|talhadeira|prensa hidraulica|maquina de solda|inversora)/;
@@ -115,13 +116,15 @@ function classificarSuperbid(p) {
     return RE_AGRO.test(T) ? 'Implementos Agrícolas' : '';
   }
   if (/joias|bolsas/.test(tipo)) return 'Joias e Relógios';
-  if (/^artes/.test(tipo)) return /colecionismo/.test(sub + cat) ? '' : 'Arte';
+  if (/^artes/.test(tipo)) return 'Arte';
+  if (/tecnologia/.test(tipo)) return 'Informática';
   if (/eletrodomesticos/.test(tipo)) return /beleza|cosmetic/.test(sub + titulo) ? '' : 'Eletrodomésticos';
   if (/moveis/.test(tipo)) return RE_ELETRO.test(titulo) && !RE_NAO_ELETRO.test(titulo) ? 'Eletrodomésticos' : 'Casa e Decoração';
   // demais categorias: só reconhece pelo conteúdo quando NÃO é material industrial / peça / logística
   const generico = !/industrial|partes e pecas|movimentacao|tecnologia|materiais/.test(tipo);
   const CS = cs + ' ' + titulo;
   if (generico && RE_ARTE.test(CS) && !RE_NAO_ARTE.test(CS)) return 'Arte';
+  if (generico && RE_INFO.test(CS)) return 'Informática';
   if (generico && RE_ELETRO.test(CS) && !RE_NAO_ELETRO.test(CS)) return 'Eletrodomésticos';
   if (generico && RE_JOIAS.test(CS)) return 'Joias e Relógios';
   if (/rocadeira/.test(T) && /(manual|costal|lateral|stihl|husqvarna)/.test(T)) return 'Ferramentas';
