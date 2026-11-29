@@ -101,11 +101,13 @@ function classificarSuperbid(p) {
   if (/carros/.test(tipo)) {
     if (RE_PECAS.test(cs) || PARTE_NO_INICIO.test(inicio)) return 'Peças, Reboques e Acessórios';
     if (RE_QUADRI.test(cs) || RE_QUADRI.test(inicio)) return 'Quadriciclos e Outros Veículos';
+    if (/sucata/.test(sub) || /\bsucata\b/.test(titulo)) return 'Sucatas de Veículos';
     if (RE_MOTO.test(cs) || /^(uma |um )?(moto|motocicleta|motoneta|ciclomotor|scooter)/.test(inicio)) return 'Motos';
     return 'Carros';
   }
   if (/caminh/.test(tipo)) {
     if (/partes e pecas|impl\. rod|carrocerias/.test(cat) || /pecas|sucata de pneus/.test(sub) || PARTE_NO_INICIO.test(inicio) || /^(\d+ )?(semirreboque|semi-reboque|reboque|carreta)\b/.test(inicio) && !/caminhao|cavalo/.test(inicio)) return 'Peças, Reboques e Acessórios';
+    if (/sucata/.test(sub) || /\bsucata\b/.test(titulo)) return 'Sucatas de Veículos';
     return 'Caminhões e Ônibus';
   }
   if (/maquinas pesadas/.test(tipo)) {
@@ -113,7 +115,7 @@ function classificarSuperbid(p) {
     return RE_AGRO.test(T) ? 'Implementos Agrícolas' : '';
   }
   if (/joias|bolsas/.test(tipo)) return 'Joias e Relógios';
-  if (/artes/.test(tipo)) return /colecionismo/.test(sub + cat) ? '' : 'Arte';
+  if (/^artes/.test(tipo)) return /colecionismo/.test(sub + cat) ? '' : 'Arte';
   if (/eletrodomesticos/.test(tipo)) return /beleza|cosmetic/.test(sub + titulo) ? '' : 'Eletrodomésticos';
   if (/moveis/.test(tipo)) return RE_ELETRO.test(titulo) && !RE_NAO_ELETRO.test(titulo) ? 'Eletrodomésticos' : 'Casa e Decoração';
   // demais categorias: só reconhece pelo conteúdo quando NÃO é material industrial / peça / logística
@@ -128,7 +130,7 @@ function classificarSuperbid(p) {
   if (generico && RE_CASA.test(CS)) return 'Casa e Decoração';
   return '';
 }
-const VEICULOS = ['Carros', 'Motos', 'Utilitários', 'Caminhões e Ônibus', 'Quadriciclos e Outros Veículos'];
+const VEICULOS = ['Carros', 'Motos', 'Utilitários', 'Caminhões e Ônibus', 'Quadriciclos e Outros Veículos', 'Sucatas de Veículos'];
 
 // ---------- LEILO ----------
 const TIPOS_LEILO = { Carros: 'Carros', Motos: 'Motos', Utilitarios: 'Utilitários' };
