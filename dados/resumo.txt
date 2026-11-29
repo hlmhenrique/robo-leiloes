@@ -1,9 +1,10 @@
-Atualizado em 2026-11-29T11:43:43.817Z
-Total: 8860
-Por categoria: {"Carros":1150,"Motos":433,"Utilitários":108,"Caminhões e Ônibus":591,"Imóveis":1258,"Implementos Agrícolas":1088,"Sucatas de Veículos":1315,"Quadriciclos e Outros Veículos":20,"Peças, Reboques e Acessórios":473,"Ferramentas":873,"Informática":722,"Casa e Decoração":504,"Joias e Relógios":184,"Eletrodomésticos":118,"Arte":23}
+Atualizado em 2026-11-29T11:53:18.389Z
+Total: 8847
+Por categoria: {"Carros":1137,"Motos":433,"Utilitários":108,"Caminhões e Ônibus":591,"Imóveis":1258,"Implementos Agrícolas":1088,"Sucatas de Veículos":1315,"Quadriciclos e Outros Veículos":20,"Peças, Reboques e Acessórios":473,"Ferramentas":873,"Informática":722,"Casa e Decoração":504,"Joias e Relógios":184,"Eletrodomésticos":118,"Arte":23}
+Período: sem limite de data
 Leilo: 546 itens
-Superbid todas (mais próximas): total informado 23946
-Superbid todas (mais próximas): parou na página 100 (limite)
+Superbid todas: total informado 23946
+Superbid todas: parou na página 100 (limite)
 Superbid todas (mais distantes): total informado 23946
 Superbid todas (mais distantes): parou na página 100 (limite)
 Superbid carros-motos: total informado 2514
@@ -11,5 +12,4 @@ Superbid caminhoes-onibus: total informado 1047
 Superbid imoveis: total informado 1266
 Superbid: 82 lojas encontradas
 Superbid loja 1161: 16118 itens (acima do limite de 10 mil)
-Superbid loja 1161 (ordem inversa): 16118 itens (acima do limite de 10 mil)
-Superbid: 28606 itens (com repetições, que são removidas depois)
+Superbid: 25880 itens (com repetições, que são removidas depois)
