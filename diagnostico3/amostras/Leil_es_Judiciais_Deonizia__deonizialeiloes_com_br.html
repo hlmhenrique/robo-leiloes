@@ -1,0 +1,1994 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
+    <meta name="author" content="Deonizia Leilões"/>
+    <meta name="title" content="Deonizia Leilões">
+    <meta property="og:title" content="Deonizia Leilões">
+    <meta name="description" content="Deonizia Leilões"/>
+    <meta property="og:description" content="Deonizia Leilões - Leilões...">
+    <meta name="keywords" content="leilão judicial, leilão justiça trabalho, leilão justiça estadual, leilão justiça federal, leilão eletrônico, leilão online, leilão casa, leilão terreno, leilão apartamento, leilão galpão, leilão barracão, leilão fazenda, leilão chácara, leilão sítio, leilão carro, leilão moto, leilão caminhão, leilão trator, leilão colheitadeira, leilão avião, leilão helicóptero, leilão vaca, leilão boi, leilão porco, leilão gado, leilão móveis, leilão barco, leilão lancha, leilão jet ski, leilão iate, leilão combustível, leilão arma"/>
+    <meta name="rating" content="General">
+    <meta name="expires" content="never">
+    <meta name="language" content="portuguese">
+    <meta name="charset" content="UTF-8">
+    <meta name="distribution" content="Global">
+    <title>Deonizia Leilões</title>
+    <link rel="shortcut icon"
+          href="https://s3-sa-east-1.amazonaws.com/906de634c48fb7d34136160b4c353ae4/public/deonizialeiloes/layout/favicon.png"
+          type="image/x-icon"/>
+    <link rel="apple-touch-icon"
+      href="https://s3-sa-east-1.amazonaws.com/906de634c48fb7d34136160b4c353ae4/public/deonizialeiloes/layout/icon-192.png">
+    <link rel="manifest" href="/index/manifest">
+
+
+    <!-- Mobile Metas -->
+    <meta name="viewport" content="width=device-width, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+    <!-- Web Fonts  -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+    <!-- Vendor CSS -->
+    <link rel="stylesheet" href="/v3/vendor/bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="/v3/vendor/font-awesome/css/font-awesome.min.css">
+    <link rel="stylesheet" href="/v3/vendor/animate/animate.min.css">
+    <link rel="stylesheet" href="/v3/vendor/simple-line-icons/css/simple-line-icons.min.css">
+    <link rel="stylesheet" href="/v3/vendor/owl.carousel/assets/owl.carousel.min.css">
+    <link rel="stylesheet" href="/v3/vendor/owl.carousel/assets/owl.theme.default.min.css">
+    <link rel="stylesheet" href="/v3/vendor/magnific-popup/magnific-popup.min.css">
+    <link rel="stylesheet" href="/v3/vendor/jquery.alerts/jquery.alerts.css">
+
+    <!-- Theme CSS -->
+    <link rel="stylesheet" href="/v3/css/theme.css">
+    <link rel="stylesheet" href="/v3/css/theme-elements.css">
+    <link rel="stylesheet" href="/v3/css/theme-blog.css">
+    <link rel="stylesheet" href="/v3/css/theme-shop.css">
+
+    <!-- Current Page CSS -->
+    <link rel="stylesheet" href="/v3/vendor/rs-plugin/css/settings.css">
+    <link rel="stylesheet" href="/v3/vendor/rs-plugin/css/layers.css">
+    <link rel="stylesheet" href="/v3/vendor/rs-plugin/css/navigation.css">
+
+    <!-- Skin CSS -->
+    <link rel="stylesheet" href="/v3/css/skin.css">
+
+    <!-- Demo CSS -->
+    <link rel="stylesheet" href="/v3/css/style-001.css">
+
+    <!-- Theme Custom CSS -->
+    <link rel="stylesheet" href="/v3/css/custom.css">
+
+    <script>
+        function toggleNavbar(collapseID) {
+            let item = $('#' + collapseID);
+
+            let isVisible = item.is(':visible');
+
+            $('.menu_filtro').not(item).hide();
+
+            if (isVisible) {
+                item.hide('fast');
+            } else {
+                item.show('fast');
+            }
+        }
+
+        function toggleNavFilter(collapseID) {
+            let item = $('#' + collapseID);
+            item.toggle('fast');
+        }
+
+        var vlanceConfigContainer = {
+            urlBase: 'https://s3-sa-east-1.amazonaws.com/906de634c48fb7d34136160b4c353ae4',
+            urlComp: '/public/banner_leilao/',
+            folder: '',
+            testePath: '',
+        };
+    </script>
+
+    <link rel="stylesheet" href="/v3/js/vue/jquery-ui/jquery-ui.css">
+
+    <script src="/v3/vendor/modernizr/modernizr.min.js"></script>
+
+    <script src="/v3/vendor/jquery/jquery.min.js"></script>
+
+    <script src="/v3/js/vlance/firebase/container-banner.js"></script>
+
+    <script src="/v3/js/vlance/firebase/container-popup.js"></script>
+
+    <script defer src="/v3/js/vlance/firebase/dadosSite.js?nocache=<%= new Date().getTime() %>"></script>
+
+    <script src="/v3/js/custom.js"></script>
+
+    <script src="/v3/js/vlance/leilao/container.js"></script>
+
+    <script src="/v3/js/vlance/firebase/container-layoutcustom.js?nocache=<%= new Date().getTime() %>"></script>
+
+    <script defer src="/v3/js/vlance/lotes/paginacaoLotes.js?nocache=<%= new Date().getTime() %>"></script>
+
+    <script defer src="/v3/js/vlance/leilao/container.js?nocache=<%= new Date().getTime() %>"></script>
+
+    <script defer src="/v3/js/vlance/lotes/styleLoteBusca.js?nocache=<%= new Date().getTime() %>"></script>
+
+    <script defer src="/v3/js/vlance/lotes/container.js?nocache=<%= new Date().getTime() %>"></script>
+
+    <script defer src="/v3/js/vlance/firebase/paginacaoIndexPrincipal.js"></script>
+
+    <script src="/v3/js/vlance/firebase/container-perfilleiloeiro.js"></script>
+
+    <link rel="stylesheet" href="/v3/css/perfil-leiloeiro.css">
+</head>
+
+<body>
+
+
+<style>
+    .container-cookies-informations span:nth-child(1) {
+        font-size: 1.2em;
+        font-weight: 600;
+        margin-bottom: 5px;
+        color: rgb(26, 26, 26);
+    }
+
+    .container-cookies-informations span {
+        display: block;
+        font-size: 1em;
+    }
+
+    .container-cookies-informations a {
+        text-decoration: underline;
+    }
+
+    .container-cookies-accept a {
+        margin: 0px 20px 0px 0px;
+        text-decoration: underline;
+        font-size: 1em;
+        font-weight: 500;
+    }
+
+    .container-cookies-accept button {
+        border: 0px;
+        border-radius: 4px;
+        background: rgb(20, 101, 223);
+        color: #FFF;
+        font-size: 1em;
+        padding: 10px;
+        cursor: pointer;
+    }
+
+    .container-cookies-accept button:nth-child(3) {
+        margin-left: 20px;
+        background: #c00202;
+    }
+
+    .container-cookies-modal {
+        background: rgba(0, 0, 0, 0.5);
+        z-index: 1000000001 !important;
+        position: fixed;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        width: 100%;
+        height: 100%;
+    }
+
+    .container-cookies-modal-header span {
+        font-size: 1.4em;
+        font-weight: 600;
+    }
+
+    .container-cookies-modal-header button {
+        background: rgb(212, 27, 27);
+        border-radius: 2px;
+        border: 0px;
+        color: #FFF;
+        font-weight: 600;
+        padding: 1px 8px 2px 8.2px;
+        cursor: pointer;
+    }
+
+    .container-cookies-modal-footer button {
+        padding: 10px 20px;
+        border-radius: 2px;
+        background: rgb(20, 101, 223);
+        color: #FFF;
+        border: 0px;
+    }
+
+    .desabled {
+        display: none;
+    }
+
+    .checked {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    .checked b {
+        width: 95%;
+    }
+
+    @media (max-width: 1024px) {
+        .container-cookies-informations span:nth-child(1) {
+            font-size: 1.1em;
+        }
+
+        .container-cookies-informations span {
+            font-size: 0.9em;
+        }
+
+        .container-cookies-accept a {
+            font-size: 0.9em;
+        }
+
+        .container-cookies-accept button {
+            font-size: 0.9em;
+        }
+
+        .container-cookies {
+            display: flex;
+            flex-direction: column;
+            width: 100%;
+            background: #FFF;
+            position: fixed;
+            bottom: 0;
+            z-index: 1000000000 !important;
+            box-shadow: 0 4px 28px 0 rgb(0 0 0 / 38%);
+        }
+
+        .container-cookies-informations {
+            width: 100%;
+            padding: 25px 40px;
+        }
+
+        .container-cookies-accept {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            width: 100%;
+            padding: 1rem 40px;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .container-cookies-accept_buttons {
+            display: flex;
+            gap: 1rem;
+            width: 100%;
+        }
+
+        /* #omnizeButtonFrame {
+            position: fixed !important;
+            bottom: 220px !important;
+            right: 34px !important;
+            z-index: 3 !important;
+        }
+
+        #omnizemessageFrame {
+            z-index: 4 !important;
+            bottom: 226px !important;
+            right: 120px !important;
+        }
+
+        #omnizeWgtContainerFrame {
+            z-index: 2 !important;
+        } */
+        .container-cookies-modal-card {
+            background: #FFF;
+            width: 98%;
+            height: 610px;
+            border-radius: 4px;
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+
+        .container-cookies-modal-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 10px 20px 10px 12px;
+            border-bottom: 1px solid #bdbbbb;
+        }
+
+        .container-cookies-modal-header span {
+            font-size: 1.2em;
+        }
+
+        .container-cookies-modal-body {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .container-cookies-modal-body nav {
+            display: flex;
+            flex-direction: column;
+            width: 100%;
+        }
+
+        .container-cookies-modal-body nav li {
+            list-style-type: none;
+            padding: 8px 12px;
+            border-bottom: 1px solid #bdbbbb;
+            font-size: 1em;
+            font-weight: 600;
+            cursor: pointer;
+        }
+
+        .container-cookies-modal-body nav .active {
+            border-bottom: 6px solid rgb(20, 101, 223);
+            padding: 8px 12px;
+            font-weight: 700;
+        }
+
+        .container-cookies-modal-body section {
+            display: flex;
+            flex-direction: column;
+            height: 10px;
+            width: 100%;
+            padding: 20px;
+            text-align: justify;
+        }
+
+        .container-cookies-modal-footer {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            padding: 20px;
+            height: 100px;
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            width: 100%;
+            align-items: start;
+            border-top: 1px solid #bdbbbb;
+        }
+    }
+
+    @media (min-width: 1024px) {
+        /* #omnizeButtonFrame {
+            position: fixed !important;
+            bottom: 128px !important;
+            right: 34px !important;
+            z-index: 3 !important;
+        }
+
+        #omnizemessageFrame {
+            z-index: 4 !important;
+            bottom: 135px !important;
+            right: 120px !important;
+        } */
+        /* #omnizeWgtContainerFrame {
+            z-index: 2 !important;
+            bottom: 118px !important;
+        } */
+        .container-cookies {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            width: 100%;
+            background: #FFF;
+            position: fixed;
+            bottom: 0;
+            z-index: 1000000000 !important;
+            box-shadow: 0 4px 28px 0 rgb(0 0 0 / 38%);
+        }
+
+        .container-cookies-informations {
+            width: 50%;
+            padding: 40px;
+        }
+
+        .container-cookies-accept {
+            display: flex;
+            align-items: center;
+            justify-content: right;
+            width: 50%;
+            padding: 40px;
+        }
+
+        .container-cookies-modal-card {
+            background: #FFF;
+            width: 730px;
+            max-width: 730px;
+            height: 610px;
+            border-radius: 4px;
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+
+        .container-cookies-modal-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 10px 20px 20px 20px;
+            border-bottom: 1px solid #bdbbbb;
+        }
+
+        .container-cookies-modal-body {
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .container-cookies-modal-body nav {
+            display: flex;
+            flex-direction: column;
+            width: 30%;
+            padding: 0px 0px;
+        }
+
+        .container-cookies-modal-body nav li {
+            list-style-type: none;
+            padding: 8px 20px;
+            border-bottom: 1px solid #bdbbbb;
+            font-size: 1.1em;
+            font-weight: 600;
+            cursor: pointer;
+        }
+
+        .container-cookies-modal-body nav .active {
+            border-left: 10px solid rgb(20, 101, 223);
+            padding: 8px 12px;
+            font-weight: 700;
+        }
+
+        .container-cookies-modal-body section {
+            display: flex;
+            flex-direction: column;
+            height: 10px;
+            width: 70%;
+            padding: 20px;
+            text-align: justify;
+        }
+
+        .container-cookies-modal-footer {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            padding: 20px;
+            height: 100px;
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            width: 100%;
+            align-items: start;
+            border-top: 1px solid #bdbbbb;
+        }
+    }
+
+</style>
+
+<div class="container-cookies-modal" style="display: none;">
+    <div class="container-cookies-modal-card">
+        <div class="container-cookies-modal-header">
+            <span>Centro de preferências de privacidade</span>
+            <button type="button">x</button>
+        </div>
+        <div class="container-cookies-modal-body">
+            <nav>
+                <li class="active" data-session="0">Sua privacidade</li><span class="icol-arrowdown"></span>
+                <li data-session="1">Cookies essenciais</li>
+                <li data-session="2">Cookies de publicidade</li>
+                <li data-session="3">Cookies de analíticos</li>
+                <li data-session="4">Cookies de funcionalidade</li>
+            </nav>
+            <section>
+					<span>
+						<b>Sua privacidade</b><br>
+						Pensando na sua privacidade, oferecemos à você a opção de decidir como deseja que seus dados de navegação sejam coletados. <br><br>
+						Para alterar, à qualquer momento, sua personalização do nível de cookies, acesse nossa <a
+                                href="/index/politica-privacidade">Política de Privacidade.</a><br><br>
+                        Nas opções ao lado você pode fazer a sua escolha.
+					</span>
+                <span class="desabled">
+						<div class="checked"><b>Essenciais</b> <input type="checkbox" data-keys="essenciais"
+                                                                      data-session="1" checked disabled><br></div>
+						São cookies essenciais que possibilitam a navegação em nossas aplicações e o acesso a todos os recursos; sem estes, nossos serviços podem apresentar mal desempenho ou não funcionar.
+					</span>
+                <span class="desabled">
+						<div class="checked"><b>Publicidade</b> <input type="checkbox" data-keys="publicidade"
+                                                                       data-session="2"><br></div>
+						Estes cookies podem ser estabelecidos através do nosso site pelos nossos parceiros de publicidade. Podem ser usados por essas empresas para construir um perfil sobre os seus interesses e mostrar-lhe anúncios relevantes em outros websites. Eles não armazenam diretamente informações pessoais, mas são baseados na identificação exclusiva do seu navegador e dispositivo de internet. Se não permitir estes cookies, terá menos publicidade direcionada.
+					</span>
+                <span class="desabled">
+						<div class="checked"><b>Analíticos</b> <input type="checkbox" data-keys="analiticos"
+                                                                      data-session="3"><br></div>
+						Estes cookies são usados para recolher informações sobre a forma como os visitantes utilizam o nosso website. Usamos as informações para avaliar o desempenho do nosso website e para nos ajudar a melhorá-lo. Os cookies recolhem informações, incluindo o número de visitantes do website, como os visitantes chegaram ao website e a página que visitaram, sem recolher nenhuma informação pessoal.
+					</span>
+                <span class="desabled">
+						<div class="checked"><b>Funcionalidade</b> <input type="checkbox" data-keys="funcionalidade"
+                                                                          data-session="4"><br></div>
+						São utilizados para assegurar a disponibilização de funcionalidades adicionais do site, como por exemplo o nosso web chat.
+					</span>
+            </section>
+        </div>
+        <div class="container-cookies-modal-footer">
+            <button type="button" id="confirmar_escolhas">Confirmar minhas escolhas</button>
+            <button type="button" class="permitir_todos" data-enviar="0">Permitir todos</button>
+        </div>
+    </div>
+</div>
+
+<div class="container-cookies">
+    <div class="container-cookies-informations">
+        <span>Aviso de cookies</span>
+        <span>Utilizamos cookies para que o site possa funcionar, para melhorar a sua navegação, personalizar conteúdo apresentado a você, bem como para obter informações estatísticas sobre o uso do site. Saiba mais no <a
+                    href="https://s3-sa-east-1.amazonaws.com/906de634c48fb7d34136160b4c353ae4/core/aviso_cookies.pdf" target="_blank"> Aviso de Cookies </a></span>
+    </div>
+    <div class="container-cookies-accept">
+        <a href="#">Preferências de cookies</a>
+        <div class="container-cookies-accept_buttons">
+            <button type="button" class="permitir_todos" data-enviar="1">Aceitar todos os cookies</button>
+            <button type="button" class="recusar_todos" data-enviar="2">Fechar</button>
+        </div>
+    </div>
+</div>
+
+<!-- <a href="#" class="preferencias_cookies">Preferências de cookies</a> -->
+<script>
+    function setCookie(cname, cvalue, exdays) {
+        const d = new Date();
+        d.setTime(d.getTime() + (exdays * 24 * 60 * 60 * 1000));
+        let expires = "expires=" + d.toUTCString();
+        document.cookie = cname + "=" + cvalue + ";" + expires + ";path=/";
+    }
+
+    function getCookie(cname) {
+        let name = cname + "=";
+        let decodedCookie = decodeURIComponent(document.cookie);
+        let ca = decodedCookie.split(';');
+        for (let i = 0; i < ca.length; i++) {
+            let c = ca[i];
+            while (c.charAt(0) == ' ') {
+                c = c.substring(1);
+            }
+            if (c.indexOf(name) == 0) {
+                return c.substring(name.length, c.length);
+            }
+        }
+        return false;
+    }
+
+    const listInput = document.querySelectorAll(".container-cookies-modal-body section span input");
+    const container_cookies = document.querySelector(".container-cookies");
+
+    (() => {
+        const verificar = ["funcionalidade", "analiticos", "publicidade", "essenciais"].map((element) => {
+            const cookie = getCookie(element);
+            return (cookie) ? element : false;
+        }).filter((element) => element);
+
+        if ((verificar.length > 0) && (getCookie("essenciais"))) container_cookies.style.display = "none";
+
+        listInput.forEach((element) => {
+            const session = element.getAttribute("data-keys");
+            const inputChecked = verificar.map((input) => (session === input) ? true : false).filter((input) => input);
+            if (inputChecked[0]) element.setAttribute("checked", "");
+        })
+    })();
+
+    salvar_registro_cookies = async (key) => {
+        const form = new FormData();
+        form.append("cookie", key)
+        const response = await fetch("/index/cookies", {method: "POST", body: form});
+        const person = await response.json();
+    }
+
+    const modal = document.querySelector(".container-cookies-modal");
+    const closebtn = document.querySelector(".container-cookies-modal-header button");
+    const preference = document.querySelector(".container-cookies-accept a");
+
+    const arrayEventModal = [closebtn, preference];
+
+    const timePage = setTimeout(addEventLinkDocument, 5000);
+
+    function addEventLinkDocument() {
+        const btn_preference = document.querySelector("#portotemplate .preferencias_cookies");
+        if (btn_preference !== null) {
+            btn_preference.style.cursor = "pointer";
+            btn_preference.addEventListener("click", function () {
+                modal.style.display = (modal.style.display != "none") ? "none" : "block";
+            });
+        }
+        clearTimeout(timePage);
+    }
+
+    arrayEventModal.forEach((element) => {
+        element.addEventListener("click", function () {
+            modal.style.display = (modal.style.display != "none") ? "none" : "block";
+        });
+    })
+
+    const listNavLink = document.querySelectorAll(".container-cookies-modal-body nav li");
+    listNavLink.forEach((element) => {
+        element.addEventListener("click", function () {
+            const activeLink = document.querySelector(".active");
+            const listNavSession = document.querySelectorAll(".container-cookies-modal-body section span");
+            const sessionActive = listNavSession[element.getAttribute("data-session")];
+            const sessionDesabled = listNavSession[activeLink.getAttribute("data-session")];
+            activeLink.classList.remove("active");
+            element.classList.add("active");
+            sessionDesabled.classList.add("desabled");
+            sessionActive.classList.remove("desabled");
+        });
+    })
+
+    limpar_cookies = (list) => {
+        const escolhas = list.map((element) => (element.checked) ? false : element).filter((element) => element);
+        escolhas.forEach(element => {
+            const key = element.getAttribute("data-keys");
+            document.cookie.split(";").forEach(cookie => {
+                if (cookie.indexOf(key)) {
+                    setCookie(key, false, -1);
+                }
+            });
+        });
+    }
+
+    const confirmar_escolhas = document.querySelector("#confirmar_escolhas");
+    confirmar_escolhas.addEventListener("click", function () {
+        const list = Array.prototype.slice.call(listInput);
+        limpar_cookies(list);
+
+        const escolhas = list.map((element) => (element.checked) ? element : false).filter((element) => element);
+        escolhas.forEach(element => {
+            const key = element.getAttribute("data-keys");
+            setCookie(key, true, "365");
+            salvar_registro_cookies(key);
+        });
+
+        modal.style.display = (modal.style.display != "none") ? "none" : "block";
+        container_cookies.style.display = "none";
+    })
+
+    const permitir_todos = document.querySelectorAll(".permitir_todos");
+    permitir_todos.forEach((element) => {
+        element.addEventListener("click", function () {
+            const list = Array.prototype.slice.call(listInput);
+            limpar_cookies(list);
+
+            list.forEach(element => {
+                const key = element.getAttribute("data-keys");
+                setCookie(key, true, "365");
+                salvar_registro_cookies(key);
+            });
+
+            if (element.getAttribute("data-enviar") != 1) modal.style.display = (modal.style.display != "none") ? "none" : "block";
+            container_cookies.style.display = "none";
+        })
+    })
+
+    const recusar_todos = document.querySelector(".recusar_todos");
+    recusar_todos.addEventListener("click", function () {
+        modal.style.display = "none";
+        container_cookies.style.display = "none";
+    })
+
+</script>
+
+
+<div class="body">
+    <style>
+    #header .header-top {
+        background-color: #0a1a3d !important;
+        border-bottom: medium none;
+        color: #fff !important;
+        margin-top: 0;
+        padding: 5.5px 0;
+        border-bottom: 2px solid #f6c85e !important;
+    }
+
+    #header .header-body {
+        background: rgb(132, 35, 82) !important;
+        border-bottom: medium none;
+        border-top: medium none;
+        padding: 0;
+    }
+
+    #header .header-container {
+        padding-bottom: 46px;
+        padding-top: 30px;
+    }
+
+    #header .header-logo img {
+        margin: 0 10px 0 0;
+        margin-right: 70px !important;
+    }
+
+    input::placeholder {
+        color: white !important;
+    }
+
+    #header .header-dropdown + .header-dropdown:before {
+        background: none !important;
+    }
+
+    #header .custom-block a {
+        color: #fff !important;
+        font-size: 12px;
+    }
+
+    #header .custom-block i,
+    #header .custom-block p,
+    #header .custom-block a {
+        color: #ffffff !important;
+    }
+
+    #header .header-search {
+        border: medium none;
+        float: left;
+        font-size: 0;
+        line-height: 1;
+        margin: 0;
+        padding: 0;
+        position: relative;
+        color:
+    }
+
+    #header .header-search .header-search-wrapper {
+        background-color: #470024 !important;
+        border: 1px solid transparent !important;
+        border-radius: 19.98px;
+        /*display: block;*/
+        min-width: 250px;
+        overflow: visible;
+        position: relative;
+        width: 100%;
+        display: flex !important;
+        align-items: center !important
+    }
+
+    div#tipo {
+        color: #ffffff !important;
+        width: 170px;
+        margin-right: 10px !important;
+    }
+
+    .header-row {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    #header .header-search .header-search-wrapper .form-control {
+        border: medium none;
+        border-radius: 19.98px 0 0 19.98px;
+        box-shadow: none;
+        color: #ddd !important;
+        line-height: 20px;
+        margin: 0;
+        padding: 9px 15px;
+        width: 100%;
+    }
+
+    #header .header-search .header-search-wrapper .form-control,
+    #header .header-search .header-search-wrapper #tipo {
+        float: left;
+        font-family: Arial;
+        font-size: 13px;
+        cursor: pointer;
+        margin: 0;
+        color: #fff !important;
+        background-color: #470024 !important;
+    }
+
+    #header .header-container.header-nav {
+        background-color: #f6c85e !important;
+        padding: 0;
+    }
+
+    #header .custom-block .split {
+        border-right: 1px solid #fdfdfe !important;
+    }
+
+    #header .header-dropdown > a,
+    #header .top-menu li a {
+        color: #ffffff !important;
+    }
+
+    #header .top-menu li {
+        border-left: initial !important;
+    }
+
+    #header .header-nav-main nav > ul > li > a {
+        color: #fff !important;
+        padding: 13px 20px;
+        transition: none 0s ease 0s;
+    }
+
+    .form-control::-moz-placeholder {
+        color: #FFF !important;
+        opacity: 1;
+    }
+
+    html.sticky-header-active #header .header-body {
+        margin-top: -143px !important;
+    }
+
+    #header .header-nav-main nav > ul > li.active > a,
+    #header .header-nav-main nav > ul > li > a {
+        color: white !important;
+    }
+
+    #header .header-nav-main:hover nav:hover > ul > li.active > a:hover,
+    #header .header-nav-main:hover nav:hover > ul > li > a:hover {
+        color: #0a1a3d !important;
+    }
+
+    #header .header-search .header-search-wrapper .btn.btn-default {
+        background: transparent none repeat scroll 0 0;
+        border: 0 none;
+        border-radius: 0 19.98px 19.98px 0;
+        color: #fff !important;
+        cursor: pointer;
+        font-size: 14px;
+        height: 38px;
+        left: auto;
+        margin: 0;
+        padding: 0;
+        position: absolute;
+        right: 0;
+        top: 0;
+        width: 40px;
+    }
+
+    .dropbtn {
+        cursor: pointer;
+        background: none;
+        border: none;
+        padding: 4px 5px;
+        text-transform: uppercase;
+        font-size: 11px;
+    }
+
+    .dropdown {
+        position: relative;
+        display: inline-block;
+    }
+
+    .dropdown-content {
+        display: none;
+        position: absolute;
+        background-color: #f9f9f9;
+        overflow-y: auto;
+        border: 1px solid #ddd;
+        z-index: 1;
+        min-width: 200px;
+        max-height: 300px;
+        border-radius: 10px;
+        text-shadow: none !important;
+    }
+
+    .dropdown-content a {
+        padding: 12px 16px;
+        text-decoration: none;
+        display: block;
+        color: #333;
+    }
+
+    .dropdown-content a:hover {
+        background-color: #f1f1f1;
+    }
+
+    .dropdown:hover .dropdown-content {
+        display: block;
+    }
+
+    #popup-container {
+        display: none;
+        position: fixed;
+        z-index: 999;
+        left: 0;
+        top: 0;
+        width: 100%;
+        height: 100%;
+        overflow: auto;
+        background-color: rgba(0, 0, 0, 0.4);
+        align-items: center;
+        justify-content: center;
+    }
+
+    #popup-modal {
+        background-color: #fefefe;
+        margin: auto;
+        padding: 20px;
+        border-radius: 5px;
+        width: 100%;
+        position: relative;
+        box-shadow: 20px 20px 0 rgba(0, 0, 0, 0.2);
+    }
+
+    #popup-modal img {
+        max-width: 100%;
+        height: auto;
+        margin-bottom: 10px;
+        margin-top: 10px;
+        border-radius: 5px;
+    }
+
+    #popup-modal .mfp-title {
+        color: #000;
+        margin-top: 10px;
+        font-weight: bold;
+        background-color: #eee;
+        border-radius: 5px;
+        padding: 10px;
+    }
+
+    #popup-modal .popup-link {
+        color: #00f;
+    }
+
+    #popup__close-btn {
+        display: flex;
+        background-color: transparent;
+        border: none;
+        position: absolute;
+        top: 1%;
+        right: 0;
+    }
+
+    #popup__close-btn .icon-close {
+        font-size: 18px;
+        transition: color 0.3s ease-in-out;
+    }
+
+    #popup__close-btn .icon-close:hover {
+        color: red;
+        transition: color 0.3s ease-in-out;
+    }
+
+    .filter_base {
+        background-color: #0a1a3d !important;
+    }
+
+    .logo-footer {
+        cursor: pointer;
+    }
+
+    @media (max-width: 768px) {
+        #palavra_chave_header {
+            height: 57px;
+        }
+    }
+
+    .truncar-texto-uma-linha {
+        max-width: 375px;
+        display: -webkit-box;
+        -webkit-line-clamp: 1;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+        text-overflow: ellipsis;
+    }
+</style>
+
+<script>
+    $(document).ready(function () {
+        $('.label__busca_livre').text('Busca livre (incluindo processos, advogados, partes e etc)')
+        $('.label__busca_livre').addClass('truncar-texto-uma-linha');
+
+        $('#palavra_chave_header').attr('title', 'Busca livre (incluindo processos, advogados, partes e etc)');
+
+        setInterval(function () {
+            var data = new Date();
+
+            var horaFormatada = ' | ';
+
+            horaFormatada += data.getHours().toString().length == 1 ? '0' + data.getHours() : data.getHours();
+            horaFormatada += ':';
+            horaFormatada += data.getMinutes().toString().length == 1 ? '0' + data.getMinutes() : data.getMinutes();
+
+            $('#data_hora_relogio').html(horaFormatada);
+
+        }, 1000);
+    });
+</script>
+
+<div id="popup-alertas" onclick="closePopup()"></div>
+<header id="header"
+        data-plugin-options="{'stickyEnabled': true, 'stickyEnableOnBoxed': true, 'stickyEnableOnMobile': false, 'stickyStartAt': 147, 'stickySetTop': '-175px', 'stickyChangeLogo': false}">
+    <div class="header-body">
+        <div class="header-top">
+            <div class="container">
+                <div class="dropdowns-container">
+                    <div class="header-dropdown cur-dropdown">
+                        <a href="https://atendimento.leiloesjudiciais.com.br/hc/pt-br" target="_blank">DÚVIDAS</a>
+                    </div>
+                    <div class="header-dropdown lang-dropdown">
+                        <div class="dropdown">
+                            <div style="display: flex; justify-content: flex-end; align-items: center;">
+                                <button class="dropbtn">Políticas de privacidade</button>
+                                <i style="position: inherit; color: #fff !important;" class="fa fa-caret-down"
+                                   aria-hidden="true"></i>
+                            </div>
+                            <div class="dropdown-content">
+                                <a href="https://atendimento.leiloesjudiciais.com.br/hc/pt-br/articles/17183348941467-Pol%C3%ADtica-de-Privacidade"
+                                   target="_blank">Política
+                                    de Privacidade</a>
+                                <a href="https://atendimento.leiloesjudiciais.com.br/hc/pt-br/articles/17183448101019-Pol%C3%ADtica-de-Cookies"
+                                   target="_blank">Declaração
+                                    de Cookies</a>
+                                <a href="https://atendimento.leiloesjudiciais.com.br/hc/pt-br/articles/17183521162651-Termos-de-uso-do-site"
+                                   target="_blank">Termos
+                                    de uso do site</a>
+                                <a href="https://atendimento.leiloesjudiciais.com.br/hc/pt-br/articles/17183685027227-Quadro-resumo-Prote%C3%A7%C3%A3o-de-dados"
+                                   target="_blank">Quadro
+                                    resumo proteção de dados</a>
+                                <a href="https://atendimento.leiloesjudiciais.com.br/hc/pt-br/articles/17199919770395-Contato-do-Encarregado-DPO"
+                                   target="_blank">Contato
+                                    do encarregado/DPO</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="top-menu-area">
+                    <ul class="top-menu">
+                                                    <li style="border-left: none;"><a href="/index/login"> LOGIN </a>
+                            </li>
+                            <li><a href="/usuario"> CADASTRE-SE </a></li>
+                                            </ul>
+                </div>
+            </div>
+        </div>
+        <div class="header-container container">
+            <div class="header-row">
+                <div class="header-column">
+                    <div class="header-logo">
+                        <a href="/">
+                            <!--                            <img alt="Logo" src="-->                            <!--/deonizialeiloes/images/deonizia.png">-->
+                            <img alt="Logo"
+                                 src="https://s3-sa-east-1.amazonaws.com/906de634c48fb7d34136160b4c353ae4/public/deonizialeiloes/layout/logo-header.png">
+                        </a>
+                    </div>
+                </div>
+
+                <div class="header-column">
+                    <div class="row">
+                        <div class="cart-area">
+                            <div class="custom-block" style="height: 40px;">
+                                <span style="float: left; height: 100%; display: table;">
+                                    <p class="paramsite-21-li"
+                                       style="height: 20px; margin-bottom: 2px; display: table-row; color: #FFF;">
+                                        <span style="display: table-cell; vertical-align: middle;"> <i
+                                                    class="fa fa-phone"></i><span class="paramsite-21"></span>
+                                        </span>
+                                    </p>
+                                    <p class="paramsite-42-li"
+                                       style="height: 20px; margin-bottom: 2px; display: none; color: #FFF;">
+                                        <span style="display: table-cell; vertical-align: middle;"> <i
+                                                    class="fa fa-whatsapp"></i><span class="paramsite-42"></span>
+                                        </span>
+                                    </p>
+                                </span> <span class="split" style="height: 100%;"></span> <span
+                                        style="float: right; height: 100%;">
+                                    <p style="margin-bottom: 2px; line-height: unset; color: #FFF;">
+                                        <i class="fa fa-address-book"></i>
+                                        <a href="https://atendimento.leiloesjudiciais.com.br/hc/pt-br/requests/new"
+                                           target="_blank">CONTATO</a>
+                                    </p>
+                                </span>
+                            </div>
+                            <div id="facebook_leiloeiro"></div>
+                        </div>
+
+                        <a href="#" class="mmenu-toggle-btn" style="color: white;" title="Toggle menu"> <i
+                                    class="fa fa-bars"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="header-container header-nav">
+            <div class="container">
+                <div class="header-nav-main">
+                    <nav>
+                        <ul class="nav nav-pills" id="mainNav">
+                            <li class="active"><a href="/"> Home </a></li>
+                            <li class="dropdown dropdown-mega-small"><a href="/leilao/index/veiculos"
+                                                                        class="paramsite-36" style="display: none;">
+                                    Veículos
+                                    <!--span class="tip tip-hot">Hot!</span-->
+                                </a></li>
+                            <li class="dropdown dropdown-mega"><a href="/leilao/index/equipamentos" class="paramsite-37"
+                                                                  style="display: none;"> Equipamentos </a></li>
+                            <li class="dropdown"><a href="/leilao/index/imoveis" class="paramsite-38"
+                                                    style="display: none;"> Imóveis </a></li>
+                            <li class="dropdown"><a href="/leilao/index/semoventes" class="paramsite-39"
+                                                    style="display: none;"> Rural </a></li>
+                            <li class="dropdown"><a href="/leilao/index/judicial" class="paramsite-40"
+                                                    style="display: none;"> Judicial </a></li>
+                            <li class="pull-right"><a href="#"> <span class="mb-0 pt-1" id=""><i
+                                                class="fa fa-calendar"></i>&nbsp;29 de November de 2026<span></span></span>
+                                    <span id="data_hora_relogio"> | 14:24</span>
+                                </a></li>
+                        </ul>
+                    </nav>
+                </div>
+            </div>
+        </div>
+    </div>
+</header>
+
+<div class="mobile-nav">
+    <div class="mobile-nav-wrapper">
+        <ul class="mobile-side-menu">
+            <li><a href="/index">Home</a></li>
+            <li><a href="/leilao/index/veiculos" style="display: none;" class="paramsite-36">Veículos</a>
+            </li>
+            <li><a href="/leilao/index/equipamentos" style="display: none;" class="paramsite-37">Equipamentos</a>
+            </li>
+            <li><a href="/leilao/index/imoveis" style="display: none;" class="paramsite-38">Imóveis</a>
+            </li>
+            <li><a href="/leilao/index/semoventes" style="display: none;" class="paramsite-39">Semoventes</a>
+            </li>
+            <li><a href="/leilao/index/judicial" style="display: none;" class="paramsite-40">Judicial</a>
+            </li>
+                            <li><a href="/index/login"> LOGIN </a></li>
+                <li><a href="/usuario"> CADASTRE-SE </a></li>
+                    </ul>
+    </div>
+</div>    <div id="mobile-menu-overlay"></div>
+
+    <div role="main" class="main">
+        <div class="menu_filtro_base" id="menu_filtro_base">
+    </div>
+
+<div class="home-slider-area">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-9 col-md-push-3">
+                <div class="owl-carousel owl-theme home-banner-slider"
+                     data-plugin-options="{'items':1, 'margin': 5}" id="banner-carousel">
+                    <div id='banner-carousel-item'>
+                        <a href="http://www.leiloesjudiciaisbrasil.com.br/" target="_blank"><img
+                                    class="img-responsive" src="/v3/img/loading-banner2.gif"></a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3 col-md-pull-9">
+                <div class="row">
+                    <div style="display: none;" class="paramsite-54">
+                        <div class="col-sm-6 col-md-12">
+                            <div class="side-custom-menu">
+                                <h2>
+                                    <i class="fa fa-bars"></i> Mais buscadas
+                                </h2>
+
+                                <ul id="paramsite-mais-content">
+                                    <li id="paramsite-mais-buscados"><a href="#"
+                                                                        id="mais_buscados_link"></a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-sm-6 col-md-12">
+                        <div class="side-custom-menu mb-none">
+                            <h2>
+                                <i class="fa fa-bars"></i> Saiba mais
+                            </h2>
+                            <ul>
+                                <li class="paramsite-23-link" style="display: none;"><a
+                                            href="/index/quem-somos">Quem somos</a></li>
+                                <li class="paramsite-25-link" style="display: none;"><a
+                                            href="/index/regulamento">Regulamento</a></li>
+                                <li class="paramsite-26-link" style="display: none;"><a
+                                            href="/index/termos-uso">Termos de uso</a></li>
+                                <li class="paramsite-46-link" style="display: none;"><a
+                                            href="/index/como-participar">Como participar?</a></li>
+                                                                    <li class="paramsite-51-link"
+                                        style="display: none;"><a href="/usuario">Cadastre-se</a></li>
+                                                                <li class="paramsite-49-link"
+                                    style="display: none;"><a href="/usuario/download">Modelo de
+                                        documentos</a></li>
+                                <li class="paramsite-50-link" style="display: none;"><a
+                                            href="/usuario/busca-documento">Consulta de documentos</a></li>
+                                <li class="paramsite-52-link" style="display: none;"><a
+                                            href="http://www.cesvibrasil.com.br/site.aspx/revista-cesvi-edicoes"
+                                            target="_blank">Revista CESVI</a></li>
+                                <li class="paramsite-53-link" style="display: none;"><a
+                                            href="/index/responsabilidade-ambiental">Responsabilidade
+                                        ambiental</a></li>
+                                <li class="paramsite-27-link" style="display: none;"><a
+                                            href="/index/quero-vender">Quero vender</a></li>
+                                <li class="paramsite-43-link" style="display: none;"><a
+                                            href="/index/indique-nos">Indique-nos</a></li>
+                                <li class="paramsite-47-link" style="display: none;"><a
+                                            href="/index/faq">FAQ - Perguntas frequentes</a></li>
+                                <li class="paramsite-59-link" style="display: none;"><a
+                                            href="https://atendimento.leiloesjudiciais.com.br/hc/pt-br/requests/new"
+                                            target="_blank">Contato</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- div class="container">
+    <div class="homepage-bar">
+        <div class="row">
+            <div class="col-md-4">
+                <i class="fa fa-truck bar-icon"></i>
+                <div class="bar-textarea">
+                    <h3>PRÓXIMOS LEILÕES</h3>
+                    <p>Free shipping on all orders over $99.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <i class="fa fa-dollar bar-icon"></i>
+                <div class="bar-textarea">
+                    <h3>LEILÕES ENCERRADOS</h3>
+                    <p>100% money back guarantee.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <i class="fa fa-support bar-icon"></i>
+                <div class="bar-textarea">
+                    <h3>CONSULTE NO MAPA</h3>
+                    <p>Lorem ipsum dolor sit amet.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div-->
+<script defer src="/v3/js/vlance/lotes/container-001.js"></script>
+
+
+<div class="banners-wrapper2" id="content-lotes-destaques">
+	<div class="container mb-lg">
+		<h2 class="slider-title">
+			<span class="inline-title">LOTES EM DESTAQUE</span> <span class="line"></span>
+		</h2>
+		<div class="owl-carousel owl-theme new-products-carousel" id="lotes-destaque" data-plugin-options="{'items':5, 'loop': true, 'autoplay':true, 'autoplayTimeout':5000, 'dots': false, 'nav': true}">
+			<div class="product" id="lote-destaque-item">
+	<figure class="product-image-area">
+		<a href="#" class="product-image link-lote"> <img
+			src="/v3/img/loading-lotes_destaque.gif" id="lote-img">
+		</a>
+		<div class="product-label">
+			<span class="discount" id="nm_data"></span>
+		</div>
+		<div class="product-label">
+			<span class="new" id="lote-nu"></span>
+		</div>
+	</figure>
+	<div class="product-details-area">
+		<h2 class="product-name">
+			<a href="#" title="Product Name" id="lote-nm_titulo"
+				class="link-lote"></a>
+		</h2>
+		<div class="product-price-box">
+			<span class="product-price" id="lote-vl_lance"></span><Br /> <span
+				class="product-price" id="lote-vl_lance-segundoleilao"></span>
+		</div>
+	</div>
+</div>		</div>
+	</div>
+</div>
+<script defer src="/v3/js/vlance/firebase/container-003.js"></script>
+<div class="container mb-lg">
+    <div class="leiloes-container">
+        <div class="container">
+            <div class="row">
+                <div class="nav nav-pills sort-source btn-abas"
+                     data-sort-id="portfolio"
+                     data-option-key="filter"
+                     data-plugin-options="{'layoutMode': 'fitRows', 'filter': '.proximos'}">
+                    <span class="inline-title slider-title">LEILÕES</span>
+                    <div class="btn-prox-enc">
+                        <button class="tab-btn" data-tipo="proximos">Próximos</button>
+                        <button class="tab-btn" data-tipo="encerrados">Encerrados</button>
+                    </div>
+                </div>
+                <div class="menu_filtro_base sites_style_filterComponet"
+                     id="menu_filtro_base"><link rel="stylesheet" href="/v3/vendor/font-awesome/css/font-awesome.min.css">
+<style>
+    .filtro_container {
+        position: relative;
+        border: none;
+        margin: auto;
+        width: 100%;
+        border-radius: 0 0 4px 4px;
+        z-index: 99;
+    }
+
+    .filtro_container input:focus {
+        outline: none;
+    }
+
+    .filter_base {
+        border-radius: 5px;
+        padding: 15px;
+        background: #eee;
+        width: 100%;
+    }
+
+    .base_divs {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+
+    }
+
+    .input-palavra_chave {
+        width: 50%;
+    }
+
+    .palavra_chave {
+        padding: 15px;
+        width: 100%;
+        border-radius: 8px;
+    }
+
+    button#filter-values {
+        background: #032c35 !important;
+        color: #fff !important;
+        border-radius: 8px !important;
+    }
+
+    .menu_filtro {
+        background: #fff;
+        display: none;
+        position: absolute;
+        padding: 5px;
+        border-radius: 4px;
+        box-shadow: 5px 5px 10px #00000073;
+        color: #333;
+        margin-top: 20px;
+        right: -9%;
+        min-width: 270px;
+        max-height: 330px;
+        overflow: auto;
+    }
+
+    button#filter-values {
+        background: #333333 !important;
+        color: #fff !important;
+        border-radius: 8px !important;
+        width: 75px;
+        padding: 5px;
+        border: none;
+        font-size: 12px;
+    }
+
+    button#filter-values:hover {
+        background: #333333b5 !important;
+    }
+
+    .base_valores {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .valores {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .valores_into {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: flex-start;
+        width: 100%;
+        padding: 5px;
+        gap: 10px;
+    }
+
+    .rounded {
+        border-radius: 5px !important;
+        border: none;
+        background: #032c3521;
+        width: 100%;
+    }
+
+    a.nomes_filtros, .nomes_filtros {
+        color: #383f48;
+        font-weight: bold;
+        cursor: pointer;
+        font-size: 14px;
+        min-width: 120px;
+        border: none;
+        background-color: #fff;
+        padding: 10px 20px;
+        border-radius: 5px;
+    }
+
+    .estados_uf {
+        display: flex;
+        flex-direction: column;
+        height: 250px;
+        overflow: auto;
+        width: 150px;
+    }
+
+    .base_filtros {
+        display: flex;
+        gap: 10px;
+        align-items: center;
+    }
+
+    .base_valores_conjunto {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    select {
+        -webkit-appearance: none;
+        -moz-appearance: none;
+        appearance: none;
+        border-radius: 0;
+        padding: 10px;
+        font-size: 14px;
+        background-color: #fff;
+        border: 1px solid #ccc;
+        padding-right: 30px;
+        background-image: url('data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 10 6"%3E%3Cpath d="M0 0l5 6 5-6z" fill="%23888888"/%3E%3C/svg%3E');
+        background-repeat: no-repeat;
+        background-position: right 10px center;
+        background-size: 10px;
+    }
+
+    select:focus {
+        outline: none;
+        border-color: #666;
+    }
+
+    .base_tipo_categoria {
+        display: flex;
+        flex-direction: row;
+        gap: 10px;
+        align-items: center;
+    }
+
+    .relative {
+        display: flex;
+    }
+
+    label.categorias {
+        width: 100%;
+    }
+
+    label.categorias input {
+        margin-right: 5px;
+    }
+
+    button#btn_buscar {
+        color: #383f48;
+        font-weight: bold;
+        cursor: pointer;
+        font-size: 14px;
+        border: none;
+        background-color: #fff;
+        padding: 10px 20px;
+        border-radius: 5px;
+    }
+
+    .min-btn {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        justify-content: space-between;
+    }
+
+    input#palavra_chave_header {
+        width: 300px;
+    }
+
+    #toggle_filter_button {
+        background: #fff;
+        border: none;
+        cursor: pointer;
+        padding: 8px 20px;
+        font-size: 16px;
+        min-width: fit-content;
+    }
+
+    .header-search-filter {
+        width: 100%;
+    }
+
+    .header-search-wrapper {
+        width: 100%;
+    }
+
+    input#palavra_chave_header {
+        padding: 9px;
+        border-radius: 5px;
+        font-size: 14px;
+        border: none;
+        width: 100%;
+    }
+
+    .label__busca_livre {
+        position: absolute;
+        font-size: 12px;
+        bottom: 18px;
+        left: 25px;
+        pointer-events: none;
+    }
+
+    #btn_limpar_filtros {
+        background-color: #e74c3c;
+        color: white;
+        padding: 6px 12px;
+        border: none;
+        border-radius: 4px;
+        margin-left: 10px;
+        cursor: pointer;
+        transition: all 0.3s ease-in-out;
+    }
+
+    #btn_limpar_filtros:hover {
+        background-color: #c0392b;
+    }
+
+    .aviso-filtro {
+        padding: 15px;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+        font-size: 1em;
+    }
+
+    .aviso-filtro p {
+        margin: 0 !important;
+        font-size: 1.5rem;
+    }
+
+    @media (max-width: 1024px) {
+        .filtro_container {
+            width: fit-content;
+        }
+
+        .filter_base {
+            width: fit-content;
+            position: relative;
+        }
+
+        .base_divs {
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .header-search-filter {
+            width: 100%;
+        }
+
+        input#palavra_chave_header {
+            width: 100%;
+        }
+
+        .label__busca_livre {
+            bottom: 0;
+            top: 23px;
+            max-width: initial;
+            display: initial;
+        }
+
+        .base_filtros {
+            width: 100%;
+        }
+
+        .min-btn {
+            gap: 5px;
+        }
+
+        .menu_filtro {
+            right: 29%;
+            top: 153px;
+        }
+    }
+
+    @media (max-width: 786px) {
+        .btn_limpar {
+            display: none;
+        }
+
+        .base_divs {
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .base_filtros {
+            flex-direction: column;
+        }
+
+        .filtro_container {
+            position: relative;
+            width: fit-content;
+        }
+
+        .base_tipo_categoria {
+            justify-content: space-between;
+            width: 100%;
+        }
+
+        .min-btn {
+            display: flex;
+            align-items: center;
+            width: 100%;
+            justify-content: space-between;
+            gap: 20px;
+        }
+
+        .filter_base {
+            width: fit-content;
+        }
+
+        .relative {
+            text-align: center;
+        }
+
+        .nomes_filtros {
+            display: block;
+            min-width: 165px;
+            max-width: 165px;
+        }
+
+        #toggle_filter_button {
+            min-width: 165px;
+        }
+
+        button#btn_buscar {
+            display: block;
+            width: 165px;
+        }
+
+        input#palavra_chave_header {
+            width: 100%;
+        }
+
+        .menu_filtro {
+            right: 10%;
+            top: 205px;
+        }
+
+        #toggle_filter_button {
+            min-width: 150px;
+        }
+    }
+
+    @media (max-width: 435px) {
+        .base_divs {
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .base_filtros {
+            flex-direction: column;
+        }
+
+        .filtro_container {
+            position: relative;
+        }
+
+        .min-btn {
+            width: 100%;
+            justify-content: center;
+        }
+
+        .filter_base {
+            width: fit-content;
+        }
+
+        a.nomes_filtros {
+            display: block;
+            width: 150px;
+        }
+
+        .nomes_filtros {
+            display: block;
+            min-width: 150px;
+            max-width: 150px;
+        }
+
+        button#btn_buscar {
+            display: block;
+            width: 150px;
+        }
+
+        .relative {
+            text-align: center;
+        }
+
+        input#palavra_chave_header {
+            width: 100%;
+        }
+
+        .base_tipo_categoria {
+            gap: 0;
+        }
+
+        .menu_filtro {
+            right: 8%;
+        }
+    }
+</style>
+<div class="filtro_container">
+    <div class="container_filter filter_base">
+        <div class="base_divs">
+            <div class="header-search-filter">
+                <div class="header-search-wrapper">
+                    <label for="palavra_chave_header" class="label__busca_livre">
+                        Busca livre
+                    </label>
+                    <input type="text"
+                           class="form-control-busca"
+                           name="palavra_chave"
+                           id="palavra_chave_header"
+                    >
+                </div>
+            </div>
+            <div class="base_filtros">
+                <div class="base_tipo_categoria">
+                    <div class="relative">
+                        <label for="select_tipo" class="block text-sm font-medium text-gray-700"></label>
+                        <select id="select_tipo"
+                                class="nomes_filtros">
+                            <option value="">Tipo</option>
+                                                            <option value="1">Veículos (23)</option>
+                                                            <option value="2">Bens Diversos (28)</option>
+                                                            <option value="3">Imóveis (630)</option>
+                                                    </select>
+                    </div>
+                    <div class="relative">
+                        <label for="select_categoria"
+                               class="block text-sm font-medium text-gray-700"></label>
+                        <select id="select_categoria"
+                                class="nomes_filtros">
+                            <option value="">Categoria</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="base_tipo_categoria">
+                    <div class="relative">
+                        <label for="select_estado" class="block text-sm font-medium text-gray-700"></label>
+                        <select id="select_estado"
+                                class="nomes_filtros">
+                            <option value="">UF</option>
+                                                            <option value="AC">AC (36)</option>
+                                                            <option value="AL">AL (4)</option>
+                                                            <option value="AM">AM (8)</option>
+                                                            <option value="BA">BA (18)</option>
+                                                            <option value="CE">CE (11)</option>
+                                                            <option value="DF">DF (2)</option>
+                                                            <option value="ES">ES (1)</option>
+                                                            <option value="GO">GO (38)</option>
+                                                            <option value="MA">MA (2)</option>
+                                                            <option value="MG">MG (48)</option>
+                                                            <option value="MS">MS (18)</option>
+                                                            <option value="MT">MT (5)</option>
+                                                            <option value="PA">PA (8)</option>
+                                                            <option value="PB">PB (8)</option>
+                                                            <option value="PE">PE (17)</option>
+                                                            <option value="PI">PI (19)</option>
+                                                            <option value="PR">PR (11)</option>
+                                                            <option value="RJ">RJ (116)</option>
+                                                            <option value="RN">RN (3)</option>
+                                                            <option value="RO">RO (58)</option>
+                                                            <option value="RS">RS (69)</option>
+                                                            <option value="SC">SC (17)</option>
+                                                            <option value="SE">SE (12)</option>
+                                                            <option value="SP">SP (152)</option>
+                                                    </select>
+                    </div>
+                    <div class="relative">
+                        <label for="select_cidade" class="block text-sm font-medium text-gray-700"></label>
+                        <select id="select_cidade"
+                                class="nomes_filtros">
+                            <option value="">Cidade</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+            <div class="min-btn">
+                <div class="relative">
+                    <button id="toggle_filter_button" class="nomes_filtros">
+                        <span class="leading-normal"><i class="fa fa-dollar"></i></span>
+                    </button>
+                    <div class="menu_filtro valor" id="filter_menu">
+                        <div class="base_valores_conjunto">
+                            <div class="valores">
+                                <div class="valores_into">
+                                    <label for="filter-valmin">Valor mín.</label>
+                                    <input type="number" min="0" id="filter-valmin"
+                                           class="w-36 focus:outline-none bg-jrGray-100 rounded py-1 px-2"
+                                           placeholder="min">
+                                </div>
+                                <div class="valores_into">
+                                    <label for="filter-valmax">Valor máx.</label>
+                                    <input type="number" min="0" id="filter-valmax"
+                                           class="w-36 focus:outline-none bg-jrGray-100 rounded py-1 px-2"
+                                           placeholder="max">
+                                </div>
+                            </div>
+                            <div class="hidden text-jrRed-50 flex justify-center filter-error"></div>
+                            <div class="flex justify-center">
+                                <button id="filter-values"
+                                        class="text-white px-4 py-1 rounded bg-jrBlue-100 hover:bg-jrBlue-25">
+                                    Filtrar
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="relative">
+                    <button id="btn_buscar"
+                            class="btn_busca_filtro">
+                        <span><i class="fa fa-search"></i></span>
+                    </button>
+                </div>
+                <div class="relative btn_limpar">
+                    <button id="btn_limpar_filtros"
+                            class="btn_busca_filtro"
+                            title="Limpar filtros">
+                        <span><i class="fa fa-times"></i></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<div id="aviso-leilao-encerrado" class="aviso-filtro" style="display: none">
+    <p>São exibidos os leilões encerrados nos últimos 30 dias.</p>
+</div>
+<script>
+    document.addEventListener('DOMContentLoaded', function () {
+        const filterButton = document.getElementById('toggle_filter_button');
+        const filterMenu = document.getElementById('filter_menu');
+        const inputPalavraChave = document.getElementById('palavra_chave_header');
+        const labelBuscaLivre = document.querySelector('.label__busca_livre');
+        const filterValMin = document.getElementById('filter-valmin');
+        const filterValMax = document.getElementById('filter-valmax');
+
+        filterButton.addEventListener('click', function (e) {
+            e.stopPropagation();
+            filterMenu.classList.toggle('show');
+        });
+
+        document.addEventListener('click', function (e) {
+            if (!filterMenu.contains(e.target) && !filterButton.contains(e.target)) {
+                filterMenu.classList.remove('show');
+            }
+        });
+
+        inputPalavraChave.addEventListener('focus', () => {
+            labelBuscaLivre.style.opacity = 0;
+        });
+
+        inputPalavraChave.addEventListener('blur', () => {
+            if (!inputPalavraChave.value) {
+                labelBuscaLivre.style.opacity = 1;
+            }
+        });
+
+        filterValMin.addEventListener('input', function () {
+            this.value = this.value.replace(/\D/g, '');
+        });
+
+        filterValMax.addEventListener('input', function () {
+            this.value = this.value.replace(/\D/g, '');
+        });
+
+        const logo = document.querySelector('img[alt="Logo"]');
+        if (logo) {
+            logo.addEventListener('click', function (event) {
+                event.preventDefault();
+                document.getElementById('btn_limpar_filtros').click();
+            });
+        }
+    });
+</script>
+<script>
+    $('.menu_filtro').hide();
+
+    let loadCarrega = $('#carregamento');
+    let filtrosCarregando = true;
+
+    $(function () {
+
+        function resetCounterPage() {
+            pageAtual = 1;
+        }
+
+        function emptyItems() {
+            $('#leilao-lista').empty();
+            $('#lotes-lista').empty();
+        }
+
+        $('#btn_buscar, .btn-default').click(function (event) {
+            const abaSelecionada = sessionStorage.getItem('abaSelecionada') || 'proximos';
+            const filtrosSalvos = sessionStorage.getItem('filtrosLotes');
+            let filtrosAtivos = false;
+
+            if (abaSelecionada === 'encerrados') {
+                if (filtrosSalvos) {
+                    try {
+                        const filtros = JSON.parse(filtrosSalvos);
+                        filtrosAtivos = Object.values(filtros).some(v => v !== "" && v !== 0);
+                    } catch (err) {
+                        console.error("Erro ao ler filtros:", err);
+                    }
+                }
+
+                if (filtrosAtivos) {
+                    alert("❌ Não é possível pesquisar lotes encerrados. Por favor, vá para a aba 'Próximos'.");
+                    filtrosCarregando = true;
+
+                    $('#palavra_chave_header').val('');
+                    $('#filter-valmin').val('');
+                    $('#filter-valmax').val('');
+
+                    sessionStorage.removeItem('filtrosLotes');
+                    sessionStorage.removeItem('paginaAtual');
+                    sessionStorage.removeItem('pagina');
+
+                    filters = {
+                        tipo: '',
+                        categoria: '0',
+                        estado: '',
+                        cidade: '',
+                        valor_min: '',
+                        valor_max: '',
+                        busca: ''
+                    };
+
+                    pageAtual = 1;
+                    $('#lotes-lista').empty();
+                    $('#leilao-lista').empty();
+
+                    toggleBotaoLimpar();
+
+                    setTimeout(function () {
+                        window.location.href = window.location.origin + window.location.pathname;
+                    }, 200);
+                    return false;
+                }
+            }
+
+            event.preventDefault();
+
+            atualizarFilters();
+            salvarFiltros();
+            toggleBotaoLimpar();
+
+            let hasFilters = Object.values(filters).some(value => value !== '' && value !== 0);
+
+            if (hasFilters) {
+                resetCounterPage();
+                emptyItems();
+                btnLoadLotes.addClass('none');
+                loadCarrega.removeClass('none');
+                getLotesFiltrados();
+            } else {
+                alert('Nenhum filtro selecionado.');
+            }
+        });
+
+        $('#filter-values').click(function () {
+            delete filters['valor_min'];
+            delete filters['valor_max'];
+
+            const _valMin = $('#filter-valmin').val();
+            const _valMax = $('#filter-valmax').val();
+
+            let _filterError = $('.filter-error');
+
+            if (_valMin !== '')
+                filters['valor_min'] = _valMin;
+
+            if (_valMax !== '')
+                filters['valor_max'] = _valM

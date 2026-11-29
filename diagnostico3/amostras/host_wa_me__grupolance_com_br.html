@@ -1,0 +1,991 @@
+<!doctype html>
+<!--
+
+  /$$$$$$  /$$$$$$$  /$$   /$$ /$$$$$$$   /$$$$$$        /$$        /$$$$$$  /$$   /$$  /$$$$$$  /$$$$$$$$
+ /$$__  $$| $$__  $$| $$  | $$| $$__  $$ /$$__  $$      | $$       /$$__  $$| $$$ | $$ /$$__  $$| $$_____/
+| $$  \__/| $$  \ $$| $$  | $$| $$  \ $$| $$  \ $$      | $$      | $$  \ $$| $$$$| $$| $$  \__/| $$      
+| $$ /$$$$| $$$$$$$/| $$  | $$| $$$$$$$/| $$  | $$      | $$      | $$$$$$$$| $$ $$ $$| $$      | $$$$$   
+| $$|_  $$| $$__  $$| $$  | $$| $$____/ | $$  | $$      | $$      | $$__  $$| $$  $$$$| $$      | $$__/   
+| $$  \ $$| $$  \ $$| $$  | $$| $$      | $$  | $$      | $$      | $$  | $$| $$\  $$$| $$    $$| $$      
+|  $$$$$$/| $$  | $$|  $$$$$$/| $$      |  $$$$$$/      | $$$$$$$$| $$  | $$| $$ \  $$|  $$$$$$/| $$$$$$$$
+ \______/ |__/  |__/ \______/ |__/       \______/       |________/|__/  |__/|__/  \__/ \______/ |________/
+                              
+ Desenvolvido e mantido por Grupo Lance. Todos os direitos reservados.
+--><html lang="pt-BR">
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=yes, user-scalable=yes">
+    <meta name="description" content="Grupo Lance – Plataforma de leilões judiciais, extrajudiciais e trabalhistas online em todo o Brasil. Arremate imóveis, veículos, máquinas e outros bens com segurança e transparência.">
+        <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=10">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=10">
+<link rel="icon" type="image/png" sizes="192x192" href="/android-chrome-192x192.png?v=10">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png?v=10">
+<link rel="manifest" href="/site.webmanifest?v=10">
+<link rel="mask-icon" href="/safari-pinned-tab.svg?v=10" color="#ff7f3f">
+<link rel="shortcut icon" href="/favicon.ico?v=10">
+<meta name="msapplication-TileColor" content="#ff7f3f">
+<meta name="msapplication-TileImage" content="/mstile-144x144.png?v=10">
+<meta name="theme-color" content="#ff7f3f">    <!-- Google Tag Manager -->
+<script>
+(function(w, d, s, l, i) {
+    w[l] = w[l] || [];
+    w[l].push({
+        'gtm.start': new Date().getTime(),
+        event: 'gtm.js'
+    });
+    var f = d.getElementsByTagName(s)[0],
+        j = d.createElement(s),
+        dl = l != 'dataLayer' ? '&l=' + l : '';
+    j.async = true;
+    j.src =
+        'https://www.googletagmanager.com/gtm.js?id=' + i + dl;
+    f.parentNode.insertBefore(j, f);
+})(window, document, 'script', 'dataLayer', 'GTM-W9QLT38J');
+</script>
+<!-- End Google Tag Manager -->
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '2744596339242202');
+fbq('track', 'PageView');
+</script>
+<!-- End Meta Pixel Code -->
+
+    <link rel="privacy-policy" href="https://www.grupolance.com.br/politica-de-privacidade">
+    <link rel="terms-of-service" href="https://www.grupolance.com.br/termos-de-uso">
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "Grupo Lance",
+        "url": "https://www.grupolance.com.br",
+        "description": "Plataforma de leilões judiciais, extrajudiciais e trabalhistas online em todo o Brasil. Arremate imóveis, veículos, máquinas e outros bens com segurança e transparência.",
+        "publisher": {
+            "@type": "Organization",
+            "name": "Lance Alienações Virtuais LTDA",
+            "url": "https://www.grupolance.com.br",
+            "logo": "https://www.grupolance.com.br/img/logo-alt.svg",
+            "publishingPrinciples": "https://www.grupolance.com.br/politica-de-privacidade",
+            "contactPoint": {
+                "@type": "ContactPoint",
+                "telephone": "+55-11-3003-0577",
+                "contactType": "customer service",
+                "areaServed": "BR",
+                "availableLanguage": "Portuguese"
+            }
+        },
+        "potentialAction": {
+            "@type": "SearchAction",
+            "target": "https://www.grupolance.com.br/busca?q={search_term_string}",
+            "query-input": "required name=search_term_string"
+        }
+    }
+    </script>
+    <title>Leilões Judiciais, Extrajudicias e Trabalhistas Online em todo Brasil | Grupo Lance</title>
+    <meta name="csrf-param" content="_csrf">
+<meta name="csrf-token" content="HEW9FqeWfja67oNtffDmtqg1Fym1i4Zn2zKLInWih8JZHYpazKIZRMjdy18Wx7Xm33Fmefvl2RCwWdJTKuSquw==">
+
+<meta name="description" content="Leilões Judiciais, Extrajudicias e Trabalhistas Online em todo Brasil">
+<meta name="robots" content="index, follow">
+<meta property="og:title" content="Leilões Judiciais, Extrajudicias e Trabalhistas Online em todo Brasil">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.grupolance.com.br/">
+<meta property="og:site_name" content="Grupo Lance">
+<meta property="og:description" content="Leilões Judiciais, Extrajudicias e Trabalhistas Online em todo Brasil">
+<meta property="og:locale" content="pt-BR">
+<meta property="og:image" content="https://www.grupolance.com.br/android-chrome-512x512.png">
+<meta property="og:image:secure_url" content="https://www.grupolance.com.br/android-chrome-512x512.png">
+<meta property="og:image:width" content="256">
+<meta property="og:image:height" content="256">
+<meta property="og:image:alt" content="Grupo Lance">
+<link href="https://www.grupolance.com.br/" rel="canonical">
+<link href="https://unpkg.com/leaflet@1.7.1/dist/leaflet.css" rel="stylesheet">
+<link href="https://unpkg.com/leaflet.markercluster@1.4.1/dist/MarkerCluster.css" rel="stylesheet">
+<link href="https://unpkg.com/leaflet.markercluster@1.4.1/dist/MarkerCluster.Default.css" rel="stylesheet">
+<link href="/assets/de1178eb/css/dependent-dropdown.min.css?v=1795884450" rel="stylesheet">
+<link href="/assets/cf001d22/css/kv-widgets.min.css?v=1795884450" rel="stylesheet">
+<link href="/assets/da9364c1/themes/smoothness/jquery-ui.css?v=1795884450" rel="stylesheet">
+<link href="/assets/616bd9bb/slick.css?v=1795884450" rel="stylesheet">
+<link href="/assets/d4169c1/cookiealert.css?v=1795884450" rel="stylesheet">
+<link href="/assets/3bccc185/css/all.min.css?v=1795884450" rel="stylesheet">
+<link href="//www.googletagmanager.com" rel="dns-prefetch">
+<link href="//grupolance.com.br" rel="dns-prefetch">
+<link href="//analytics.google.com" rel="dns-prefetch">
+<link href="//cdnjs.cloudflare.com.br" rel="dns-prefetch">
+<link href="//optin.entregaemails.com.br" rel="dns-prefetch">
+<link href="/scss/main.css?v=1795884438" rel="stylesheet" async="async">
+<style>
+  @media (min-width: 992px) {
+    #search.search-wrapper .col-12 .card { width: 100%; }
+  }
+
+  #search.search-wrapper { margin-bottom: 1rem !important; }
+
+  .page-index .home-slider-wrapper {
+    width: calc(100% - 30px);
+    max-width: 1320px;
+    margin: 24px auto 0;
+    height: 138px;
+    padding-top: 0 !important;
+    border-radius: 12px;
+    overflow: hidden;
+  }
+  .page-index .home-slider,
+  .page-index .home-slider .slick-list,
+  .page-index .home-slider .slick-track,
+  .page-index .home-slider .slick-slide,
+  .page-index .home-slider .slick-slide > div {
+    height: 100% !important;
+  }
+  .page-index .home-slider .img-slider {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+  }
+
+  /* Espaço entre o banner e "Destaques" — achado real (29/10/2026, Gabriel notou que ficou
+     colado no banner): a faixa antiga que ocupava esse lugar (removida) tinha seu próprio
+     margin-top; Destaques nunca ganhou um equivalente quando a substituiu. */
+  .highlights-new-wrapper { margin-top: 18px; }
+  /* Achado real (29/10/2026, Gabriel reportou card colando na fileira de baixo — TODAS as
+     4 colunas, não só o "Por perto"). Causa: a .row é flex com align-items:stretch — cada
+     .card-item (item do grid) fica com altura FIXA, igual à maior da fileira. O margin-bottom
+     tá no CARD DE DENTRO (.card.mb-4/.gl-perto), não no .card-item — margin de filho não
+     conta pro cálculo de altura da fileira nem sobra depois que o .card-item já tem altura
+     fixa, então zero espaço visível entre fileiras.
+     1ª tentativa (margin-bottom direto no .card-item) resolveu o espaçamento, MAS criou outro
+     bug: margem de flex ITEM conta pro cálculo de altura esticada da fileira — toda fileira
+     ficou 24px mais alta, e como "Por perto" preenche 100% dessa célula (os cards de lote
+     não), ele ficou visivelmente MAIOR que os vizinhos (2º achado, mesmo dia).
+     Fix certo: row-gap na própria .row — cria o espaço ENTRE fileiras sem contar pra altura
+     de cada item. Não mexe no gutter horizontal (Bootstrap continua cuidando disso via
+     padding/margin negativo de sempre).
+     3º achado (mesmo dia, "Por perto" AINDA maior que os vizinhos mesmo com row-gap): o
+     .mb-4 (margin-bottom:24px) dos cards de lote continua SOMANDO na altura NATURAL do
+     .card-item deles (522 do card + 24 da margem = 546), mesmo essa margem não criando
+     espaço visível nenhum (motivo acima) — e como a fileira estica todo item pra bater com
+     o maior NATURAL, vira 546 em vez de 522, e "Por perto" (que preenche 100% da célula)
+     cresce junto. Com row-gap já cuidando do espaçamento de verdade, esse .mb-4 virou
+     redundante E prejudicial — zera ele aqui dentro. */
+  .highlights-new-wrapper .row { row-gap: 1.5rem; }
+  .highlights-new-wrapper .row > .card-item > .card.mb-4 { margin-bottom: 0 !important; }
+
+  @media (min-width: 768px) {
+    #search.search-wrapper { margin-bottom: 1.5rem !important; }
+    .page-index .home-slider-wrapper {
+      height: 160px;
+      margin-top: 26px;
+    }
+    .highlights-new-wrapper { margin-top: 22px; }
+  }
+</style>
+<style>.gl-busca {
+  --gl-laranja: #FF7F3F;
+  --gl-laranja-escuro: #C2410C;
+  --gl-laranja-borda: #FFD2B5;
+  --gl-laranja-borda-2: #FFD9C2;
+  --gl-laranja-fundo: #FFF6F1;
+  --gl-laranja-fundo-2: #FFFCFA;
+  --gl-laranja-badge: #FFEDE3;
+  --gl-texto: #4C4C4C;
+  --gl-texto-2: #4C4C4C;
+  --gl-cinza: #8A8A8A;
+  --gl-cinza-icone: #A5A5A5;
+  --gl-borda: #E4E4E4;
+  --gl-borda-2: #EDEDED;
+  --gl-inativo: #EFEFEF;
+  color: var(--gl-texto-2);
+  font-family: "Proxima Nova", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  margin-top: 48px;
+  padding-top: 18px;
+}
+.gl-busca *, .gl-busca *::before, .gl-busca *::after { box-sizing: border-box; }
+.gl-busca__titulo { margin: 0 0 12px 0; font-size: 25px; font-weight: 700; color: var(--gl-texto-2); }
+.gl-busca__titulo span { color: var(--gl-laranja); }
+.gl-busca__card { background: #FFF; border-radius: 12px; box-shadow: 0 3px 14px rgba(0, 0, 0, .07); overflow: visible; }
+.gl-busca__abas { display: flex; align-items: stretch; gap: 2px; min-height: 56px; padding: 0 20px; border-bottom: 1px solid var(--gl-borda-2); }
+.gl-busca__aba {
+  min-height: 44px; padding: 0 15px; border: 0; border-bottom: 3px solid transparent;
+  background: transparent; color: var(--gl-cinza); cursor: pointer; display: flex;
+  align-items: center; gap: 9px; font: inherit; font-size: 16px; font-weight: 600;
+  transition: color .15s, border-color .15s;
+}
+.gl-busca__aba i { color: var(--gl-cinza-icone); font-size: 18px; line-height: 1; }
+.gl-busca__aba:hover { color: var(--gl-texto-2); }
+.gl-busca__aba[aria-selected="true"] { color: var(--gl-laranja); border-bottom-color: var(--gl-laranja); font-weight: 700; }
+.gl-busca__aba[aria-selected="true"] i { color: var(--gl-laranja); }
+.gl-busca__aba:focus-visible { outline: 2px solid var(--gl-laranja); outline-offset: -3px; }
+.gl-busca__aba-topo { display: flex; align-items: center; gap: 8px; }
+.gl-busca__contador { padding: 2px 9px; border-radius: 999px; background: var(--gl-inativo); color: var(--gl-cinza); font-size: 13px; font-weight: 700; line-height: 1.5; }
+.gl-busca__aba[aria-selected="true"] .gl-busca__contador { background: var(--gl-laranja); color: #FFF; }
+.gl-busca__contador--tem-lotes { background: var(--gl-laranja-badge); color: var(--gl-laranja); }
+.gl-busca__divisor-aba { width: 1px; margin: 14px 12px; background: var(--gl-borda-2); }
+.gl-busca__atalhos { display: flex; align-items: center; gap: 8px; margin-left: auto; }
+.gl-busca__pilula {
+  height: 34px; padding: 0 14px; border: 1px solid var(--gl-laranja);
+  border-radius: 999px; background: var(--gl-laranja-fundo); color: var(--gl-laranja);
+  cursor: pointer; display: inline-flex; align-items: center; justify-content: center;
+  gap: 7px; font: inherit; font-size: 13.5px; font-weight: 700; text-decoration: none; white-space: nowrap;
+}
+.gl-busca__pilula i { color: var(--gl-laranja); font-size: 14px; }
+.gl-busca__pilula:hover { background: var(--gl-laranja-badge); color: var(--gl-laranja); text-decoration: none; }
+.gl-busca__corpo { padding: 18px 20px; }
+.gl-busca__pane[hidden] { display: none; }
+.gl-busca__texto-livre {
+  height: 58px; margin-bottom: 12px; padding: 0 20px; border: 1.5px solid var(--gl-laranja);
+  border-radius: 10px; background: var(--gl-laranja-fundo-2); display: flex; align-items: center; gap: 13px;
+}
+.gl-busca__texto-livre i { color: var(--gl-laranja); font-size: 19px; }
+.gl-busca__texto-livre input { flex: 1 1 auto; min-width: 0; border: 0; outline: none; padding: 0; background: transparent; color: var(--gl-texto); font: inherit; font-size: 17px; }
+.gl-busca__barra {
+  min-height: 60px; border: 1.5px solid var(--gl-laranja-borda); border-radius: 10px;
+  overflow: visible; background: #FFF; display: flex; align-items: stretch;
+}
+.gl-busca__campo {
+  flex: 1 1 0; min-width: 0; padding: 8px 20px; border: 0; background: #FFF;
+  cursor: pointer; display: flex; flex-direction: column; justify-content: center;
+  gap: 1px; text-align: left; font: inherit;
+}
+/* .gl-busca__barra tem border-radius:10px + overflow:visible (não pode ser hidden, o
+   popover da "Faixa de valor" precisa vazar pra fora do container) — sem isso, o fundo
+   branco quadrado do 1º campo ("Estado") sobra por cima do canto arredondado do container,
+   criando um degrau visível no canto esquerdo. Acompanha o raio do container só nesse
+   canto (achado real, 23/09/2026, feedback do Gabriel/Daniel). */
+.gl-busca__barra > .gl-busca__campo:first-child {
+  border-top-left-radius: 10px;
+  border-bottom-left-radius: 10px;
+}
+.gl-busca__campo--largo { flex-grow: 1.4; }
+.gl-busca__campo:focus-within { background: var(--gl-laranja-fundo-2); }
+.gl-busca__rotulo {
+  color: var(--gl-cinza); font-size: 11px; font-weight: 700; letter-spacing: .8px;
+  text-transform: uppercase; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.gl-busca__valor { display: flex; align-items: center; gap: 8px; }
+.gl-busca__valor select, .gl-busca__valor > span:first-child, .gl-busca__select {
+  flex: 1 1 auto; min-width: 0; border: 0 !important; outline: none; padding: 0;
+  background: transparent !important; color: var(--gl-texto); appearance: none; -webkit-appearance: none;
+  font: inherit; font-size: 16px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+/* Select "Região ou cidade" fica disabled até escolher o Estado (dropdown dependente) — o
+   navegador desenha campo disabled meio "apagado" mesmo com a cor certa no CSS (achado real,
+   23/09/2026, feedback do Gabriel/Daniel: "Todas" ficava bem mais claro que o resto do texto).
+   -webkit-text-fill-color é o jeito confiável de forçar a cor de verdade nesse estado. */
+.gl-busca__select:disabled {
+  color: var(--gl-texto) !important;
+  -webkit-text-fill-color: var(--gl-texto);
+  opacity: 1;
+}
+.gl-busca__valor i { color: var(--gl-laranja); font-size: 12px; }
+.gl-busca__divisor { width: 1px; flex-shrink: 0; background: #F0E6DF; }
+.gl-busca__pesquisar {
+  flex: 0 0 200px; min-height: 56px; border: 0; border-radius: 9px; background: var(--gl-laranja);
+  color: #FFF; cursor: pointer; display: flex; align-items: center; justify-content: center;
+  gap: 10px; font: inherit; font-size: 17px; font-weight: 700;
+}
+.gl-busca__pesquisar i { color: #FFF; font-size: 17px; }
+.gl-busca__pesquisar:hover { filter: brightness(.94); }
+.gl-busca__campo-valor { position: relative; }
+.gl-busca__campo-valor > .gl-busca__campo { width: 100%; }
+.gl-busca__popover {
+  position: absolute; z-index: 40; top: calc(100% + 10px); left: 0; width: 320px;
+  max-width: calc(100vw - 32px); padding: 18px; border: 1px solid var(--gl-borda);
+  border-radius: 10px; background: #FFF; box-shadow: 0 10px 28px rgba(0, 0, 0, .16);
+}
+.gl-busca__popover[hidden] { display: none; }
+.gl-busca__popover .values { width: 48%; border: 0; background: transparent; color: var(--gl-texto); font-size: 14px; font-weight: 600; padding: 0; }
+.gl-busca .form-group { margin: 0; }
+.gl-busca .help-block, .gl-busca .invalid-feedback { display: none; }
+@media (max-width: 1199.98px) {
+  .gl-busca { margin-top: 42px; padding-top: 16px; }
+  .gl-busca__titulo { font-size: 20px; }
+  .gl-busca__abas { padding: 8px 0 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); min-height: 68px; }
+  .gl-busca__aba { flex-direction: column; justify-content: center; gap: 3px; padding: 8px 2px 6px; font-size: 11px; }
+  .gl-busca__aba i { font-size: 17px; }
+  .gl-busca__aba-topo { gap: 5px; }
+  .gl-busca__aba-rotulo { line-height: 1.1; text-align: center; }
+  .gl-busca__contador { font-size: 11px; padding: 1px 7px; }
+  .gl-busca__divisor-aba { display: none; }
+  .gl-busca__aba--palavra { border-left: 1px solid var(--gl-borda-2); }
+  .gl-busca__corpo { padding: 14px; }
+  .gl-busca__texto-livre { height: 52px; padding: 0 14px; gap: 10px; margin-bottom: 10px; }
+  .gl-busca__texto-livre input { font-size: 15px; }
+  .gl-busca__barra { min-height: 0; border: 0; border-radius: 0; overflow: visible; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .gl-busca__campo { min-height: 54px; padding: 0 12px; border: 1.5px solid var(--gl-laranja-borda); border-radius: 9px; }
+  .gl-busca__campo--full { grid-column: 1 / -1; }
+  .gl-busca__rotulo { font-size: 9.5px; letter-spacing: .7px; }
+  .gl-busca__valor select, .gl-busca__valor > span:first-child, .gl-busca__select { font-size: 15px; }
+  .gl-busca__divisor { display: none; }
+  .gl-busca__pesquisar { grid-column: 1 / -1; flex: none; min-height: 52px; border-radius: 9px; }
+  .gl-busca__popover { left: 0; right: 0; width: auto; }
+  .gl-busca__atalhos { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin: 16px 0 12px 0; }
+  .gl-busca__pilula { height: 40px; padding: 0 8px; font-size: 12.5px; }
+}
+@media (max-width: 767.98px) {
+  .gl-busca__atalhos { width: calc(100% - 20px); justify-self: center; gap: 7px; margin: 20px 0 14px 0; }
+  .gl-busca__pilula { height: 28px; padding: 0 6px; gap: 5px; font-size: 11px; }
+  .gl-busca__pilula i { font-size: 12px; }
+}
+@media (max-width: 400px) {
+  .gl-busca__aba { font-size: 10px; }
+  .gl-busca__pilula { height: 28px; font-size: 10.5px; gap: 4px; }
+  .gl-busca__pilula i { font-size: 11px; }
+}
+.gl-busca__mapa-busca-endereco { margin-bottom: 12px; }
+.gl-busca__mapa { border-radius: 8px; z-index: 0; }
+.gl-mapa-popup { width: 180px; font-family: inherit; }
+.gl-mapa-popup__img { width: 100%; height: 90px; object-fit: cover; border-radius: 6px; display: block; margin-bottom: 6px; }
+.gl-mapa-popup__titulo { font-size: 12.5px; font-weight: 700; color: var(--gl-texto-2); margin: 0 0 4px 0; line-height: 1.25; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.gl-mapa-popup__endereco { font-size: 10.5px; color: var(--gl-cinza); margin: 0 0 4px 0; line-height: 1.3; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.gl-mapa-popup__preco { font-size: 12px; font-weight: 700; color: var(--gl-laranja); margin: 0 0 6px 0; }
+a.gl-mapa-popup__link { display: inline-block; font-size: 11px; font-weight: 700; color: #FFF; background: var(--gl-laranja); padding: 4px 9px; border-radius: 6px; text-decoration: none; line-height: 1.4; }
+a.gl-mapa-popup__link:hover, a.gl-mapa-popup__link:visited { color: #FFF; }
+.gl-busca .leaflet-popup-content-wrapper { border-radius: 10px; }
+.gl-busca .leaflet-popup-content { margin: 9px 10px; }</style>
+<style>
+
+#ouibounce-modal .modal-content, #ouibounce-modal .card {
+    border: none!important;
+}
+
+.shadow-newsletter-card {
+    box-shadow: .5rem .5rem 2rem rgba(51, 51, 51, 0.5) !important;
+}
+
+.newsletter-card {
+    background-color: #ff7f3f; 
+    border-color: transparent; 
+    background: linear-gradient(45deg, rgb(255 243 51) 0%, rgba(255,127,63,1) 59%);
+    -webkit-box-shadow: 2px 15px 10px rgba(0,0,0,.15);
+    -moz-box-shadow: 2px 15px 10px rgba(0,0,0,.15);
+    -ms-box-shadow: 2px 15px 10px rgba(0,0,0,.15);
+    -o-box-shadow: 2px 15px 10px rgba(0,0,0,.15);
+    box-shadow: 2px 15px 10px rgba(0,0,0,.15);
+}
+
+.newsletter-display:before {
+    content: "";
+    border-top: 6px solid #fff;
+    display: block;
+    width: 0;
+    position: absolute;
+    margin-top: -25px;
+    animation: fade-out-right 7s ease infinite;
+}
+
+  @keyframes fade-out-right {
+    0% {
+      width: 0
+    }
+    50% {
+      width: 90%;
+    }
+    100% {
+      width: 0
+    }
+  }
+
+  .close-newsletter {
+    opacity: 1;
+  }
+</style>
+<style>
+#whatsapp-chat-container {
+    background: #2baf49;
+    position: fixed;
+    bottom: 30px;
+    right: 25px;
+    z-index: 1031;
+    width: 47px;
+    height: 47px;
+    border-radius: 50%;
+    text-align: center;
+    color: #fff;
+    line-height: 60px;
+    box-shadow: 0px 0px 3px rgba(0,0,0,.3);
+}
+
+#whatsapp-chat-container i {
+    font-size: 30px;
+};
+</style>
+<script src="/js/utm-capture.js?v=1794331714"></script>
+<script src="/js/meta-events.js?v=1784086354"></script>
+<script src="/js/whatsapp-clique.js?v=1794331714"></script>
+<script>window.depdrop_10106ec6 = {"depends":["search-state-1","search-category-1"],"loadingText":"Carregando...","placeholder":"Todas","url":"\/ajax\/get-cities?category=imoveis"};
+
+window.depdrop_45b6b320 = {"depends":["search-state-14","search-category-14"],"loadingText":"Carregando...","placeholder":"Todas","url":"\/ajax\/get-cities?category=veiculos"};
+
+window.depdrop_e7a2bdff = {"depends":["search-state"],"loadingText":"Carregando...","placeholder":"Todas","initDepends":["search-state"],"intialize":true,"url":"\/ajax\/get-cities-other"};
+
+window.depdrop_21657b16 = {"depends":["search-state","search-city"],"loadingText":"Carregando...","placeholder":"Todas","intialize":true,"url":"\/ajax\/get-categories-other"};
+
+
+    window.FontAwesomeConfig = { autoReplaceSvg: false };
+    window.websiteId = "1";
+    window.baseUrl = "https://www.grupolance.com.br";
+
+window.glMetaAutoEvents = [];</script>    <script async src="https://www.googletagmanager.com/gtag/js?id=G-LFK43NDBEF"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-LFK43NDBEF');
+    </script>
+</head>
+
+<body class="page-index" style="overflow: visible;">
+    <noscript><a href="https://www.grupolance.com.br/politica-de-privacidade">Política de Privacidade</a></noscript>
+    <!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-W9QLT38J" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+            <header>
+    <nav role="navigation" class="navbar navbar-expand-xl navbar-dark bg-primary fixed-top">
+        <div class="container-xl"  style="position: relative;" >
+            <a href="/"><img class="navbar-brand mr-sm-6" src="/img/logo-w.svg" height="50" alt=""></a>                                                <a class="d-block d-xl-none btn bnt-link text-white" href="/entrar"><i class="far fa-user"></i> Entrar</a>                                        <button class="navbar-toggler collapsed" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="sr-only">Toggle navigation</span>
+                <span class="icon-bar top-bar"></span>
+                <span class="icon-bar middle-bar"></span>
+                <span class="icon-bar bottom-bar"></span>
+            </button>
+            <div class="collapse navbar-collapse navbar-fix" id="navbarNav">
+                <ul id="w0" class="navbar-nav mt-2 mt-lg-0 nav"><li class="position-static dropdown nav-item"><a class="dropdown-toggle nav-link" href="#" data-toggle="dropdown">Categorias</a><div class="categories-dropdown dropdown-menu w-100" aria-labelledby="categories">
+    <div class="container">
+        <div class="nav-categories-list p-3">
+                            <ul>
+                    <li class="category-main "><a href="/imoveis">Imóveis</a> <span class="badge badge-pill badge-outline-default">295</span></li>
+                                            
+                                                                        <li>
+                                <a class="text-reset" href="/imoveis/apartamentos">Apartamentos</a> <span class="badge badge-pill badge-outline-default">46</span>                            </li>
+                        
+                                            
+                                            
+                                            
+                                                                        <li>
+                                <a class="text-reset" href="/imoveis/casas">Casas</a> <span class="badge badge-pill badge-outline-default">77</span>                            </li>
+                        
+                                            
+                                                                        <li>
+                                <a class="text-reset" href="/imoveis/depositos-de-garagem">Depósitos de Garagem</a> <span class="badge badge-pill badge-outline-default">Sem lotes</span>                            </li>
+                        
+                                            
+                                            
+                                            
+                                                                        <li>
+                                <a class="text-reset" href="/imoveis/galpoes">Galpões</a> <span class="badge badge-pill badge-outline-default">4</span>                            </li>
+                        
+                                                                        <li>
+                                <a class="text-reset" href="/imoveis/glebas">Glebas</a> <span class="badge badge-pill badge-outline-default">1</span>                            </li>
+                        
+                                                                        <li>
+                                <a class="text-reset" href="/imoveis/hospitais">Hospitais</a> <span class="badge badge-pill badge-outline-default">Sem lotes</span>                            </li>
+                        
+                                                                        <li>
+                                <a class="text-reset" href="/imoveis/hoteis">Hotéis</a> <span class="badge badge-pill badge-outline-default">Sem lotes</span>                            </li>
+                        
+                                                                        <li>
+                                <a class="text-reset" href="/imoveis/imoveis-comerciais">Imóveis Comerciais</a> <span class="badge badge-pill badge-outline-default">37</span>                            </li>
+                        
+                                                                        <li>
+                                <a class="text-reset" href="/imoveis/imoveis-industriais">Imóveis Industriais</a> <span class="badge badge-pill badge-outline-default">21</span>                            </li>
+                        
+                                                                        <li>
+                                <a class="text-reset" href="/imoveis/imoveis-rurais">Imóveis Rurais</a> <span class="badge badge-pill badge-outline-default">19</span>                            </li>
+                        
+                                            
+                                            
+                                            
+                                            
+                                            
+                                            
+                                                                        <li>
+                                <a class="text-reset" href="/imoveis/predios">Prédios</a> <span class="badge badge-pill badge-outline-default">3</span>                            </li>
+                        
+                                                                        <li>
+                                <a class="text-reset" href="/imoveis/terrenos-e-lotes">Terrenos e Lotes</a> <span class="badge badge-pill badge-outline-default">85</span>                            </li>
+                        
+                                                                        <li>
+                                <a class="text-reset" href="/imoveis/vagas-de-garagem">Vagas de Garagem</a> <span class="badge badge-pill badge-outline-default">2</span>                            </li>
+                        
+                                    </ul>
+                            <ul>
+                    <li class="category-main "><a href="/veiculos">Veículos</a> <span class="badge badge-pill badge-outline-default">90</span></li>
+                                                                        <li>
+                                <a class="text-reset" href="/veiculos/aeronaves">Aeronaves</a> <span class="badge badge-pill badge-outline-default">Sem lotes</span>                            </li>
+                        
+                                            
+                                                                        <li>
+                                <a class="text-reset" href="/veiculos/barcos">Barcos</a> <span class="badge badge-pill badge-outline-default">Sem lotes</span>                            </li>
+                        
+                                                                        <li>
+                                <a class="text-reset" href="/veiculos/caminhoes">Caminhões</a> <span class="badge badge-pill badge-outline-default">14</span>                            </li>
+                        
+                                                                        <li>
+                                <a class="text-reset" href="/veiculos/carros">Carros</a> <span class="badge badge-pill badge-outline-default">67</span>                            </li>
+                        
+                                            
+                                            
+                                            
+                                            
+                                            
+                                            
+                                            
+                                            
+                                            
+                                            
+                                            
+                                            
+                                            
+                                            
+                                            
+                                            
+                                            
+                                                                        <li>
+                                <a class="text-reset" href="/veiculos/motos">Motos</a> <span class="badge badge-pill badge-outline-default">9</span>                            </li>
+                        
+                                                                        <li>
+                                <a class="text-reset" href="/veiculos/onibus">Onibus</a> <span class="badge badge-pill badge-outline-default">Sem lotes</span>                            </li>
+                        
+                                            
+                                            
+                                            
+                                    </ul>
+                            <ul>
+                    <li class="category-main fix"><a href="/bens-de-consumo">Bens de Consumo</a> <span class="badge badge-pill badge-outline-default">24</span></li>
+                                            
+                                            
+                                            
+                                            
+                                            
+                                            
+                                            
+                                            
+                                                                        <li>
+                                <a class="text-reset" href="/bens-de-consumo/eletrodomesticos">Eletrodomésticos</a> <span class="badge badge-pill badge-outline-default">4</span>                            </li>
+                        
+                                                                        <li>
+                                <a class="text-reset" href="/bens-de-consumo/eletronicos">Eletrônicos</a> <span class="badge badge-pill badge-outline-default">5</span>                            </li>
+                        
+                                            
+                                            
+                                            
+                                            
+                                            
+                                            
+                                            
+                                            
+                                                                        <li>
+                                <a class="text-reset" href="/bens-de-consumo/diversos">Itens Diversos</a> <span class="badge badge-pill badge-outline-default">12</span>                            </li>
+                        
+                                            
+                                            
+                                                                        <li>
+                                <a class="text-reset" href="/bens-de-consumo/mobiliarios">Mobiliários</a> <span class="badge badge-pill badge-outline-default">3</span>                            </li>
+                        
+                                            
+                                            
+                                            
+                                            
+                                            
+                                    </ul>
+                            <ul>
+                    <li class="category-main "><a href="/bens-industriais">Bens Industriais</a> <span class="badge badge-pill badge-outline-default">23</span></li>
+                                            
+                                            
+                                            
+                                            
+                                            
+                                            
+                                            
+                                            
+                                            
+                                            
+                                            
+                                            
+                                            
+                                            
+                                            
+                                            
+                                            
+                                            
+                                            
+                                                                        <li>
+                                <a class="text-reset" href="/bens-industriais/industriais-diversos">Itens Diversos Industriais</a> <span class="badge badge-pill badge-outline-default">14</span>                            </li>
+                        
+                                                                        <li>
+                                <a class="text-reset" href="/bens-industriais/maquinas-industriais">Máquinas</a> <span class="badge badge-pill badge-outline-default">9</span>                            </li>
+                        
+                                            
+                                            
+                                            
+                                            
+                                            
+                                            
+                                    </ul>
+                            <ul>
+                    <li class="category-main fix"><a href="/animais">Animais</a> <span class="badge badge-pill badge-outline-default">1</span></li>
+                                            
+                                            
+                                            
+                                            
+                                            
+                                            
+                                                                        <li>
+                                <a class="text-reset" href="/animais/cavalos">Cavalos</a> <span class="badge badge-pill badge-outline-default">1</span>                            </li>
+                        
+                                            
+                                            
+                                            
+                                                                        <li>
+                                <a class="text-reset" href="/animais/gado">Gado</a> <span class="badge badge-pill badge-outline-default">Sem lotes</span>                            </li>
+                        
+                                            
+                                            
+                                            
+                                            
+                                            
+                                            
+                                            
+                                            
+                                            
+                                            
+                                            
+                                            
+                                            
+                                            
+                                            
+                                            
+                                    </ul>
+            
+            <ul>
+                <li class="category-main fix text-primary">Tipo de leilão</li><li><a class="text-reset" href="/leiloes/judiciais">Judicial</a> <span class="badge badge-pill badge-outline-default">422</span></li><li><a class="text-reset" href="/leiloes/extrajudiciais">Extrajudicial</a> <span class="badge badge-pill badge-outline-default">11</span></li><li><a class="text-reset" href="/leiloes/trt">Justiça do Trabalho</a> <span class="badge badge-pill badge-outline-default">0</span></li>            </ul>
+            <ul>
+                <li class="category-main fix text-primary">Situação de leilão</li><li><a class="text-reset" href="/lotes-em-breve">Lotes em breve</a></li><li><a class="text-reset" href="/lotes-abertos-para-lance">Lotes abertos para lance</a></li>            </ul>
+        </div>
+    </div>
+</div>
+</li>
+<li class="nav-item"><a class="nav-link" href="/agenda">Agenda</a></li>
+<li class="dropdown nav-item"><a class="dropdown-toggle nav-link" href="#" data-toggle="dropdown">Institucional</a><div id="w1" class="dropdown-menu"><a class="dropdown-item" href="/atendimento">Atendimento</a>
+<a class="dropdown-item" href="/empresa">Sobre a empresa</a>
+<a class="dropdown-item" href="/equipe">Leiloeiros</a>
+<a class="dropdown-item" href="https://www.linkedin.com/company/lance-judicial/about/" target="_blank">Trabalhe conosco</a>
+<a class="dropdown-item" href="/faq">Perguntas Frequentes (FAQ)</a>
+<a class="dropdown-item" href="/dpo">LGPD - Encarregado de Dados Pessoais (DPO)</a>
+<a class="dropdown-item" href="https://blog.grupolance.com.br" target="_blank">Blog</a>
+<a class="dropdown-item" href="https://www.youtube.com/@leilao.podcast" target="_blank">Podcast</a>
+<a class="dropdown-item" href="https://blog.grupolance.com.br/consultoria/" target="_blank">Mentoria</a></div></li>
+<li class="nav-item"><a class="pl-3 pl-md-2 btn-outline-secondary rounded active nav-link" href="/indicacao">INDICAÇÃO</a></li></ul>
+                <ul id="w2" class="navbar-nav ml-auto nav"><li class="nav-item"><a class="text-white mr-2 nav-link" href="tel:30030577"><i class="fas fa-phone-alt mr-1"></i>3003-0577</a></li>
+<li class="nav-item"><a class="open-auditorium nav-link" href="/auditorio" target="_blank"><i class="fas fa-gavel"></i> Auditório</a></li>
+<li class="nav-item"><a class="nav-link" href="/cadastro"><b>Criar conta</b></a></li>
+<li class="d-none d-sm-block nav-item"><a class="nav-link" href="/entrar?return=Lw%3D%3D"><i class="far fa-user"></i> Entrar</a></li></ul>            </div>
+        </div>
+    </nav>
+</header>
+    <main class="page">
+                <h1 class="hidden" style="display: none!important">Leilões Judiciais, Extrajudicias e Trabalhistas Online em todo Brasil</h1>
+
+
+<section class="gl-busca container" id="search">
+    <h2 class="gl-busca__titulo">Encontre seu leilão <span>;)</span></h2>
+
+    <div class="gl-busca__card">
+        <div class="gl-busca__abas" role="tablist" aria-label="Tipo de busca">
+            <button type="button" class="gl-busca__aba" role="tab" id="gl-aba-imoveis" aria-controls="gl-pane-imoveis" aria-selected="true" data-gl-aba="imoveis">
+                <span class="gl-busca__aba-topo"><i class="fas fa-home" aria-hidden="true"></i><span class="gl-busca__contador">289</span></span>
+                <span class="gl-busca__aba-rotulo">Imóveis</span>
+            </button>
+            <button type="button" class="gl-busca__aba" role="tab" id="gl-aba-veiculos" aria-controls="gl-pane-veiculos" aria-selected="false" tabindex="-1" data-gl-aba="veiculos">
+                <span class="gl-busca__aba-topo"><i class="fas fa-car" aria-hidden="true"></i><span class="gl-busca__contador">87</span></span>
+                <span class="gl-busca__aba-rotulo">Veículos</span>
+            </button>
+            <button type="button" class="gl-busca__aba" role="tab" id="gl-aba-diversos" aria-controls="gl-pane-diversos" aria-selected="false" tabindex="-1" data-gl-aba="diversos">
+                <span class="gl-busca__aba-topo"><i class="fab fa-buffer" aria-hidden="true"></i><span class="gl-busca__contador">47</span></span>
+                <span class="gl-busca__aba-rotulo">Diversos</span>
+            </button>
+            <span class="gl-busca__divisor-aba" aria-hidden="true"></span>
+            <button type="button" class="gl-busca__aba gl-busca__aba--palavra" role="tab" id="gl-aba-palavra" aria-controls="gl-pane-palavra" aria-selected="false" tabindex="-1" data-gl-aba="palavra">
+                <span class="gl-busca__aba-topo"><i class="fas fa-search" aria-hidden="true"></i></span>
+                <span class="gl-busca__aba-rotulo">Palavra-chave</span>
+            </button>
+            <div class="gl-busca__atalhos">
+                <button type="button" class="gl-busca__pilula" role="tab" id="gl-aba-mapa" aria-controls="gl-pane-mapa" aria-selected="false" tabindex="-1" data-gl-aba="mapa">
+                    <i class="fas fa-map-marker-alt" aria-hidden="true"></i> Mapa
+                </button>
+                <a class="gl-busca__pilula" href="/categorias"><i class="fas fa-list" aria-hidden="true"></i> Categorias</a>                <button type="button" class="gl-busca__pilula open-auditorium"><i class="fas fa-gavel" aria-hidden="true"></i> Auditório</button>            </div>
+        </div>
+
+        <div class="gl-busca__corpo">
+            <div class="gl-busca__pane" id="gl-pane-mapa" role="tabpanel" aria-labelledby="gl-aba-mapa" data-gl-pane="mapa" hidden>
+                <div class="gl-busca__mapa-busca-endereco">
+                    <label for="gl-mapa-endereco" class="sr-only">Buscar endereço</label>
+                    <input type="text" id="gl-mapa-endereco" class="form-control" placeholder="Buscar endereço...">
+                </div>
+                <div id="gl-mapa" class="gl-busca__mapa" style="height: 50vh; width: 100%;"></div>
+            </div>
+            <div class="gl-busca__pane" id="gl-pane-imoveis" role="tabpanel" aria-labelledby="gl-aba-imoveis" data-gl-pane="imoveis">
+                
+    
+    <form id="search-imoveis" action="/pesquisa-avancada" method="get">        <input type="hidden" id="search-category-1" name="Search[category][1]" value="imoveis">
+        <div class="gl-busca__barra">
+                <div class="gl-busca__campo ">
+        <label class="gl-busca__rotulo" for="search-state-1">Estado</label>
+        <span class="gl-busca__valor">
+            <select id="search-state-1" class="gl-busca__select" name="Search[state][1]">
+<option value="">Todos</option>
+<option value="AC">AC (3)</option>
+<option value="AL">AL (1)</option>
+<option value="BA">BA (9)</option>
+<option value="CE">CE (8)</option>
+<option value="ES">ES (2)</option>
+<option value="GO">GO (1)</option>
+<option value="MA">MA (1)</option>
+<option value="MG">MG (20)</option>
+<option value="MS">MS (1)</option>
+<option value="MT">MT (1)</option>
+<option value="PA">PA (2)</option>
+<option value="PB">PB (9)</option>
+<option value="PE">PE (11)</option>
+<option value="PR">PR (2)</option>
+<option value="RJ">RJ (27)</option>
+<option value="RN">RN (4)</option>
+<option value="RS">RS (4)</option>
+<option value="SC">SC (10)</option>
+<option value="SP">SP (177)</option>
+<option value="TO">TO (2)</option>
+</select>            <i class="fas fa-chevron-down" aria-hidden="true"></i>
+        </span>
+    </div>
+    
+            <span class="gl-busca__divisor" aria-hidden="true"></span>
+                <div class="gl-busca__campo gl-busca__campo--largo">
+        <label class="gl-busca__rotulo" for="search-city-1">Região ou cidade</label>
+        <span class="gl-busca__valor">
+            <select id="search-city-1" class="gl-busca__select" name="Search[city][1]" placeholder="Todas" data-krajee-depdrop="depdrop_10106ec6">
+<option value="">Todas</option>
+</select>            <i class="fas fa-chevron-down" aria-hidden="true"></i>
+        </span>
+    </div>
+    
+                            <span class="gl-busca__divisor" aria-hidden="true"></span>
+                <div class="gl-busca__campo gl-busca__campo--largo gl-busca__campo-valor gl-busca__campo--full">
+                    <button type="button" class="gl-busca__campo" style="padding:0;border:0;min-height:0" data-gl-faixa aria-expanded="false" aria-controls="gl-popover-valor">
+                        <span class="gl-busca__rotulo">Faixa de valor</span>
+                        <span class="gl-busca__valor">
+                            <span data-gl-faixa-resumo>R$ 0 a R$ 5.000.000</span>
+                            <i class="fas fa-chevron-down" aria-hidden="true"></i>
+                        </span>
+                    </button>
+
+                    <div class="gl-busca__popover" id="gl-popover-valor" hidden>
+                        <div id="search-value-1-container"></div><input type="hidden" id="search-value-1" name="Search[value][1]">                        <div style="display:flex;justify-content:space-between;gap:8px;margin-top:14px">
+                            <input type="text" id="search-value_min" class="values" name="value_min_display" value="R$ 0,00" readonly="readonly">                            <input type="text" id="search-value_max" class="values text-right" name="value_max_display" value="R$ 5.000.000,00" readonly="readonly">                            <input type="hidden" id="search-value_min_raw" name="Search[value_min]" value="0">                            <input type="hidden" id="search-value_max_raw" name="Search[value_max]" value="5000000">                        </div>
+                    </div>
+                </div>
+            
+            <button type="submit" class="gl-busca__pesquisar">
+                <i class="fas fa-search" aria-hidden="true"></i> Pesquisar
+            </button>
+        </div>
+    </form>            </div>
+            <div class="gl-busca__pane" id="gl-pane-veiculos" role="tabpanel" aria-labelledby="gl-aba-veiculos" data-gl-pane="veiculos" hidden>
+                
+    
+    <form id="search-veiculos" action="/pesquisa-avancada" method="get">        <input type="hidden" id="search-category-14" name="Search[category][14]" value="veiculos">
+        <div class="gl-busca__barra">
+                <div class="gl-busca__campo ">
+        <label class="gl-busca__rotulo" for="search-state-14">Estado</label>
+        <span class="gl-busca__valor">
+            <select id="search-state-14" class="gl-busca__select" name="Search[state][14]">
+<option value="">Todos</option>
+<option value="MG">MG (1)</option>
+<option value="PR">PR (1)</option>
+<option value="SC">SC (2)</option>
+<option value="SP">SP (86)</option>
+</select>            <i class="fas fa-chevron-down" aria-hidden="true"></i>
+        </span>
+    </div>
+    
+            <span class="gl-busca__divisor" aria-hidden="true"></span>
+                <div class="gl-busca__campo gl-busca__campo--largo">
+        <label class="gl-busca__rotulo" for="search-city-14">Região ou cidade</label>
+        <span class="gl-busca__valor">
+            <select id="search-city-14" class="gl-busca__select" name="Search[city][14]" placeholder="Todas" data-krajee-depdrop="depdrop_45b6b320">
+<option value="">Todas</option>
+</select>            <i class="fas fa-chevron-down" aria-hidden="true"></i>
+        </span>
+    </div>
+    
+            
+            <button type="submit" class="gl-busca__pesquisar">
+                <i class="fas fa-search" aria-hidden="true"></i> Pesquisar
+            </button>
+        </div>
+    </form>            </div>
+            <div class="gl-busca__pane" id="gl-pane-diversos" role="tabpanel" aria-labelledby="gl-aba-diversos" data-gl-pane="diversos" hidden>
+                
+    
+    <form id="search-diversos" action="/pesquisa-avancada" method="get">        <input type="hidden" id="search-category-21" name="Search[category][21]" value="diversos">
+        <div class="gl-busca__barra">
+                <div class="gl-busca__campo ">
+        <label class="gl-busca__rotulo" for="search-state">Estado</label>
+        <span class="gl-busca__valor">
+            <select id="search-state" class="gl-busca__select" name="Search[state]">
+<option value="">Todos</option>
+<option value="ba">BA (1)</option>
+<option value="pr">PR (1)</option>
+<option value="rj">RJ (1)</option>
+<option value="sc">SC (1)</option>
+<option value="sp">SP (88)</option>
+</select>            <i class="fas fa-chevron-down" aria-hidden="true"></i>
+        </span>
+    </div>
+    
+            <span class="gl-busca__divisor" aria-hidden="true"></span>
+                <div class="gl-busca__campo ">
+        <label class="gl-busca__rotulo" for="search-city">Região ou cidade</label>
+        <span class="gl-busca__valor">
+            <select id="search-city" class="gl-busca__select" name="Search[city]" placeholder="Todas" data-krajee-depdrop="depdrop_e7a2bdff">
+<option value="">Todas</option>
+</select>            <i class="fas fa-chevron-down" aria-hidden="true"></i>
+        </span>
+    </div>
+    
+            <span class="gl-busca__divisor" aria-hidden="true"></span>
+                <div class="gl-busca__campo gl-busca__campo--largo gl-busca__campo--full">
+        <label class="gl-busca__rotulo" for="search-category">Categoria</label>
+        <span class="gl-busca__valor">
+            <select id="search-category" class="gl-busca__select" name="Search[category]" data-krajee-depdrop="depdrop_21657b16">
+<option value="diversos">Todas</option>
+</select>            <i class="fas fa-chevron-down" aria-hidden="true"></i>
+        </span>
+    </div>
+    
+            <button type="submit" class="gl-busca__pesquisar btn-other-categories">
+                <i class="fas fa-search" aria-hidden="true"></i> Pesquisar
+            </button>
+        </div>
+    </form>            </div>
+            <div class="gl-busca__pane" id="gl-pane-palavra" role="tabpanel" aria-labelledby="gl-aba-palavra" data-gl-pane="palavra" hidden>
+                <form id="search-texto" action="/pesquisa-avancada" method="get">                    <div class="gl-busca__texto-livre">
+                        <i class="fas fa-search" aria-hidden="true"></i>
+                        <label for="search-q" class="sr-only">Busca por palavra-chave</label>
+                        <input type="text" id="search-q" name="Search[q]" placeholder="Palavra-chave, endereço, id do lote ou nº do processo">                    </div>
+                    <div class="gl-busca__barra">
+                        <button type="submit" class="gl-busca__pesquisar"><i class="fas fa-search" aria-hidden="true"></i> Pesquisar</button>
+                    </div>
+                </form>            </div>
+        </div>
+    </div>
+</section>
+
+
+
+    <section class="home-slider-wrapper">
+        <div class="home-slider">
+                                                            <a href="https://www.grupolance.com.br/sp/sao-paulo/imoveis/imoveis-rurais/chacara-901000-m2-jardim-jaragua-desocupado-zona-noroeste-sao-paulo-sp-28575#foto-3?bnr=banner-684" title="https://www.grupolance.com.br/sp/sao-paulo/imoveis/imoveis-rurais/chacara-901000-m2-jardim-jaragua-desocupado-zona-noroeste-sao-paulo-sp-28575#foto-3" target="_self">
+                    <img class="img-slider img-fluid lazyload" src="//cdn.grupolance.com.br/banners/55/684/556f391937dfd4398cbac35e050a2177_d.png?v=20261106b" width="1920" height="550" alt="https://www.grupolance.com.br/sp/sao-paulo/imoveis/imoveis-rurais/chacara-901000-m2-jardim-jaragua-desocupado-zona-noroeste-sao-paulo-sp-28575#foto-3" loading="lazy" data-src="//cdn.grupolance.com.br/banners/55/684/556f391937dfd4398cbac35e050a2177_d.png?v=20261106b" data-src-alt="//cdn.grupolance.com.br/banners/55/684/556f391937dfd4398cbac35e050a2177_m.png?v=20261106c">                </a>
+                                                            <a href="https://www.grupolance.com.br/cadastro?bnr=banner-670" title="https://www.grupolance.com.br/cadastro" target="_self">
+                    <img class="img-slider img-fluid lazyload" src="//cdn.grupolance.com.br/banners/17/670/17c276c8e723eb46aef576537e9d56d0_d.png?v=20261106b" width="1920" height="550" alt="https://www.grupolance.com.br/cadastro" loading="lazy" data-src="//cdn.grupolance.com.br/banners/17/670/17c276c8e723eb46aef576537e9d56d0_d.png?v=20261106b" data-src-alt="//cdn.grupolance.com.br/banners/17/670/17c276c8e723eb46aef576537e9d56d0_m.png?v=20261106c">                </a>
+                                                            <a href="https://www.grupolance.com.br/L14750?bnr=destaques_lote_fixado&amp;bnr=https%3A%2F%2Fwww.grupolance.com.br%2FL14750%3Fbnr%3Ddestaques_lote_fixado" title="https://www.grupolance.com.br/L14750?bnr=destaques_lote_fixado" target="_self">
+                    <img class="img-slider img-fluid lazyload" src="//cdn.grupolance.com.br/banners/e5/692/e555ebe0ce426f7f9b2bef0706315e0c_d.png?v=20261106b" width="1920" height="550" alt="https://www.grupolance.com.br/L14750?bnr=destaques_lote_fixado" loading="lazy" data-src="//cdn.grupolance.com.br/banners/e5/692/e555ebe0ce426f7f9b2bef0706315e0c_d.png?v=20261106b" data-src-alt="//cdn.grupolance.com.br/banners/e5/692/e555ebe0ce426f7f9b2bef0706315e0c_m.png?v=20261106c">                </a>
+                                                            <a href="?utm_source=site&amp;utm_medium=banner&amp;utm_campain=Nov-2026&amp;bnr=https%3A%2F%2Fwww.grupolance.com.br%2FL14750" title="https://www.grupolance.com.br/L14750" target="_self">
+                    <img class="img-slider img-fluid lazyload" src="//cdn.grupolance.com.br/banners/53/693/53e3a7161e428b65688f14b84d61c610_d.jpeg?v=20261106b" width="1920" height="550" alt="https://www.grupolance.com.br/L14750" loading="lazy" data-src="//cdn.grupolance.com.br/banners/53/693/53e3a7161e428b65688f14b84d61c610_d.jpeg?v=20261106b" data-src-alt="//cdn.grupolance.com.br/banners/53/693/53e3a7161e428b65688f14b84d61c610_m.jpeg?v=20261106c">                </a>
+                                                            <a href="https://www.grupolance.com.br/sp/guaruja/imoveis/casas/imovel-residencial-568m2-jardim-virginia-guaruja-sp-26137?bnr=banner-676" title="https://www.grupolance.com.br/sp/guaruja/imoveis/casas/imovel-residencial-568m2-jardim-virginia-guaruja-sp-26137" target="_self">
+                    <img class="img-slider img-fluid lazyload" src="//cdn.grupolance.com.br/banners/dc/676/dc6a70712a252123c40d2adba6a11d84_d.png?v=20261106b" width="1920" height="550" alt="https://www.grupolance.com.br/sp/guaruja/imoveis/casas/imovel-residencial-568m2-jardim-virginia-guaruja-sp-26137" loading="lazy" data-src="//cdn.grupolance.com.br/banners/dc/676/dc6a70712a252123c40d2adba6a11d84_d.png?v=20261106b" data-src-alt="//cdn.grupolance.com.br/banners/dc/676/dc6a70712a252123c40d2adba6a11d84_m.png?v=20261106c">                </a>
+                                                            <a href="https://www.grupolance.com.br/sp/sao-paulo/imoveis/apartamentos/apartamento-135m2-proximo-av-paulista-jardim-paulista-sao-paulo-sp-24230?bnr=banner-685" title="https://www.grupolance.com.br/sp/sao-paulo/imoveis/apartamentos/apartamento-135m2-proximo-av-paulista-jardim-paulista-sao-paulo-sp-24230" target="_self">
+                    <img class="img-slider img-fluid lazyload" src="//cdn.grupolance.com.br/banners/33/685/3328bdf9a4b9504b9398284244fe97c2_d.png?v=20261106b" width="1920" height="550" alt="https://www.grupolance.com.br/sp/sao-paulo/imoveis/apartamentos/apartamento-135m2-proximo-av-paulista-jardim-paulista-sao-paulo-sp-24230" loading="lazy" data-src="//cdn.grupolance.com.br/banners/33/685/3328bdf9a4b9504b9398284244fe97c2_d.png?v=20261106b" data-src-alt="//cdn.grupolance.com.br/banners/33/685/3328bdf9a4b9504b9398284244fe97c2_m.png?v=20261106c">                </a>
+                                                            <a href="https://www.grupolance.com.br/sp/angatuba/imoveis/imoveis-rurais/fazenda-528192m2-capim-angatuba-sp-28872?bnr=banner-689" title="https://www.grupolance.com.br/sp/angatuba/imoveis/imoveis-rurais/fazenda-528192m2-capim-angatuba-sp-28872" target="_self">
+                    <img class="img-slider img-fluid lazyload" src="//cdn.grupolance.com.br/banners/07/689/07a96b1f61097ccb54be14d6a47439b0_d.png?v=20261106b" width="1920" height="550" alt="https://www.grupolance.com.br/sp/angatuba/imoveis/imoveis-rurais/fazenda-528192m2-capim-angatuba-sp-28872" loading="lazy" data-src="//cdn.grupolance.com.br/banners/07/689/07a96b1f61097ccb54be14d6a47439b0_d.png?v=20261106b" data-src-alt="//cdn.grupolance.com.br/banners/07/689/07a96b1f61097ccb54be14d6a47439b0_m.png?v=20261106c">                </a>
+                                                            <a href="?utm_source=site&amp;utm_medium=banner&amp;utm_campain=Nov-2026&amp;bnr=https%3A%2F%2Fwww.grupolance.com.br%2Fsp%2Fguaruja%2Fimoveis%2Fcasas%2Fimovel-residencial-568m2-jardim-virginia-guaruja-sp-26137" title="https://www.grupolance.com.br/sp/guaruja/imoveis/casas/imovel-residencial-568m2-jardim-virginia-guaruja-sp-26137" target="_self">
+                    <img class="img-slider img-fluid lazyload" src="//cdn.grupolance.com.br/banners/10/691/10a5ab2db37feedfdeaab192ead4ac0e_d.png?v=20261106b" width="1920" height="550" alt="https://www.grupolance.com.br/sp/guaruja/imoveis/casas/imovel-residencial-568m2-jardim-virginia-guaruja-sp-26137" loading="lazy" data-src="//cdn.grupolance.com.br/banners/10/691/10a5ab2db37feedfdeaab192ead4ac0e_d.png?v=20261106b" data-src-alt="//cdn.grupolance.com.br/banners/10/691/10a5ab2db37feedfdeaab192ead4ac0e_m.png?v=20261106c">                </a>
+                                                            <a href="https://www.grupolance.com.br/sp/sao-paulo/imoveis/imoveis-comerciais/predio-comercial-14088m2-ac-300m2-rua-25-de-marco-centro-sao-paulo-sp-29076?bnr=banner-686" title="https://www.grupolance.com.br/sp/sao-paulo/imoveis/imoveis-comerciais/predio-comercial-14088m2-ac-300m2-rua-25-de-marco-centro-sao-paulo-sp-29076" target="_self">
+                    <img class="img-slider img-fluid lazyload" src="//cdn.grupolance.com.br/banners/10/686/109a0ca3bc27f3e96597370d5c8cf03d_d.png?v=20261106b" width="1920" height="550" alt="https://www.grupolance.com.br/sp/sao-paulo/imoveis/imoveis-comerciais/predio-comercial-14088m2-ac-300m2-rua-25-de-marco-centro-sao-paulo-sp-29076" loading="lazy" data-src="//cdn.grupolance.com.br/banners/10/686/109a0ca3bc27f3e96597370d5c8cf03d_d.png?v=20261106b" data-src-alt="//cdn.grupolance.com.br/banners/10/686/109a0ca3bc27f3e96597370d5c8cf03d_m.png?v=20261106c">                </a>
+                    </div>
+    </section>
+
+
+    <section class="highlights-new-wrapper container mb-5">
+    <h2 class="section-header text-primary" style="font-weight: bold; font-size: 1.8rem;">
+        Escolhidos pra você    </h2>
+
+    <div id="pjax-highlights" data-pjax-container="" data-pjax-push-state data-pjax-timeout="3600" data-pjax-scrollto="function() { $(&#039;html, body&#039;).animate({scrollTop: $(&#039;#pjax-highlights&#039;).offset().top - 180}, 350); }">    <div class="row">
+                    <div class="card-item col-sm-12 col-md-6 col-lg-4 col-xl-3">
+                <section class="gl-perto" id="gl-perto" aria-live="polite">
+                    <!-- Mapinha/ruazinhas de fundo — do protótipo original do Gabriel
+                         (print atualizado.jpeg / html.html), cores ajustadas pro laranja real
+                         do site (#FF7F3F) em vez do placeholder do mockup (#EE7A3E). Achado
+                         29/10/2026: tinha ficado simples demais (só o pino), faltava isso. -->
+                    <svg class="gl-perto__mapa" viewBox="0 0 320 560" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+                        <rect width="320" height="560" fill="#FFF5EE"/>
+                        <g fill="#FF7F3F" fill-opacity="0.045">
+                            <rect x="0" y="0" width="61" height="51"/><rect x="79" y="0" width="122" height="51"/><rect x="219" y="0" width="101" height="51"/>
+                            <rect x="0" y="69" width="61" height="112"/><rect x="79" y="69" width="122" height="112"/><rect x="219" y="69" width="101" height="112"/>
+                            <rect x="0" y="199" width="61" height="112"/><rect x="79" y="199" width="122" height="112"/><rect x="219" y="199" width="101" height="112"/>
+                            <rect x="0" y="329" width="61" height="112"/><rect x="79" y="329" width="122" height="112"/><rect x="219" y="329" width="101" height="112"/>
+                            <rect x="0" y="459" width="61" height="101"/><rect x="79" y="459" width="122" height="101"/><rect x="219" y="459" width="101" height="101"/>
+                        </g>
+                        <g fill="#FF7F3F" fill-opacity="0.06">
+                            <rect x="8" y="8" width="22" height="34" rx="2"/><rect x="36" y="14" width="18" height="28" rx="2"/>
+                            <rect x="88" y="10" width="34" height="32" rx="2"/><rect x="130" y="8" width="28" height="22" rx="2"/><rect x="166" y="12" width="26" height="30" rx="2"/>
+                            <rect x="228" y="8" width="30" height="36" rx="2"/><rect x="266" y="12" width="44" height="24" rx="2"/>
+                            <rect x="8" y="78" width="44" height="30" rx="2"/><rect x="8" y="116" width="20" height="56" rx="2"/><rect x="34" y="120" width="18" height="34" rx="2"/>
+                            <rect x="88" y="78" width="40" height="40" rx="2"/><rect x="136" y="78" width="56" height="26" rx="2"/><rect x="88" y="126" width="26" height="46" rx="2"/><rect x="150" y="114" width="42" height="58" rx="2"/>
+                            <rect x="228" y="78" width="36" height="46" rx="2"/><rect x="272" y="78" width="38" height="30" rx="2"/><rect x="228" y="132" width="82" height="40" rx="2"/>
+                            <rect x="8" y="208" width="44" height="40" rx="2"/><rect x="8" y="256" width="44" height="46" rx="2"/>
+                            <rect x="228" y="208" width="40" height="52" rx="2"/><rect x="276" y="208" width="34" height="94" rx="2"/>
+                            <rect x="8" y="338" width="44" height="94" rx="2"/><rect x="88" y="338" width="104" height="40" rx="2"/><rect x="228" y="338" width="82" height="50" rx="2"/>
+                        </g>
+                        <g fill="none" stroke="#FF7F3F" stroke-opacity="0.13" stroke-width="1">
+                            <path d="M0 51H320M0 69H320M0 181H320M0 199H320M0 311H320M0 329H320M0 441H320M0 459H320"/>
+                            <path d="M61 0V560M79 0V560M201 0V560M219 0V560"/>
+                            <path d="M-10 400L330 226M-10 420L330 246"/>
+                        </g>
+                        <path d="M290 60H210V190H162V176" fill="none" stroke="#FF7F3F" stroke-opacity="0.45" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="0.1 8"/>
+                        <g fill="#FF7F3F" fill-opacity="0.28"><circle cx="110" cy="128" r="4"/><circle cx="262" cy="150" r="4"/><circle cx="38" cy="270" r="4"/><circle cx="250" cy="380" r="4"/></g>
+                        <circle cx="290" cy="60" r="12" fill="#FF7F3F" fill-opacity="0.10"/>
+                        <circle cx="290" cy="60" r="5" fill="#FF7F3F" fill-opacity="0.55" stroke="#FFFFFF" stroke-width="2"/>
+                    </svg>
+                    <div class="gl-perto__veu" aria-hidden="true"></div>
+                    <div class="gl-perto__corpo">
+                        <span class="gl-perto__tag" data-gl-perto-tag>Por perto</span>
+                        <svg class="gl-perto__pino" width="52" height="66" viewBox="0 0 58 74" fill="none" aria-hidden="true">
+                            <ellipse cx="29" cy="66" rx="19" ry="5.5" fill="#FF7F3F" fill-opacity=".20"/>
+                            <path d="M29 4a19 19 0 0 0-19 19c0 13.9 17.4 32.1 18.1 32.9a1.4 1.4 0 0 0 2 0C30.6 55.1 48 36.9 48 23A19 19 0 0 0 29 4m0 26.8a7.8 7.8 0 1 1 0-15.6 7.8 7.8 0 0 1 0 15.6" fill="#FF7F3F"/>
+                        </svg>
+                        <h3 class="gl-perto__titulo" data-gl-perto-titulo>Tem leilão acontecendo perto de você</h3>
+                        <p class="gl-perto__texto" data-gl-perto-texto>Libere sua localização e a gente abre, numa aba nova, os imóveis mais próximos de você.</p>
+                        <div class="gl-perto__espaco"></div>
+                        <button type="button" class="gl-perto__btn" data-gl-perto-btn>
+                            <svg class="gl-perto__seta" width="16" height="16" viewBox="0 0 24 24" fill="#FFFFFF" aria-hidden="true">
+                                <path d="M21.4 2.6 2.7 10.2a.75.75 0 0 0 .05 1.4l7.4 2.25 2.25 7.4a.75.75 0 0 0 1.4.05z"/>
+                            </svg>
+                            <svg class="gl-perto__spin" viewBox="0 0 24 24" aria-hidden="true">
+                                <circle cx="12" cy="12" r="9" fill="none" stroke="rgba(255,255,255,.42)" stroke-width="3"></circle>
+                                <path d="M12 3a9 9 0 0 1 9 9" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"></path>
+                            </svg>
+                            <span data-gl-perto-btn-texto>Ver imóveis próximos a mim</span>
+                        </button>
+                        <span class="gl-perto__nota">
+                            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#A5A5A5" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <rect x="4.5" y="10.5" width="15" height="10" rx="2"></rect><path d="M8 10.5V7.4a4 4 0 0 1 8 0v3.1"></path>
+                            </svg>
+                            Só para abrir a busca. <a href="/politica-de-privacidade">Privacidade</a>                        </span>
+                    </div>
+                </section>
+            </div>
+        
+                    <div class="card-item col-sm-12 col-md-6 col-lg-4 col-xl-3" data-key="0"><div class="card mb-4">
+    <div class="card-counter">40% <span>abaixo na<br>2ª praça</span></div>    <div class="card-image-holder" style="position: relative;"><a class="card-image d-block" href="https://www.grupolance.com.br/sp/sao-paulo/imoveis/imoveis-comerciais/predio-comercial-300m2-rua-25-de-marco-centro-sao-paulo-sp-29076" alt="Prédio Comercial, 300m², Rua 25 de Março, Centro, São Paulo/SP" style="background: url(//cdn.grupolance.com.br/batches/74

@@ -1,0 +1,863 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head>
+        <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no"/>         
+<meta name="description" content="Caiapó Leilões - (62) 99957-2257 e/ou (61) 99601-5109"/>
+<meta name="keywords" content="sistema de leilão,leilão,leilões,presencial,presenciais,online,eletrônico,ao vivo,internet,veículo,moto,caminhão,pesado,utilitário,SUV,equipamento,material,imóvel,rural,animal,diversos,público,governo,federal,estadual,municipal,união,estado,município,extrajudicial,judicial,lei nº 9.514/97,resolução n° 236/2016,Brasil"/>
+<meta name="rating" content="General"/>
+<meta name="geo.region" content="BR" /> 
+<meta name="Author" content="Roisoft - Softwares Web - comercial@roisoft.com.br"/> 
+<meta name="language" content="pt-br" />
+<meta name="robots" content="ALL" />
+<title>Caiapó Leilões</title>
+<link rel="icon" href="https://www.caiapoleiloes.com.br/favicon.ico" type="image/x-icon" />
+<link href="https://www.caiapoleiloes.com.br/plugins/bootstrap-4.3.1/css/bootstrap.min.css" rel="stylesheet"/>
+<link href="https://www.caiapoleiloes.com.br/plugins/bxslider-4.2.14/jquery.bxslider.min.css" media="screen" rel="stylesheet"/>
+<link href="https://www.caiapoleiloes.com.br/plugins/fontawesome-free-5.8.1-web/css/all.min.css" rel="stylesheet" />
+<link href="https://www.caiapoleiloes.com.br/plugins/fontawesome-free-5.8.1-web/css/v4-shims.min.css" rel="stylesheet" />   
+<link href="https://www.caiapoleiloes.com.br/plugins/jquery.fancybox-2.1.0/jquery.fancybox.css" media="screen" rel="stylesheet"/>
+<link href="https://www.caiapoleiloes.com.br/plugins/owl-carousel-2.3.4/assets/owl.carousel.min.css" rel="stylesheet" />
+<link href="https://www.caiapoleiloes.com.br/plugins/owl-carousel-2.3.4/assets/owl.theme.default.min.css" rel="stylesheet" />
+    
+<link href="https://www.caiapoleiloes.com.br/layout/default-rwd/css/base.css?v=2111563270" rel="stylesheet" />
+<link href="https://www.caiapoleiloes.com.br/layout/default-rwd/tema/azul/css/base.css?v=1229613599" rel="stylesheet" />
+<script src="https://www.caiapoleiloes.com.br/plugins/jquery-3.5.1/jquery.min.js"></script>        
+<script src="https://www.caiapoleiloes.com.br/plugins/jquery-3.5.1/jquery-migrate-3.4.1.js"></script> 
+<script src="https://www.caiapoleiloes.com.br/plugins/jquery-3.5.1/jquery.browser.compat.js"></script>
+<script src="https://www.caiapoleiloes.com.br/plugins/socket.io/socket.io.js"></script>
+<script src="https://www.caiapoleiloes.com.br/js/funcoes_websocket.js?3982"></script>
+<script>
+    var websocket_host = 'wss://elb-us.roisoft.com:8013';
+    var IDcronometro = null;
+    var baseUrl = 'https://www.caiapoleiloes.com.br/';
+    var baseLayout = 'https://www.caiapoleiloes.com.br/layout/default-rwd/';
+    var baseTema = 'https://www.caiapoleiloes.com.br/layout/default-rwd/tema/azul/';
+    var temaDefault = 'azul';
+    var baseTimezone = 'America/Sao_Paulo';
+    var baseTimezoneName = 'Brasília';
+    var baseTimezoneOffset = '-03:00';
+    var leiId = new Array();
+    var habilitar = 'nao';
+</script>
+<script src="https://www.caiapoleiloes.com.br/js/base.js?80970"></script>
+<script src="https://www.caiapoleiloes.com.br/js/funcoes.js?45450"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-K41VZ051H5"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+
+        gtag('config', 'G-K41VZ051H5');
+        </script>
+    </head>
+        <body >
+        <div id="mensagem" class="modal" tabindex="-1" role="dialog">
+            <div class="modal-dialog" role="document">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title font-weight-bold">&nbsp;</h5>
+                        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                            <span aria-hidden="true">&times;</span>
+                        </button>
+                    </div>
+                    <div class="modal-body">
+                        <p></p>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-dismiss="modal">Fechar</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div id="box-processing" class="d-none">
+            <div class="row pt-3">
+                <div class="col-lg-12 text-center text-secondary mb-5">
+                    <h2>Processando...</h2>
+                    <i class="fas fa-spinner fa-spin fa-4x text-secondary"></i>
+                </div>
+            </div>
+        </div>
+        <div id="top">    
+    <div id="top-row" class="container-fluid">
+        <div class="row navbar-expand-lg navbar-light theme-bg border-top">
+            <div class="col-12">
+                <div class="float-left">
+                    <ul class="navbar-nav">
+                                                    <li class="nav-item text-white">
+                                <a class="nav-link " href="/#leiloes-anchor">
+                                    <span title="Próximo Leilão">Próximo Leilão:</span> <span class="font-weight-bold">CAIAPOLEILOES.COM.BR - 30/11/2026</span>
+                                </a>   
+                            </li>
+                                            </ul>
+                </div>
+                <div class="float-right">
+                    <ul class="navbar-nav">
+                        <li class="nav-item text-white">
+                            <a class="nav-link d-none d-md-inline-block cursor-d" href="javascript://">
+                                29 de novembro de 2026 - <span  id="relogio"></span>                            </a>
+                        </li>
+                        <li id="nav-login" class="nav-item ">
+                            <a class="nav-link text-white dropdown-toggle font-weight-bold h5 mb-0 hover-unstyled" role="button" aria-haspopup="true" aria-expanded="false" href="#" data-toggle="dropdown">
+                                <i class="fa fa-user fa-lg" title="Login"></i> LOGIN
+                            </a>
+                            <div class="dropdown-menu z-index keepOpen">
+                                <div class="dropdown-item hover-bg-unstyled">
+                                    <form action="/logar-se" method="post" id="form-login-menu" class="text-secondary">
+    <input type="hidden" name="csrf_token" value="615791a3e24be1ce1527c661de2de09627591f9b0a4343d6311c29d3ce05465a"/>
+    <input type="hidden" name="etapa" value="username"/>
+    <input type="hidden" name="cv" value="0096f55e6be3bd0e96daea54babc1ccb" />
+    <input type="hidden" class="js_processandoRequisicao" value="0"/>
+    <input type="hidden" id="url_redirect" 
+       value="">
+    <div class="row">
+        <div class="col-12">
+            <div class="form-group">
+                <label>E-mail</label>
+                <input type="email" class="form-control required js_loginEmail" placeholder="Informe seu e-mail" value="" name="email" autocomplete="username" title="Informe um e-mail válido"/>
+            </div>
+            <div class="form-group js_etapaSenha" style="display:none;">
+                <label for="form-login-menu-password" class="font-weight-bold">Senha</label>
+                <div class="input-group mb-2">
+                    <input type="password" id="form-login-menu-password" class="form-control required js_loginSenha" name="password" autocomplete="current-password" disabled title="Informe sua senha" placeholder="Informe sua senha" data-toggle="password"/>
+                    <div class="input-group-append">
+                        <div class="input-group-text"><i class="far fa-eye"></i></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="row">
+        <div class="col-12">
+            <button type="submit" class="btn btn-default btn-block js_loginEntrar">Avançar</button>
+            <button type="button" class="btn btn-link btn-block js_voltarUsername" style="display:none;">Voltar</button>
+        </div>
+    </div>
+    <div class="row mt-3 small">
+        <div class="col-7">
+            <a class="js_esqueceuSenha" href="https://www.caiapoleiloes.com.br/esqueceu-senha">Esqueci a senha</a>
+        </div>
+        <div class="col-5">
+            <input class="js_loginGravar" type="checkbox" name="gravarLogin"/> Gravar login
+        </div>
+    </div>
+    <div class="row mt-2">
+        <div class="col-7 text-secondary">
+            Ainda não possui conta?
+        </div>
+        <div class="col-5">
+            <a href="/cadastro" class="font-weight-bold text-body">
+                CADASTRAR
+            </a>
+        </div>
+    </div>
+    <div class="row">
+        <div class="col-12">
+                        <div class="js_validate-msg" style="max-width: 237px; white-space: normal;">
+                <div class="validate-msg rounded p-3 mb-2 alert alert-danger js_warningMsg"></div>
+                <div class="validate-msg rounded p-3 mb-2 alert alert-success js_successMsg"></div>
+                <div class="validate-msg rounded p-3 mb-2 alert alert-danger js_errorMsg"></div>
+            </div>
+        </div>
+    </div>
+</form>                                </div>
+                            </div>
+                        </li>
+                        <li id="nav-logado" class="nav-item d-none">
+                            <a class="nav-link d-inline-block dropdown-toggle hover-unstyled text-white " role="button" aria-haspopup="true" aria-expanded="false" href="#" data-toggle="dropdown">
+                                <input type="hidden" id="usuario-logado" value="" />
+                                <i class="fa fa-user fa-lg"></i> <span class="font-weight-bold h5 mb-0 nome-logado"></span> (<span class="font-weight-bold h5 mb-0 id-logado"></span>)
+                            </a>
+                            <span class="text-white">|</span> <a class="d-inline-block text-white" href="/logout" title="Log Out">
+                                <i class="fa fa-sign-out fa-lg"></i>
+                            </a>
+                                                        <div class="dropdown-menu z-index dropdown-hover">
+                                <a class="dropdown-item" href="https://www.caiapoleiloes.com.br/areacliente/cadastro-situacao">
+                                    <i class="fa fa-home"></i> Meu Painel
+                                </a>
+<!--                                <a class="dropdown-item" href="/situacao-cadastro">
+                                    <i class="fa fa-home"></i> Meu Status
+                                </a>-->
+                                                                <a class="dropdown-item" href="https://www.caiapoleiloes.com.br/areacliente/cadastro"><i class="fa fa-address-card-o"></i> Meus Dados</a>
+                                <a class="dropdown-item" href="https://www.caiapoleiloes.com.br/areacliente/preferencias-alterar"><i class="fa fa-pencil"></i> Preferências</a>
+                                <a class="dropdown-item" href="https://www.caiapoleiloes.com.br/areacliente/meus-lotes-favoritos"><i class="fas fa-heart"></i> Favoritos</a>
+                                <a class="dropdown-item" href="https://www.caiapoleiloes.com.br/areacliente/meus-aceites-edital"><i class="far fa-file-pdf"></i> Aceites Edital</a>
+                                <a class="dropdown-item" href="https://www.caiapoleiloes.com.br/areacliente/meus-lances"><i class="fa fa-gavel"></i> Meus Lances</a>
+                                <a class="dropdown-item" href="https://www.caiapoleiloes.com.br/areacliente/meus-lotes"><i class="fas fa-shopping-cart"></i> Arrematados</a>
+                                <a class="dropdown-item" href="/logout"><i class="fa fa-sign-out"></i> Sair</a>
+                            </div> 
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div id="top-navbar" class="container">
+        <nav class="navbar navbar-expand-lg navbar-light py-0">
+            <a class="navbar-brand" href="https://www.caiapoleiloes.com.br/">
+                <img class="img-height-80" src="https://www.caiapoleiloes.com.br/arquivos/empresa/logo.png" alt="Página Inicial" title="Página Inicial"/>
+            </a>             
+                        <div id="top-menu" class="collapse navbar-collapse">
+                <ul class="navbar-nav nav-fill w-100">
+                    <li class="nav-item mr-1 menu-hover">
+                        <a class="nav-link h5 mb-0 text-secondary font-weight-bold rounded active" href="https://www.caiapoleiloes.com.br/">
+                            HOME
+                        </a>
+                    </li>
+                    <li class="nav-item mr-1 menu-hover">
+                        <a class="nav-link h5 mb-0 text-secondary font-weight-bold rounded " href="/cadastro">
+                            CADASTRO
+                        </a>
+                    </li>
+                    <li class="nav-item mr-1 menu-hover">
+                        <a class="nav-link h5 mb-0 text-secondary font-weight-bold rounded " href="/agenda">
+                            AGENDA
+                        </a>
+                    </li>
+                    <li class="nav-item mr-1 menu-hover">
+                        <a class="nav-link h5 mb-0 text-secondary font-weight-bold rounded " href="/enderecos">
+                            ENDEREÇOS
+                        </a>
+                    </li>
+                    <li class="nav-item mr-1 menu-hover">
+                        <a class="nav-link h5 mb-0 text-secondary font-weight-bold rounded " href="/como-funciona">
+                            FAQ
+                        </a>
+                    </li>
+                    <li class="nav-item mr-1 menu-hover">
+                        <a class="nav-link h5 mb-0 text-secondary font-weight-bold rounded " href="/contato">
+                            CONTATO
+                        </a>
+                    </li>
+                    <li class="nav-item mr-1 menu-hover">
+                        <a class="nav-link h5 mb-0 text-secondary font-weight-bold rounded " href="/institucional">
+                            INSTITUCIONAL
+                        </a>
+                    </li> 
+                </ul>
+            </div>
+        </nav>
+    </div>
+</div>
+
+        <div id="content">
+            <div class="container">
+                                  
+                <div id="nav-menu" class="row bg-white pb-2 sticky-top">
+    <div class="col-12">
+        <ul class="nav nav-tabs nav-fill">
+            <li class="nav-item d-none d-md-inline-block">
+                <a class="nav-link font-weight-bold h5 mb-0 text-dark active" href="https://www.caiapoleiloes.com.br/">
+                    TODOS
+                </a>                
+            </li>
+            <li class="nav-item">
+                                <a class="nav-link font-weight-bold h5 mb-0 text-danger text-nowrap dropdown-toggle " role="button" aria-haspopup="true" aria-expanded="false" href="/veiculos" data-constante="veiculo" data-nome="Veículo">
+                    <i class="fa fa-car fa-lg"></i> <span class="font-weight-bold h5 mb-0 d-none d-md-inline-block">VEÍCULOS</span>
+                </a>
+                                <div class="dropdown-menu dropdown-hover">
+                    <a class="dropdown-item text-danger font-weight-bold hover-unstyled hover-bg-unstyled cursor-d d-block d-md-none" href="javascript://">VEÍCULOS</a>
+                    <a class="dropdown-item" href="/#anchor=destaque&categoria=veiculo">Lotes em Destaque</a>
+                    <a class="dropdown-item" href="/#anchor=leiloes&categoria=veiculo">Agenda de Leilões</a>
+                    <a class="dropdown-item" href="/veiculos">Listagem de Lotes</a>
+                    <!--                    <div class="dropdown-divider"></div>
+                                        <a class="dropdown-item" href="#">Lotes em Destaque + Agenda de Leilões</a>-->
+                </div>
+            </li>
+            <li class="nav-item">
+                                <a class="nav-link font-weight-bold h5 mb-0 text-warning dropdown-toggle " role="button" aria-haspopup="true" aria-expanded="false" href="/materiais" data-constante="material" data-nome="Material">
+                    <i class="fas fa-laptop fa-lg"></i> <span class="font-weight-bold h5 mb-0 d-none d-md-inline-block">MATERIAIS</span>              
+                </a>
+                <div class="dropdown-menu dropdown-hover">                    
+                    <a class="dropdown-item text-warning font-weight-bold hover-unstyled hover-bg-unstyled cursor-d d-block d-md-none" href="javascript://">MATERIAIS</a>
+                    <a class="dropdown-item" href="/#anchor=destaque&categoria=material">Lotes em Destaque</a>
+                    <a class="dropdown-item" href="/#anchor=leiloes&categoria=material">Agenda de Leilões</a>
+                    <a class="dropdown-item" href="/materiais">Listagem de Lotes</a>
+                </div>
+            </li>
+            <li class="nav-item">
+                                <a class="nav-link font-weight-bold h5 mb-0 text-primary dropdown-toggle " role="button" aria-haspopup="true" aria-expanded="false" href="/imoveis" data-constante="imovel" data-nome="Imóvel">
+                    <i class="fa fa-home fa-lg"></i> <span class="font-weight-bold h5 mb-0 d-none d-md-inline-block">IMÓVEIS</span>                   
+                </a>
+                <div class="dropdown-menu dropdown-hover">
+                    <a class="dropdown-item text-primary font-weight-bold hover-unstyled hover-bg-unstyled cursor-d d-block d-md-none" href="javascript://">IMÓVEIS</a>
+                    <a class="dropdown-item" href="/#anchor=destaque&categoria=imovel">Lotes em Destaque</a>
+                    <a class="dropdown-item" href="/#anchor=leiloes&categoria=imovel">Agenda de Leilões</a>
+                    <a class="dropdown-item" href="/imoveis">Listagem de Lotes</a>
+                </div>
+            </li>
+                        <li class="nav-item">
+                                <a class="nav-link font-weight-bold h5 mb-0 text-secondary dropdown-toggle " role="button" aria-haspopup="true" aria-expanded="false" href="/judiciais" data-constante="judicial" data-nome="Judicial">
+                    <i class="fa fa-university fa-lg"></i> <span class="font-weight-bold h5 mb-0 d-none d-md-inline-block">JUDICIAIS</span>              
+                </a>
+                <div class="dropdown-menu dropdown-hover">
+                    <a class="dropdown-item text-secondary font-weight-bold hover-unstyled hover-bg-unstyled cursor-d d-block d-md-none" href="javascript://">JUDICIAIS</a>
+                    <a class="dropdown-item" href="/#anchor=destaque&categoria=judicial">Lotes em Destaque</a>
+                    <a class="dropdown-item" href="/#anchor=leiloes&categoria=judicial">Agenda de Leilões</a>
+                    <a class="dropdown-item" href="/judiciais">Listagem de Lotes</a>
+                </div>
+            </li>
+            <li class="nav-item">
+                                <a class="nav-link font-weight-bold h5 mb-0 text-dark dropdown-toggle " role="button" aria-haspopup="true" aria-expanded="false" href="/diversos" data-constante="diversos" data-nome="Diversos">
+                    <i class="fa fa-gavel fa-lg"></i> <span class="font-weight-bold h5 mb-0 d-none d-md-inline-block">DIVERSOS</span>                    
+                </a>
+                <div class="dropdown-menu dropdown-hover">
+                    <a class="dropdown-item text-dark font-weight-bold hover-unstyled hover-bg-unstyled cursor-d d-block d-md-none" href="javascript://">DIVERSOS</a>
+                    <a class="dropdown-item" href="/#anchor=destaque&categoria=diversos">Lotes em Destaque</a>
+                    <a class="dropdown-item" href="/#anchor=leiloes&categoria=diversos">Agenda de Leilões</a>
+                    <a class="dropdown-item" href="/diversos">Listagem de Lotes</a>
+                </div>
+            </li>   
+                        <li class="nav-item status-placar text-white rounded-top js_leilao_placar_topo" id="top-live" style="display: none;" data-count="0">
+                <a class="nav-link font-weight-bold" href="#nav-menu" target="_blank" title="Clique para ver o leilão ao vivo"> 
+                    <i class="fa fa-broadcast-tower fa-lg js_blink mr-1"></i>AO VIVO
+                </a>
+            </li> 
+            <li class="nav-item bg-danger text-white rounded-top ml-1 js_leilao_eletronico_topo" style="display:none;">
+                <a class="nav-link font-weight-bold" href="https://www.caiapoleiloes.com.br/home/#leiloes-eletronicos-encerrando" title="Clique para ver os leilões eletrônicos que encerram nos próximos 10 min.">
+                    <i class="fas fa-stopwatch fa-lg js_blink mr-1"></i>ELETRÔNICO                </a>
+            </li>
+        </ul>
+    </div>
+</div>
+                    <div class="row py-4">
+        <div class="col-12">                    
+            <ul class="js_bxslider invisible">
+                                    <li>
+                        <a href="https://www.caiapoleiloes.com.br/banner-clique/68/aHR0cHM6Ly9jaGF0LndoYXRzYXBwLmNvbS9CYUdqMnFaVXJ6d0JnWTZmaDZucTFR"  >
+                            <img alt="" src="https://www.caiapoleiloes.com.br/tmp/f7cb186f5666d0448ab91ad5946379b7_2173_724_272239.jpg" style="max-height: 450px;"/>
+                        </a>
+                    </li>                                          
+                                        <li>
+                        <a href="https://www.caiapoleiloes.com.br/banner-clique/72/aHR0cDovL2NhaWFwb2xlaWxvZXMuY29tLmJy"  >
+                            <img alt="" src="https://www.caiapoleiloes.com.br/tmp/afdd8c8be82a7771dde954e00bef43b2_1110_350_210036.png" style="max-height: 450px;"/>
+                        </a>
+                    </li>                                          
+                                        <li>
+                        <a href="https://www.caiapoleiloes.com.br/banner-clique/69/aHR0cHM6Ly93d3cuY2FpYXBvbGVpbG9lcy5jb20uYnIvaW1vdmVpcy8jMTIwL09uTGluZS9sZWlsYW8vZW0tYnJldmU="  >
+                            <img alt="" src="https://www.caiapoleiloes.com.br/tmp/2c34d68df264401e0acca9f48a180e5a_1110_350_118268.png" style="max-height: 450px;"/>
+                        </a>
+                    </li>                                          
+                                        <li>
+                        <a href="javascript:void(0)"  >
+                            <img alt="" src="https://www.caiapoleiloes.com.br/tmp/a71b0631fe4c823656c89507df2ded93_1600_534_250105.jpeg" style="max-height: 450px;"/>
+                        </a>
+                    </li>                                          
+                                        <li>
+                        <a href="javascript:void(0)"  >
+                            <img alt="" src="https://www.caiapoleiloes.com.br/tmp/4966874f5935125007d42e2f8aafa736_1600_534_265707.jpeg" style="max-height: 450px;"/>
+                        </a>
+                    </li>                                          
+                                </ul>
+        </div>
+            </div>
+                <div id="subtop" class="row py-2 border-bottom">
+    <div id="subtop-pag-title" class="col-12 col-lg-4">
+        <h1 class="text-secondary py-2 mb-0">BEM-VINDO!<span class="h5" id="js_subtop-pag-title-compl"></span></h1>
+    </div>        
+    <div id="subtop-info" class="col-12 col-lg-8">
+        <div class="row">
+            <div class="col-2 text-right pt-1">
+                <i class="fa fa-info-circle fa-2x"></i>
+            </div>
+            <div class="col-10">
+                <h6 class="font-weight-light text-muted mb-0">Informativos</h6>
+                <div id="informativo" class="row font-weight-bold">
+                                            <div class="col-12 bg-white">
+                            <div class="row">
+                                <div class="col-12 text-truncate" title="Veículos em circulação e funcionamento">
+                                                                        <a class="text-body" href="https://www.caiapoleiloes.com.br/diversos/#83/OnLine-CL/leilao/02-07-2024">Veículos em circulação e funcionamento</a>
+                                                            </div>
+                        </div>
+                    </div>
+                                </div>
+            </div>
+        </div>
+    </div>
+</div>
+                <div id="top-anchor"></div>
+                <div id="destaque-anchor"></div>
+<div id="lotes-destaque"> 
+    <div id="lotes-destaque-title" class="pt-4">
+        <div class="row">
+            <div class="col-12">
+                <h1 class="text-secondary py-2 mb-0">LOTES EM DESTAQUE</h1>
+            </div> 
+        </div>
+    </div>
+    <div id="container-leiloes-destaque" class="pt-2 pb-4 border-bottom"></div>
+</div>
+<div id="leiloes-anchor"></div>
+<ul id="leiloes-title" class="nav nav-tabs justify-content-center pt-4 js_tabsProxLeiloes">
+    <li class="nav-item">
+        <h1 class="nav-link active cursor-p h1 py-3 px-5 mb-0 text-secondary text-uppercase js_button-proximos" onclick="javascript:setTipoProximosOuAnteriores('proximos');">Próximos leilões <span class="js_qtd"></span></h1>
+    </li>
+    <li class="nav-item">
+        <h1 class="nav-link cursor-p h3 py-3 px-5 mb-0 text-black-50 font-italic font-weight-light js_button-anteriores" onclick="javascript:setTipoProximosOuAnteriores('anteriores');">Leilões anteriores <span class="js_qtd"></span></h1>
+    </li>
+    <li class="nav-item d-none">
+        <h1 class="nav-link cursor-p h3 py-3 px-5 mb-0 text-black-50 font-italic font-weight-light js_button-direta" onclick="javascript:setTipoProximosOuAnteriores('direta');">Venda Direta <span class="js_qtd"></span></h1>
+    </li>
+</ul>
+<div id="listagem-leiloes-header" class="pt-2">
+    <div id="listagem-leiloes-title" class="row dataToggle">        
+        <div class="col-4 col-lg-9">
+            <nav>
+                <ul class="pagination"> 
+                    <li class="page-item"><a href="javascript://" id="js_grid" class="page-link "><i class="fas fa-th fa-2x text-muted"></i></a></li>
+                    <li class="page-item"><a href="javascript://" id="js_list" class="page-link "><i class="fas fa-th-large fa-2x"></i></a></li>
+                </ul>
+            </nav>   
+        </div>
+        <div class="col-8 col-lg-3 text-right">
+            <div class="row p-0">
+                <div class="col-6">
+                    <a class="text-muted js_reset-filter" href="javascript://" data-target="#formulario-leiloes" style="display: none;">
+                        <i class="fa fa-times text-danger mr-1"></i>Limpar Filtros
+                    </a>
+                </div>
+                <div class="col-6">
+                    <a href="javascript://" class="font-weight-bold h5 mb-0 hover-unstyled collapsed js_filter" data-toggle="collapse" data-target="#formulario-leiloes" aria-expanded="false" aria-controls="formulario-leiloes">
+                        <i class="fas fa-filter"></i> Filtros
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <form id="formulario-leiloes" class="formfilter collapse " action="https://www.caiapoleiloes.com.br/lotes/listar-dados" method="post">
+        <!--<input type="hidden" name="pagina" class="pagina" id="pagina" value="" />-->
+        <input type="hidden" id="params" value='null' />
+        <input type="hidden" id="tipoProximosOuAnteriores" value='proximos' />
+
+        <div id="listagem-leiloes-filter" class="py-3">
+            <div class="row">
+                <div class="col-6 col-lg-3">
+                    <select id="categoria-lista" class="form-control js_filter-input" disabled>
+                        <option value="">Categoria (Todos)</option>
+                    </select>
+                </div>
+                <div class="col-6 col-lg-3">
+                    <select name="LED_DIA" id="data-lista" class="form-control js_filter-input">
+                        <option value="">CARREGANDO</option>
+                    </select>
+                </div>
+                <div class="col-6 col-lg-3 ">
+                    <select name="LEI_SITE_SITUACAO" id="situacao-lista" class="form-control js_filter-input">
+                        <option value="">CARREGANDO</option>
+                    </select>
+                </div>
+                <div class="col-6 col-lg-3 ">
+                    <select name="LRL_ID" id="local-realizacao-lista" class="form-control js_filter-input">
+                        <option value="">CARREGANDO</option>
+                    </select>
+                </div>
+            </div>
+            <div class="row pt-3">
+                <div class="col-6 col-lg pr-0">
+                    <label>
+                        <span class="float-left">
+                            <input type="checkbox" name="LEI_SITE_TRANSMISSAO_AO_VIVO" value="1">                        
+                            <i class="fas fa-broadcast-tower fa-2x pl-2 pt-2"></i>
+                        </span>
+                        <span class="float-left pl-2">Transmissão<br/>Ao Vivo</span>
+                    </label>
+                </div>  
+                <div class="col-6 col-lg pr-0">
+                    <label>
+                        <span class="float-left">
+                            <input type="checkbox" name="LEI_ACEITA_ARREMATE_ANTECIPADO" value="1">
+                            <i class="fas fa-shopping-bag fa-2x pl-2 pt-2"></i>
+                        </span>
+                        <span class="float-left pl-2">Lances <br/>Antecipados</span>
+                    </label>
+                </div>               
+                <div class="col-6 col-lg pr-0">
+                    <label>
+                        <span class="float-left">
+                            <input type="checkbox" name="LEI_SITE_TIPO[]" value="PRESENCIAL">
+                            <i class="fas fa-users fa-2x pl-2 pt-2"></i>
+                        </span>
+                        <span class="float-left pl-2">Leilão<br/>Presencial</span>
+                    </label>
+                </div>
+                <div class="col-6 col-lg pr-0">
+                    <label>
+                        <span class="float-left">
+                            <input type="checkbox" name="LEI_SITE_TIPO[]" value="ONLINE">
+                            <i class="fa fa-television fa-2x pl-2 pt-2"></i> 
+                        </span>
+                        <span class="float-left pl-2">Leilão<br/>Online</span>
+                    </label>
+                </div>
+                <div class="col-6 col-lg pr-0">
+                    <label>
+                        <span class="float-left pt-3"><input type="checkbox" name="LEI_SITE_TIPO[]" value="PRESENCIAL-ONLINE"></span> 
+                        <span class="float-left"> 
+                            <span class="fa-stack">
+                                <i class="fa fa-users fa-stack-2x text-secondary pl-2 pt-2"></i>
+                                <i class="fa fa-television fa-stack-2x pl-2 pt-2"></i> 
+                            </span>
+                        </span>
+                        <span class="float-left pl-4">Leilão Online<br/>e Presencial</span>
+                    </label>
+                </div>
+                <div class="col-6 col-lg pr-0">
+                    <label>
+                        <span class="float-left">
+                            <input type="checkbox" name="LEI_SITE_TIPO[]"  value="ELETRONICO">
+                            <i class="fas fa-stopwatch fa-2x pl-2 pt-2"></i>
+                        </span>
+                        <span class="float-left pl-2">Leilão<br/>Eletrônico</span>
+                    </label>
+                </div>
+                <div class="col-6 col-lg pr-0">
+                    <label>
+                        <span class="float-left">
+                            <input type="checkbox" name="LEI_SITE_TIPO[]"  value="AUTOMATICO">
+                            <i class="fas fa-robot fa-2x pl-2 pt-2"></i>
+                        </span>
+                        <span class="float-left pl-2">Leilão<br/>Automático</span>
+                    </label>
+                </div>
+            </div>  
+        </div>  
+    </form>
+</div><div id="leiloes"></div>
+    <div class="row py-4">
+        <div class="col-12">                    
+            <ul class="js_bxslider invisible">
+                                    <li>
+                        <a href="javascript:void(0)"  >
+                            <img alt="" src="https://www.caiapoleiloes.com.br/tmp/e6212099bde2fe68dd973ff1ec91c4c7_806_375_85827.png" style="max-height: 450px;"/>
+                        </a>
+                    </li>                                          
+                                        <li>
+                        <a href="javascript:void(0)"  >
+                            <img alt="" src="https://www.caiapoleiloes.com.br/tmp/4461b7535b65e78237058ac63491c4de_806_375_82057.png" style="max-height: 450px;"/>
+                        </a>
+                    </li>                                          
+                                </ul>
+        </div>
+            </div>
+<div id="bloco-3" class="pt-4 pb-2">
+    <div id="bloco-3-boxes" class="row text-center dataToggle">
+        <div id="box-calendario" class="col-12 col-lg-3">
+            <script>
+var diasLeilao={"2026-11-30":{"id":"236","descricao":"\u003Ca href=\u0022https:\/\/www.caiapoleiloes.com.br\/judiciais\/#236\/OnLine\/leilao\/30-11-2026\u0022\u003EJudicial \u00e0s 15h10\u003Cbr \/\u003ELeil\u00e3o OnLine, CAIAPOLEILOES.COM.BR\u003C\/a\u003E","urlLeilao":"https:\/\/www.caiapoleiloes.com.br\/judiciais\/#236\/OnLine\/leilao\/30-11-2026","anterior":false},"2026-12-08":{"id":"240","descricao":"\u003Ca href=\u0022https:\/\/www.caiapoleiloes.com.br\/diversos\/#240\/OnLine\/leilao\/08-12-2026\u0022\u003E \u00e0s 09h00\u003Cbr \/\u003ELeil\u00e3o OnLine, CAIAPOLEILOES.COM.BR\u003C\/a\u003E","urlLeilao":"https:\/\/www.caiapoleiloes.com.br\/diversos\/#240\/OnLine\/leilao\/08-12-2026","anterior":false},"2026-12-09":{"id":"241","descricao":"\u003Ca href=\u0022https:\/\/www.caiapoleiloes.com.br\/imoveis\/#241\/OnLine\/leilao\/09-12-2026\u0022\u003EImoveis \u00e0s 15h30\u003Cbr \/\u003ELeil\u00e3o OnLine, CAIAPOLEILOES.COM.BR\u003C\/a\u003E","urlLeilao":"https:\/\/www.caiapoleiloes.com.br\/imoveis\/#241\/OnLine\/leilao\/09-12-2026","anterior":false},"2026-12-11":{"id":"238","descricao":"\u003Ca href=\u0022https:\/\/www.caiapoleiloes.com.br\/diversos\/#238\/OnLine\/leilao\/11-12-2026\u0022\u003E \u00e0s 10h00\u003Cbr \/\u003ELeil\u00e3o OnLine, CAIAPOLEILOES.COM.BR\u003C\/a\u003E\u003Cbr \/\u003E\u003Cbr \/\u003E\u003Ca href=\u0022https:\/\/www.caiapoleiloes.com.br\/imoveis\/#242\/OnLine\/leilao\/11-12-2026\u0022\u003EImoveis \u00e0s 15h30\u003Cbr \/\u003ELeil\u00e3o OnLine, CAIAPOLEILOES.COM.BR\u003C\/a\u003E","urlLeilao":"https:\/\/www.caiapoleiloes.com.br\/agenda","anterior":false},"2026-12-30":{"id":"239","descricao":"\u003Ca href=\u0022https:\/\/www.caiapoleiloes.com.br\/materiais\/#239\/OnLine\/leilao\/30-12-2026\u0022\u003EMateriais \u00e0s 14h00\u003Cbr \/\u003ELeil\u00e3o OnLine, CAIAPOLEILOES.COM.BR\u003C\/a\u003E","urlLeilao":"https:\/\/www.caiapoleiloes.com.br\/materiais\/#239\/OnLine\/leilao\/30-12-2026","anterior":false},"2026-12-31":{"id":"185","descricao":"\u003Ca href=\u0022https:\/\/www.caiapoleiloes.com.br\/imoveis\/#185\/OnLine\/leilao\/31-12-2026\u0022\u003EImoveis \u00e0s 23h59\u003Cbr \/\u003ELeil\u00e3o OnLine, CAIAPOLEILOES.COM.BR\u003C\/a\u003E","urlLeilao":"https:\/\/www.caiapoleiloes.com.br\/imoveis\/#185\/OnLine\/leilao\/31-12-2026","anterior":false}}</script>
+<link type="text/css" href="https://www.caiapoleiloes.com.br/plugins/qtip/jquery.qtip.min.css" rel="stylesheet" />
+<script src="https://www.caiapoleiloes.com.br/plugins/qtip/jquery.qtip.js"></script>
+<div id="calendario">
+    <a id="calendario-title" class="collapsed h4 font-weight-bold hover-unstyled cursor-d text-muted" id="calendario-title" data-toggle="" data-target="#calendariodate-outer" href="javascript:void(0)" aria-expanded="true" aria-controls="calendariodate-outer">
+        AGENDA
+    </a>    
+        <div id="calendariodate-outer" class="border-top border-secondary pt-2 " aria-labelledby="calendario-title" data-parent="#bloco-3">
+        <div id="calendariodate" class="table-responsive"></div>
+        <div class="row">
+            <div class="col-12 text-center">
+                Legenda: 
+                <span class="px-2 rounded-circle bg-secondary">&nbsp;</span> Anteriores
+                <span class="ml-3 px-2 rounded-circle text-white theme-bg">&nbsp;</span> Próximos
+            </div>
+        </div>
+    </div>
+</div>
+        </div>       
+        <div id="box-noticias" class="col-12 col-lg-3 ">
+            <a id="box-noticias-title" class="collapsed h4 font-weight-bold hover-unstyled cursor-d text-secondary" id="box-noticias-title" data-toggle="" data-target="#box-noticias-exp" href="javascript:void(0)" aria-expanded="true" aria-controls="box-noticias-exp">
+                NOTÍCIAS
+            </a>
+                        <ul id="box-noticias-exp" class="border-top border-secondary list-unstyled text-left pt-2 " aria-labelledby="box-noticias-title" data-parent="#bloco-3">
+                                    <li class="mb-2 border-bottom"><a href="/n/tutorial-cadastro" class="text-body">Como se cadastrar</a></li>
+                                    <li class="text-right">
+                    <a href="/noticias" class="text-body font-weight-bold">Veja todas</a>
+                </li>
+            </ul>
+        </div>
+        <div id="box-newsletter" class="col-12 col-lg-3 ">
+            <a id="box-newletter-title" class="collapsed h4 font-weight-bold hover-unstyled cursor-d text-secondary" data-toggle="" data-target="#box-newsletter-exp" aria-expanded="true" aria-controls="box-newsletter-exp">
+                NEWSLETTER
+            </a>
+                        <div id="box-newsletter-exp" class="border-top border-secondary pt-2 " aria-labelledby="box-newsletter-title" data-parent="#bloco-3">
+                <form id="form-newsletter" name="form" method="post" action="https://www.caiapoleiloes.com.br/areacliente/newsletter-cadastrar">
+                    <div class="row">
+                        <div class="col-12">
+                            <div class="js_validate-msg">
+    <div id="processing-msg" class="validate-msg rounded p-3 mb-2 alert alert-warning"></div>
+    <div id="warning-msg" class="validate-msg rounded p-3 mb-2 alert alert-danger"></div>
+    <div id="success-msg" class="validate-msg rounded p-3 mb-2 alert alert-success"></div>
+    <div id="error-msg" class="validate-msg rounded p-3 mb-2 alert alert-danger"></div>
+</div>                        </div>
+                    </div>
+                    <p class="font-weight-bold">Cadastre-se e receba nossas novidades em seu e-mail!</p>
+                    <div>
+                        <div class="form-group">
+                            <label>Insira seu e-mail abaixo</label>
+                            <input type="text" name="NEW_EMAIL" class="form-control" maxlength="200" />
+                        </div>
+                                    <p style="line-height: 15px; display: none;">
+            <small class="text-muted">
+                Este site é protegido pelo Google reCAPTCHA para garantir a segurança contra abusos.
+            </small>
+        </p>
+                            <div class="form-group"><button id="enviar" type="submit" class="btn btn-lg theme-bg text-white">Cadastrar</button></div>
+                        <div id="processamento" class="form-group text-secondary" style="display: none;" > 
+                            <h2>Aguarde</h2><h3>Processando...</h3>
+                            <i class="fas fa-spinner fa-spin fa-4x"></i>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+        <div id="box-consultar-documento"  class="col-12 col-lg-3 ">
+                            <div id="consultar-documento" style="">
+        <a id="consultar-documento-title" class="collapsed h4 font-weight-bold hover-unstyled cursor-d text-secondary" data-toggle="" data-target="#formulario-consultar-documento" href="javascript:void(0)" aria-expanded="false" aria-controls="formulario-consultar-documento">
+        DOCUMENTAÇÃO
+    </a>
+        <form id="formulario-consultar-documento" method="post" action="https://www.caiapoleiloes.com.br/index/consultar-documento" class="border-top border-secondary pt-2 " aria-labelledby="consultar-documento-title" data-parent="#bloco-3">
+        <div class="row">
+            <div class="col-lg-12">
+                <div class="js_validate-msg">
+    <div id="processing-msg" class="validate-msg rounded p-3 mb-2 alert alert-warning"></div>
+    <div id="warning-msg" class="validate-msg rounded p-3 mb-2 alert alert-danger"></div>
+    <div id="success-msg" class="validate-msg rounded p-3 mb-2 alert alert-success"></div>
+    <div id="error-msg" class="validate-msg rounded p-3 mb-2 alert alert-danger"></div>
+</div>            </div>
+        </div>
+        <p class="font-weight-bold">Informe os dados e consulte a documentação do seu lote.</p>
+        <div class="form-group">
+            <label>Data do Leilão</label>
+            <input class="form-control js_data" type="text" name="LEILAO" maxlength="200" autocomplete="off"/>
+        </div>
+        <div class="form-group">
+            <label>Nº Lote</label>
+            <input class="form-control" type="text" name="LOTE" maxlength="200" autocomplete="off"/>
+        </div>
+                    <p style="line-height: 15px; display: none;">
+            <small class="text-muted">
+                Este site é protegido pelo Google reCAPTCHA para garantir a segurança contra abusos.
+            </small>
+        </p>
+            <div class="form-group"><button id="enviar" type="button" class="btn btn-lg theme-bg text-white">Consultar</button></div>
+        <div id="processamento" class="form-group text-secondary" style="display: none;" > 
+            <h2>Aguarde</h2><h3>Processando...</h3>
+            <i class="fas fa-spinner fa-spin fa-4x"></i>
+        </div>
+        <div id="dialog-consultar-documento-result" class="modal" tabindex="-1" role="dialog">
+            <div class="modal-dialog modal-dialog-centered" role="document">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title font-weight-bold">Resultado da Consulta</h5>
+                        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                            <span class="h3 mb-0">&times;</span>
+                        </button>
+                    </div>
+                    <div class="modal-body text-left"></div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-dismiss="modal">Fechar</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </form>
+</div>
+                    </div>
+    </div>
+            <div id="usuarios-online" class="row text-center pt-4">
+            <div class="col-12">
+                <i class="fas fa-globe fa-lg"></i> Usuários Online: 242            </div>
+        </div> 
+    </div>
+<div id="clients" class="row pb-4">
+    <div class="col-12">
+        <ul id="clients-content" class="invisible">
+            <!--<li><img src="" alt="" title=""/></li>-->
+        </ul>
+    </div>
+</div>                                     <div id="block-whatsapp">
+                        <a id="whatsapp" class="rounded-circle text-white d-none d-md-block whatsapp" href="https://web.whatsapp.com/send?phone=5561996015109" target="_blank">
+                            <i class="fa fa-whatsapp fa-3x"></i>
+                        </a>
+                        <a id="whatsappMobile" class="rounded-circle text-white d-block d-md-none whatsapp" href="https://api.whatsapp.com/send?phone=5561996015109" target="_blank">
+                            <i class="fa fa-whatsapp fa-3x"></i>
+                        </a>
+                    </div> 
+                                <div id="block-go-to">
+                    <a id="js_go-top" class="theme-bg rounded">
+                        <i class="fa fa-angle-up fa-3x"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div id="footer">
+    <div class="container">        
+        <div id="footer-content">
+            <div class="row text-secondary dataToggle">
+                <div class="col-12 col-lg-5 pt-5 text-center">
+                    <div class="row">
+                        <div class="col-12 col-lg-7">
+                            <ul class="list-unstyled">
+                                <li><img class="img-height-50 img-shadow" alt="Logo Empresa" src="https://www.caiapoleiloes.com.br/arquivos/empresa/logo.png"></li>
+                                <li class="pt-2 cursor-h" title="Rossana Paiva Borges de Oliveira"><b>Rossana Paiva Borges de Oliveira</b></li>
+                                <li class="cursor-h" title="JUCETINS 11 &amp; JUCEG 86 &amp; JUCIS-DF 141 &amp; JUCEMAT 132 &amp; JUCEMG 1509 &amp; JUCEMS 119"><b>JUCETINS 11 &amp; JUCEG 86 &amp; JUCIS-DF 141 &amp; JUCEMAT 132 &amp; JUCEMG 1509 &amp; JUCEMS 119</b></li>
+                                <!--<li class="pt-2 text-truncate" title="www.caiapoleiloes.com.br"><i class="fas fa-globe mr-1"></i><b>www.caiapoleiloes.com.br</b></li>-->
+                                <li class="text-truncate" title="contato@caiapoleiloes.com.br"><a href="mailto:contato@caiapoleiloes.com.br"><i class="far fa-envelope mr-1"></i>contato@caiapoleiloes.com.br</a></li>
+                                <li><i class="fas fa-phone mr-1"></i>(62) 99957-2257 e/ou (61) 99601-5109 </li>
+                                <li><a href="/contato"><u>Entre em contato</u></a></li>
+                            </ul>
+                        </div>                
+                        <div class="col-12 col-lg-5 pl-0">
+                            <ul class="list-unstyled">
+                                <li><h4>ENDEREÇO</h4></li>
+                                <li><i class="fas fa-map-pin mr-1"></i>BR-153 - Cidade das Águas, Hidrolândia - GO, 75340-000   SHVP Trecho 3, QD. 7, Bairro Vicente Pires Colonia Agricola Samambaia , Chacara 155, Lote 04 - CEP: 72110600, Brasilia-DF</li>
+                                <li><i class="fas fa-map-marker-alt mr-1"></i><a href="https://www.caiapoleiloes.com.br/index/contato#formulario"><u>Ver no mapa</u></a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-lg-7 pt-5 pl-0">
+                    <dl class="mb-1 mr-4 float-left">
+                        <li class="list-unstyled" id="headingOne">
+                            <a class="collapsed h4 font-weight-bold hover-unstyled cursor-d" data-toggle="" data-target="#collapseOne" href="javascript:void(0)" aria-expanded="true" aria-controls="collapseOne">
+                                CONHEÇA
+                            </a>
+                        </li>
+                        <li id="collapseOne" class="list-unstyled " aria-labelledby="headingOne" data-parent="#footer-content"> 
+                            <ul class="pl-3">
+                                                                    <li><a href="/institucional">Institucional</a></li>
+                                                                <li><a href="/enderecos">Endereços</a></li>
+                                <li><a href="/contato">Contato</a></li>
+                                                                <li><a href="/como-vender">Como Vender</a></li>
+                                <li><a href="/noticias">Notícias</a></li>
+                                <!--<li><a href="/politica-de-seguranca">Política de Segurança</a></li>-->
+                                <li><a href="/privacidade">Política de Privacidade</a></li>
+                                <li><a href="/mapa">Mapa do Site</a></li>
+                            </ul>
+                        </li>
+                    </dl>
+                    <dl class="mb-1 mr-4 float-left">
+                        <li class="list-unstyled" id="headingThree">
+                            <a class="collapsed h4 font-weight-bold hover-unstyled cursor-d"  data-toggle="" data-target="#collapseThree" href="javascript:void(0)" aria-expanded="true" aria-controls="collapseThree">
+                                LEILÃO ONLINE 
+                            </a>
+                        </li>
+                        <li id="collapseThree" class="list-unstyled " aria-labelledby="headingThree" data-parent="#footer-content">   
+                            <ul class="pl-3">
+                                <li><a href="/agenda">Agenda</a></li>
+                                <li><a href="/como-funciona">Como Funciona</a></li>
+                                <li><a href="/como-funciona#faq-leilao-online">Perguntas Frequentes</a></li>
+                                <li><a href="https://www.caiapoleiloes.com.br/leilao-online/regulamento">Regulamento</a></li>
+                                <li><a href="/teste-conexao">Teste de Conexão</a></li>
+                            </ul>
+                        </li>
+                    </dl>
+                    <dl class="mb-1 mr-4 float-left">
+                        <li class="list-unstyled" id="headingFour">
+                            <a class="collapsed h4 font-weight-bold hover-unstyled cursor-d" data-toggle="" data-target="#collapseFour" href="javascript:void(0)" aria-expanded="true" aria-controls="collapseFour">
+                                 ELETRÔNICO
+                            </a>
+                        </li>
+                        <li id="collapseFour" class="list-unstyled " aria-labelledby="headingFour" data-parent="#footer-content"> 
+                            <ul class="pl-3">
+                                <li><a href="/agenda">Agenda</a></li>
+                                <li><a href="/como-funciona">Como Funciona</a></li>
+                                <li><a href="/como-funciona#faq-leilao-eletronico">Perguntas Frequentes</a></li>
+                                <li><a href="https://www.caiapoleiloes.com.br/leilao-eletronico/regulamento">Regulamento</a></li>
+                                <li><a href="/teste-conexao">Teste de Conexão</a></li>
+                            </ul>                            
+                        </li>                            
+                    </dl>                            
+                    <dl class="mb-1 mr-4 float-left">                                
+                        <li class="list-unstyled" id="headingTwo">
+                            <a class="collapsed h4 font-weight-bold hover-unstyled cursor-d" data-toggle="" data-target="#collapseTwo" href="javascript:void(0)" aria-expanded="true" aria-controls="collapseTwo">
+                                 PRESENCIAL
+                            </a>
+                        </li>
+                        <li id="collapseTwo" class="list-unstyled " aria-labelledby="headingTwo" data-parent="#footer-content"> 
+                            <ul class="pl-3">
+                                <li><a href="/agenda">Agenda</a></li>
+                                <li><a href="/como-funciona">Como Funciona</a></li>
+                                <li><a href="/como-funciona#faq-leilao-presencial">Perguntas Frequentes</a></li>                            
+                                <li><a href="https://www.caiapoleiloes.com.br/leilao-presencial/regulamento">Regulamento</a></li>
+                            </ul>
+                        </li>
+                    </dl>
+                </div>
+            </div>
+        </div>
+        <div id="footer-credits" class="row ">
+            <div class="col-12 col-lg-4 py-3 text-dark">
+                © Copyright 2026 - Todos os direitos reservados.
+            </div>
+           <div class="col-12 col-lg-8 mb-4 text-xl-right text-white">
+                                    <div class="d-inline-block mr-4 mb-3 mb-sm-0 position-relatives">
+                        <span>certificações</span>
+                        <a href="https://top.nic.br/site/www.caiapoleiloes.com.br/138498/"
+                        target="_blank"
+                        class="position-absolutes" style="position: relative;top: 5px;"
+                        title="Site Top 100% - Top.nic.br">
+                            <img src="https://www.caiapoleiloes.com.br//layout/default-rwd/img/selo-top-nic.png"
+                                alt="Selo Top Site"
+                                style="height: 60px; width: auto;">
+                        </a>
+                    </div>
+                                <div class="d-inline-block">
+                    <span class="ml-2">desenvolvido por</span>
+                    <a href="https://www.roisoft.com" target="blank" class="logoRoi grayscale">
+                        <img alt="Roisoft" 
+                            src="https://www.caiapoleiloes.com.br/layout/default-rwd/img/logoRoiRodape.png" 
+                            style="max-height: 40px; width: auto;" /> 
+                            </a>
+                </div>
+            </div>
+                    </div>
+    </div>
+</div>        <div id="leiloesAovivoModal" class="modal fade" tabindex="-1" role="dialog" aria-labelledby="leiloesAovivoModalLabel" aria-hidden="true">
+    <div class="modal-dialog" role="document">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title font-weight-bold" id="leiloesAovivoModalLabel">Leilões AO VIVO</h5>
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span class="h3 mb-0">&times;</span>
+                </button>
+            </div>
+            <div class="modal-body"></div>
+        </div>
+    </div>
+</div>        <div class="fixed-bottom py-3 bg-dark text-white text-center font-size d-none js_cookiealert" role="alert">
+            🍪 Nós usamos cookies para melhorar sua experiência em nosso site. 
+            <a href="https://www.caiapoleiloes.com.br/privacidade" target="_blank" style="text-decoration: underline;">Saiba mais</a>
+            <button type="button" class="btn btn-light js_acceptcookies">Eu concordo</button>
+        </div>
+        <input type="hidden" id="hdnBoxFloat" value="0" />
+        <a id="showBoxBemvindo" class="showBoxFloat fancybox.ajax" href="https://www.caiapoleiloes.com.br/index/box-bemvindo" title="" style="display:none;"></a>
+        <script src="https://www.caiapoleiloes.com.br/plugins/3-popper-1.15/popper.min.js"></script>
+        <script src="https://www.caiapoleiloes.com.br/plugins/bootstrap-4.3.1/js/bootstrap.min.js"></script>
+        <script src="https://www.caiapoleiloes.com.br/plugins/2-jquery-ui-1.12.1/jquery-ui.min.js"></script>  
+        <script src="https://www.caiapoleiloes.com.br/plugins/2-jquery-ui-1.12.1/jquery.ui.datepicker-pt-BR.js"></script>
+        <script src="https://www.caiapoleiloes.com.br/plugins/bxslider-4.2.14/jquery.bxslider.js"></script>
+        <script src="https://www.caiapoleiloes.com.br/plugins/jquery.fancybox-2.1.0/jquery.fancybox.js"></script>
+        <script src="https://www.caiapoleiloes.com.br/plugins/jquery.validate-1.20.0/jquery.validate.min.js"></script>
+        <script src="https://www.caiapoleiloes.com.br/plugins/jquery.validate-1.20.0/additional-methods.min.js"></script>
+        <script src="https://www.caiapoleiloes.com.br/plugins/jquery.validate-1.20.0/localization/messages_pt_BR.js"></script>
+        <script src="https://www.caiapoleiloes.com.br/plugins/owl-carousel-2.3.4/owl.carousel.min.js"></script>
+
+        <script src="https://www.caiapoleiloes.com.br/plugins/bootbox.min.js"></script>
+        <script src="https://www.caiapoleiloes.com.br/plugins/jquery.cycle.js"></script>
+        <script src="https://www.caiapoleiloes.com.br/plugins/jquery.form-4.2.2.js"></script>
+        <script src="https://www.caiapoleiloes.com.br/plugins/jquery.history.min.js"></script>
+        <script src="https://www.caiapoleiloes.com.br/plugins/jquery.maskedinput-1.4.1.min.js"></script>
+        <script src="https://www.caiapoleiloes.com.br/plugins/jquery.maskMoney.min.js"></script>        
+        <script src="https://www.caiapoleiloes.com.br/plugins/jquery.md5.min.js"></script>
+        <script src="https://www.caiapoleiloes.com.br/plugins/jquery.scrollTo-1.4.2.min.js"></script>        
+        <script src="https://www.caiapoleiloes.com.br/plugins/jquery.unserializeForm.js"></script>
+        <script src="https://www.caiapoleiloes.com.br/plugins/jquery.unserializeToArray.js"></script>       
+        <script src="https://www.caiapoleiloes.com.br/plugins/cookie-alert-1.0.js"></script>       
+                        <script src="https://www.google.com/recaptcha/api.js?render=6LfgnwcjAAAAAFrohZvS9eyOdEjG_VFseoZ-ZiUN"></script>
+                <script>var recaptchaSiteKey = '6LfgnwcjAAAAAFrohZvS9eyOdEjG_VFseoZ-ZiUN';</script>
+                                
+        <script type="text/javascript" src="https://www.caiapoleiloes.com.br/js/index/index.js?v=1786394303"></script>
+<script type="text/javascript" src="https://www.caiapoleiloes.com.br/js/index/calendario.js?v=3"></script>
+<script type="text/javascript" src="https://www.caiapoleiloes.com.br/js/index/consultar-documento.js"></script>
+            </body>
+</html>

@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/x-icon" href="/assets/img/favicon_hastapublica.ico?v=2026102131" />
+    <script>
+      (function () {
+        var h = (location.hostname || "").toLowerCase();
+        var t = null;
+        if (h === "127.0.0.1" || h.indexOf("lancenow") !== -1) {
+          t = { id: 3, name: "LanceNow", primary: "#98342c", logo: "/assets/img/logo_lancenow.png?v=2026102116", favicon: "/assets/img/favicon_lancenow.ico?v=2026102131" };
+        } else if (h.indexOf("123maquinas") !== -1) {
+          t = { id: 19, name: "123Máquinas", primary: "#024ee2", accent: "#1ce267", secondary: "#4c7bd3", logo: "/assets/img/logo_123maquinas.png?v=2026102017", favicon: "/assets/img/favicon_123maquinas.ico?v=2026102131" };
+        } else if (h.indexOf("silviabarros") !== -1) {
+          t = { id: 17, name: "Sílvia Barros", primary: "#002048", logo: "/assets/img/logo_silviabarros.png?v=2026100716", favicon: "/assets/img/favicon_silviabarros.ico?v=2026102131" };
+        } else if (h.indexOf("valland") !== -1) {
+          t = { id: 18, name: "Valland Leilões", primary: "#8F6A3E", logo: "/assets/img/logo_valland.png", favicon: "/assets/img/favicon_valland.ico?v=2026102131" };
+        } else if (h.indexOf("w7leiloes") !== -1) {
+          t = { id: 26, name: "W7 Leilões", primary: "#14386F", accent: "#14386F", secondary: "#8A9FB3", logo: "/assets/img/logo_w7.png?v=2026102123", favicon: "/assets/img/favicon_w7.ico?v=2026102131" };
+        }
+        window.__HP6_BRAND_BOOT__ = t || null;
+        if (!t) return;
+        var r = document.documentElement;
+        function darken(hex, f) {
+          var n = parseInt(hex.slice(1), 16);
+          if (isNaN(n)) return hex;
+          var R = Math.max(0, Math.round(((n >> 16) & 255) * f));
+          var G = Math.max(0, Math.round(((n >> 8) & 255) * f));
+          var B = Math.max(0, Math.round((n & 255) * f));
+          return "#" + ((1 << 24) | (R << 16) | (G << 8) | B).toString(16).slice(1);
+        }
+        r.style.setProperty("--brand-primary", t.primary);
+        r.style.setProperty("--brand-primary-600", darken(t.primary, 0.82));
+        r.style.setProperty("--brand-primary-700", darken(t.primary, 0.68));
+        if (t.accent) {
+          r.style.setProperty("--brand-accent", t.accent);
+          r.style.setProperty("--cadastrese", t.accent);
+        }
+        if (t.secondary) r.style.setProperty("--brand-secondary", t.secondary);
+        r.setAttribute("data-brand", String(t.id));
+        var icon = document.querySelector('link[rel="icon"]');
+        if (icon && t.favicon) {
+          icon.setAttribute("type", "image/x-icon");
+          icon.setAttribute("href", t.favicon);
+        }
+      })();
+    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Leilões Online | Valland Leilões</title>
+    <meta name="description" content="Valland Leilões — leilões judiciais e empresariais online. Consulte oportunidades, habilite-se e participe com transparência." />
+    <meta name="robots" content="index, follow" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Leilões Online | Valland Leilões" />
+    <meta property="og:description" content="Valland Leilões — leilões judiciais e empresariais online. Consulte oportunidades, habilite-se e participe com transparência." />
+    <meta property="og:image" content="https://www.valland.com.br/api/seo/og-image/marca" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="stylesheet" href="/assets/css/theme.css">
+<link rel="stylesheet" href="/assets/css/site.css?v=2026102721">
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      (function () {
+        var p = new URLSearchParams(location.search);
+        ["utm_source", "utm_medium", "utm_campaign"].forEach(function (k) {
+          var v = p.get(k);
+          if (v) document.cookie = k + "=" + encodeURIComponent(v) + ";path=/;max-age=2592000;SameSite=Lax";
+        });
+      })();
+    </script>
+    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-PVJF8N7');</script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-782322586"></script>
+    <script>
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'AW-782322586');
+      gtag('config', 'G-YKYNSC6YMH');
+    </script>
+    <script type="text/javascript">
+      (function () {
+        var t = window.__HP6_BRAND_BOOT__;
+        var ids = {
+          4: "zbzz2e6mir",
+          3: "zblc9p64oy",
+          17: "zblche0pmr",
+          18: "zblbqfkb9y"
+        };
+        var brandId = t && t.id ? t.id : 4;
+        var projectId = ids[brandId];
+        if (!projectId) return;
+        (function (c, l, a, r, i, y, n) {
+          c[a] = c[a] || function () { (c[a].q = c[a].q || []).push(arguments); };
+          y = l.createElement(r); y.async = 1; y.src = "https://www.clarity.ms/tag/" + i;
+          n = l.getElementsByTagName(r)[0]; n.parentNode.insertBefore(y, n);
+        })(window, document, "clarity", "script", projectId);
+      })();
+    </script>
+    <script type="module" crossorigin src="/assets/index-QLqwzjdY.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-d6h-cxLA.css">
+    <meta property="og:site_name" content="Valland Leilões" />
+  <meta property="og:url" content="https://www.valland.com.br/" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Leilões Online | Valland Leilões" />
+  <meta name="twitter:title" content="Leilões Online | Valland Leilões" />
+  <meta name="twitter:description" content="Valland Leilões — leilões judiciais e empresariais online. Consulte oportunidades, habilite-se e participe com transparência." />
+  <meta name="twitter:image" content="https://www.valland.com.br/api/seo/og-image/marca" />
+  <link rel="canonical" href="https://www.valland.com.br/" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.valland.com.br/#organization","name":"Valland Leilões","url":"https://www.valland.com.br","logo":"https://www.valland.com.br/assets/img/logo_valland.png","description":"Valland Leilões — leilões judiciais e empresariais online."},{"@type":"WebSite","@id":"https://www.valland.com.br/#website","url":"https://www.valland.com.br/","name":"Valland Leilões","inLanguage":"pt-BR","publisher":{"@id":"https://www.valland.com.br/#organization"},"potentialAction":{"@type":"SearchAction","target":"https://www.valland.com.br/busca?q={search_term_string}","query-input":"required name=search_term_string"}}]}</script>
+</head>
+  <body>
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PVJF8N7"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    <div id="app"></div>
+
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css">
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css">
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+      <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+
+      <script src="https://code.jivosite.com/widget/tYXCrY0etv" async></script>
+  </body>
+</html>

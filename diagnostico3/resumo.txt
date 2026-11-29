@@ -1,0 +1,53 @@
+Sites visitados: 1105
+
+Plataforma | quantidade de sites
+bloqueado (Cloudflare/anti-robô) | 328
+não identificada | 254
+site fora do ar / não abriu | 146
+Suporte Leilões | 79
+Leilões BR | 74
+Superbid (loja) | 67
+Biasi/Bidgo/Leilão Pro | 60
+Leilões Judiciais / Deonizia | 42
+Leilotech | 27
+site com erro (404) | 8
+Leilo | 4
+Vip Leilões | 4
+Zukerman | 2
+Mega Leilões | 2
+site com erro (500) | 2
+site com erro (401) | 1
+site com erro (402) | 1
+Freitas Leiloeiro | 1
+Lance no Leilão | 1
+site com erro (429) | 1
+site com erro (522) | 1
+
+Endereços compartilhados entre sites não identificados (podem ser plataformas novas):
+33 | wa.me | ex.: alfaleiloes.com, grupolance.com.br, nordesteleiloes.com.br
+15 | speedtest.net | ex.: falleirosleiloes.com.br, barretoleiloes.com.br, selectleiloes.com.br
+15 | suaplataformadeleilao.com.br | ex.: falleirosleiloes.com.br, barretoleiloes.com.br, selectleiloes.com.br
+14 | dev: | ex.: parquedosleiloes.com.br, luizleiloes.com.br, leilofacil.lel.br
+12 | generator:WordPress 7.1.5 | ex.: federalleiloes.com, jvirgilio.com.br, mlorga.com.br
+10 | d335luupugsy2.cloudfront.net | ex.: montenegroleiloes.com.br, claudiokussleiloes.com.br, syxglobal.com
+10 | gmpg.org | ex.: jvirgilio.com.br, mlorga.com.br, mercadoleiloes.com.br
+10 | roisoft.com | ex.: caiapoleiloes.com.br, ubaldoleiloes.com.br, teleselimaleiloes.com.br
+9 | oss.maxcdn.com | ex.: leiloesdonorte.com.br, celsocunhaleiloes.com.br, vardanaleiloes.com.br
+7 | top.nic.br | ex.: caiapoleiloes.com.br, ubaldoleiloes.com.br, liraleiloes.com.br
+7 | leilovia.com.br | ex.: leiloesonlinems.com.br, vialeiloes.com.br, iltomartins.lel.br
+6 | static.parastorage.com | ex.: leiloestaniaabreu.wixsite.com, arquimedesleiloes.com.br, plinioport.wixsite.com
+6 | static.wixstatic.com | ex.: leiloestaniaabreu.wixsite.com, arquimedesleiloes.com.br, plinioport.wixsite.com
+6 | generator:Wix.com Website Builder | ex.: leiloestaniaabreu.wixsite.com, arquimedesleiloes.com.br, plinioport.wixsite.com
+6 | code.jivosite.com | ex.: hastaceara.com.br, valland.com.br, montenegroleiloes.com.br
+6 | plataformaleiloar.com.br | ex.: canaldeleiloes.net, tenorioleiloes.com.br, adrileiloes.com.br
+5 | browser.sentry-cdn.com | ex.: leiloestaniaabreu.wixsite.com, plinioport.wixsite.com, dloficiais.com.br
+5 | l.cdn-fileserver.com | ex.: bernardinileiloes.com.br, emidiomedeirosleiloes.com.br, parkleiloes.com.br
+5 | assets.mercadoleiloar.com.br | ex.: canaldeleiloes.net, tenorioleiloes.com.br, adrileiloes.com.br
+4 | siteassets.parastorage.com | ex.: leiloestaniaabreu.wixsite.com, plinioport.wixsite.com, dloficiais.com.br
+4 | maps.app.goo.gl | ex.: leiloesfreire.com.br, kwara.com.br, mlorga.com.br
+4 | nginx.org | ex.: brunoleiloes.com.br, cidafixerleiloes.com.br, planaltoleiloes.com.br
+4 | nginx.com | ex.: brunoleiloes.com.br, cidafixerleiloes.com.br, planaltoleiloes.com.br
+4 | msis.com.br | ex.: andrealeiloeira.lel.br, bspleiloes.com.br, britesleiloeiro.com.br
+4 | dev:div | ex.: andrealeiloeira.lel.br, bspleiloes.com.br, britesleiloeiro.com.br
+4 | leialeiloes.lel.br | ex.: formulaleiloes.com.br, leialeiloes.com.br, portaldoleiloeiro.com.br
+4 | liveti.net | ex.: formulaleiloes.com.br, leialeiloes.com.br, portaldoleiloeiro.com.br

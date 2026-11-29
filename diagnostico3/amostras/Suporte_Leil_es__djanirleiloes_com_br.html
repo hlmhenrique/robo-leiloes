@@ -1,0 +1,786 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+    
+    <link rel="stylesheet" href="/libs/fontawesome/css/all.min.css">
+    <script type="text/javascript">
+        var isLogado = false;
+    </script>
+
+                
+            <title></title>
+    
+                <link rel="stylesheet" href="/build/app.97754772.css">
+        <style>
+            :root {
+                --main-color-primary: ;
+                --main-color-secondary: #ffffff;
+            }
+            .logo {
+                background-image: url('https://www.darosleiloes.com.br/client/logo-transparent.png');
+            }
+            @media screen and (max-width: 767px) {
+                                .logo {
+                    background-image: url('https://www.darosleiloes.com.br/client/logo-transparent.png');
+                }
+                            }
+        </style>
+    
+    <link rel="stylesheet" href="/build/home.7f01fea9.css">
+
+        
+
+    <!-- HTML5 shim and Respond.js for IE8 support of HTML5 elements and media queries -->
+    <!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
+    <!--[if lt IE 9]>
+    <script src="https://oss.maxcdn.com/html5shiv/3.7.2/html5shiv.min.js"></script>
+    <script src="https://oss.maxcdn.com/respond/1.4.2/respond.min.js"></script>
+    <![endif]-->
+</head>
+<body>
+<header>
+    <div class="center">
+        <div class="cont-logo">
+            <a href="/" class="logo"></a>
+        </div>
+
+        <div class="cont-middle">
+            <div class="cont-left">
+                <div class="menu-mobile show-mobile">
+        <a href="/login" class="btn-auth-mobile">Entrar</a>
+        <a href="/buscador" class="btn-mobile-search">
+        <i class="fa-light fa-magnifying-glass"></i>
+    </a>
+    <a href="/agenda" class="btn-mobile-calendar">
+        <i class="fa-light fa-calendar-check"></i>
+    </a>
+    <a class="btn-mobile-menu">
+        <i class="fa-regular fa-bars closed"></i>
+        <i class="fa-solid fa-times opened"></i>
+    </a>
+
+    <div id="menu-mobile" class="menu-mobile-global">
+        <div class="menu-mobile-content">
+            <div class="auth">
+                                    <a href="https://arrematante.darosleiloes.com.br/#/cadastro" class="btn-auth btn-conta">Criar conta</a>
+                    <a href="/login" class="btn-auth btn-login">Entrar</a>
+                            </div>
+            <h4>Site</h4>
+            <ul class="mobile-categorias">
+                <li>
+                    <a href="/agenda">Agenda</a>
+                </li>
+                <li>
+                    <a href="/quem-somos">Quem Somos</a>
+                </li>
+                <li>
+                    <a href="/fale-conosco">Contato</a>
+                </li>
+            </ul>
+            <h4>Busca por categoria</h4>
+            <ul class="mobile-categorias">
+                                    <li>
+                        <a href="/buscador?categoria=1">Veículos</a>
+                                                    <ul class="m2">
+                                                                    <li>
+                                        <a href="/buscador?subcategoria=8">Carros</a>
+                                    </li>
+                                                            </ul>
+                                            </li>
+                            </ul>
+        </div>
+    </div>
+
+</div>
+                <div class="cont-search">
+                    <form method="get" action="/buscador" id="globalBusca">
+                        <input type="text" name="busca" id="globalBuscaInput" placeholder="O que está buscando?" autocomplete="off">
+                        <button type="submit">
+                            <i class="fa-light fa-magnifying-glass"></i>
+                        </button>
+                    </form>
+                </div>
+
+                <div class="cont-nav">
+                                        <div class="cont-navExplore">
+    <form id="buscadorHeaderForm" method="get" action="/buscador">
+        <div class="row-01">
+            <div class="c-input c-input-ad i-busca">
+                <label for="palavra-chave">Busca por palavra-chave</label>
+                <input id="palavra-chave" type="text" name="busca" value="" placeholder="Buscar por uma palavra específica">
+            </div><!---->
+<!--            <div class="c-input c-input-ad i-id">
+                <label for="palavra-chave">ID</label>
+                <input id="id" type="text" name="id" value="" placeholder="Buscar por uma palavra específica">
+            </div>-->
+
+            <div class="c-input c-input-ad i-categoria">
+                <label for="categoria">Categoria</label>
+                <select id="categoria" name="categoria">
+                    <option value="0" disabled selected>Todas as categorias</option>
+                </select>
+            </div><!---->
+
+            <div class="c-input c-input-ad i-subcategoria">
+                <label for="subcategoria">Subcategoria</label>
+                <select id="subcategoria" name="subcategoria">
+                    <option value="0" disabled selected>Todas as categorias</option>
+                </select>
+            </div><!---->
+
+            <div class="c-input c-input-ad i-estados">
+                <label for="uf">Estados</label>
+                <select id="uf" name="uf">
+                    <option value="0" disabled selected>Todos os estados</option>
+                </select>
+            </div><!---->
+
+            <div class="c-input c-input-ad i-cidades">
+                <label for="cidade">Cidade</label>
+                <select id="cidade" name="cidade">
+                    <option value="0" disabled selected>Todas as cidades</option>
+                </select>
+            </div><!---->
+        </div>
+
+        <div class="row-02">
+            <div class="c-input c-input-ad i-bairros">
+                <label for="bairro">Bairro</label>
+                <select id="bairro" name="bairro">
+                    <option value="0" disabled selected>Todos o bairros</option>
+                </select>
+            </div><!---->
+
+            <div class="c-input c-input-ad i-comitentes">
+                <label for="comitente">Comitente</label>
+                <select name="comitente" id="comitente">
+                    <option value="0" disabled selected>Todos os comitentes</option>
+                </select>
+            </div><!---->
+
+            <div class="c-input-ad c-checkbox">
+                <label>
+                    <input type="checkbox" name="judicial" value="1" >
+                    <span>Judiciais</span>
+                </label>
+
+                <label>
+                    <input type="checkbox" name="extrajudicial" value="1" >
+                    <span>Extrajudiciais</span>
+                </label>
+            </div><!---->
+
+            <div class="c-input c-input-ad i-valores">
+                <div class="v-1">
+                    <label for="valorInicial">Faixa de valor</label>
+                    <input id="valorInicial" type="text" name="valorInicial" placeholder="0,00"  value="">
+                    <small>R$</small>
+                </div>
+
+                <span>até</span>
+
+                <div class="v-2">
+                    <label for="valorFinal" class="label-reset">Faixa de valor</label>
+                    <input id="valorFinal" type="text" name="valorFinal" placeholder="0,00" value="">
+                    <small>R$</small>
+                </div>
+            </div><!---->
+        </div>
+
+        <div class="row-03 row-03-input">
+            <div class="c-input c-input-ad i-id">
+<!--                <label for="palavra-chave">BUSCAR POR ID:</label>-->
+                <input id="id" type="text" name="id" value="" placeholder="Buscar por ID de Lote ou Leilão">
+            </div>
+             <!-- @TODO -->
+            <button type="submit">Pesquisar</button>
+        </div>
+    </form>
+</div>                    
+                    <div class="cont-nav ps-r show-desktop">
+                        <div class="nav-item show-navCategorias">
+                            <a><!--<span>Explore por</span> -->Categorias</a>
+                            <i class="fa-solid fa-chevron-down"></i>
+                        </div>
+
+                        <div class="cont-navCategoria">
+                            <ul class="menu">
+                                                                    <li>
+                                        <a href="/buscador?categoria=1">Veículos</a>
+                                                                                    <ul class="m2">
+                                                                                            <li>
+                                                    <a href="/buscador?subcategoria=8">Carros</a>
+                                                </li>
+                                                                                        </ul>
+                                                                            </li>
+                                                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="cont-nav ps-r">
+                    <div class="nav-item itemLink">
+                        <a href="/quem-somos"><!--<span>Saiba</span> -->Quem Somos</a>
+                    </div>
+
+                    
+                    <div class="cont-navMore">
+                        <ul class="menu">
+                            <li class="nav-home">
+                                <a href="/">Home</a>
+                            </li>
+
+                            <li class="nav-quemSomos">
+                                <a href="#">Quem Somos</a>
+                            </li>
+
+                            <li class="nav-agenda">
+                                <a href="#eventos">Eventos</a>
+                            </li>
+
+                            
+                            <li class="nav-contato">
+                                <a href="/fale-conosco">Fale Conosco</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="cont-right">
+                <div class="cont-actions">
+                    
+                                    </div>
+
+                <div class="cont-auth show-desktop">
+                                            <a href="/login" class="btn-auth btn-login">Entrar</a>
+                    <a href="https://arrematante.darosleiloes.com.br/#/cadastro" class="btn-auth btn-conta">Criar conta</a>
+                                    </div>
+            </div>
+        </div>
+    </div><!-- END Center -->
+</header>
+<section class="section-banner">
+    <div class="slide-home">
+            </div>
+</section><!-- END Section Banner -->
+
+<span style="display: none;">pop</span>
+
+
+
+<section class="section-destaques">
+    <div class="center">
+        <div id="destaque-home-container">
+        
+
+
+
+    <div class="swiper swiper01 cont-cards">
+        <div class="swiper-wrapper">
+                    </div>
+    </div>
+
+
+        </div>
+    </div><!-- END Center -->
+</section><!-- END Section Destaques -->
+
+<section class="optionsFill" id="eventos">
+    <div class="center">
+        <div class="cont-rowOptions">
+                        <ul id="home-nav-cat">
+                <li class="option-01 option-todos" data-tipo="todos">
+                    <a href="?tipo=todos" class="ativo">Todos</a>
+                </li>
+
+                <li class="option-02 option-leilao" data-tipo="leilao">
+                    <a href="?tipo=leilao" class="">Leilão</a>
+                </li>
+
+                <li class="option-03 option-vendaDireta" data-tipo="vendaDireta">
+                    <a href="?tipo=vendaDireta" class="">Venda Direta</a>
+                </li>
+
+                <li class="option-04 option-judicial" data-tipo="judicial">
+                    <a href="?tipo=judicial" class="">Judicial</a>
+                </li>
+
+                <li class="option-05 option-extrajudicial" data-tipo="extrajudicial">
+                    <a href="?tipo=extrajudicial" class="">Extrajudicial</a>
+                </li>
+
+                
+                            </ul>
+
+            <a class="show-more">
+                <i class="fa-solid fa-ellipsis"></i>Mais
+            </a>
+        </div><!---->
+    </div><!-- END Center -->
+</section><!-- END Section Destaques -->
+
+<!--<section class="section-eventos">
+    <div class="center">
+        <h2><span>Próximos</span>&nbsp;eventos</h2>
+    </div>
+</section>-->
+
+<div id="home-eventos">
+<section class="section-eventos">
+    <div class="center">
+        <div class="flex-cards">
+                                
+
+
+
+
+
+            
+                        
+                
+<article class="evento-index-5">
+        <div class="cont-picture">
+        <div class="h-card">
+                                
+            
+                    </div>
+
+        <a href="/eventos/leilao/5/sucata-veiculo-fiat-fiorino-2013/lote">
+                        <img src="https://static.suporteleiloes.com.br/darosleiloescombr/leiloes/5/6a0f49aab6ff4-6a0f49aacad28.jpg" alt="SUCATA veículo Fiat Fiorino, 2013." class="img-evento">
+                    </a>
+    </div>
+
+    <div class="cont-infos">
+        <div class="flex-1">
+            <a href="/eventos/leilao/5/sucata-veiculo-fiat-fiorino-2013/lote">
+                <div class="r1">
+                    <strong class="strong-cod"><span>COD.</span>&nbsp;5 / 1/2026 </strong>
+
+                    <strong class="strong-status status-3">Aberto para lances</strong>
+                </div>
+
+                <h3>SUCATA veículo Fiat Fiorino, 2013.</h3>
+
+                <div class="r2">
+                    <div class="c-left">
+                        <span>Somente online</span>
+                    </div>
+
+                    <div class="c-right">
+                        <!-- @TODO: Correto é fazer loop e ter um efeito de transição entre os comitentes -->
+                        <!-- @TODO: Pensar em uma estratégia para a logomarca ficar elegante aqui, sem fundo. Talvez uma base de logomarcas de comitentes na SL -->
+                                            </div>
+                </div>
+
+                                <ul class="cont-datas">
+                    
+                                        <li class="">
+                        <div class="line-1">
+                            <strong>1º Leilão</strong>
+                        </div>
+
+                            <div class="line-2">
+        <div class="col-line">
+            <strong>Abertura</strong>
+            <span>23/06/2026 13:00</span>
+        </div>
+
+        <div class="col-line cl-2">
+            <strong>Fechamento</strong>
+            <span>21/05/2026 13:00</span>
+        </div>
+    </div>
+                    </li>
+                    
+                                        <li class="">
+                        <div class="line-1">
+                            <strong>2º Leilão</strong>
+                        </div>
+
+                            <div class="line-2">
+        <div class="col-line">
+            <strong>Abertura</strong>
+            <span>23/06/2026 13:05</span>
+        </div>
+
+        <div class="col-line cl-2">
+            <strong>Fechamento</strong>
+            <span>30/06/2026 13:00</span>
+        </div>
+    </div>
+                    </li>
+                    
+                                        <li class="">
+                        <div class="line-1">
+                            <strong>3º Leilão</strong>
+                        </div>
+
+                            <div class="line-2">
+        <div class="col-line">
+            <strong>Abertura</strong>
+            <span>30/06/2026 13:05</span>
+        </div>
+
+        <div class="col-line cl-2">
+            <strong>Fechamento</strong>
+            <span>07/07/2026 13:00</span>
+        </div>
+    </div>
+                    </li>
+                                    </ul>
+                            </a>
+        </div>
+
+        <div class="f-card">
+            <ul class="list-itens">
+                                <li>
+                    <i class="fa-light fa-eye"></i>
+                    <span>2722</span>
+                </li>
+                
+                                                <li>
+                    <i class="fa-light fa-user i-10"></i>
+                    <span>1</span>
+                </li>
+                                
+                                <li>
+                    <i class="fa-light fa-file-pdf"></i>
+                    <span>2</span>
+                </li>
+                
+                                <li>
+                    <i class="fa-light fa-gavel"></i>
+                    <span>0</span>
+                </li>
+                            </ul>
+
+                            <div class="cont-actions">
+                    <a class="show-share"> <!-- @TODO -->
+                        <i class="fa-regular fa-share-nodes"></i>
+                    </a>
+
+                                        <div class="cont-share">
+                        <a href="https://api.whatsapp.com/send?text=SUCATA veículo Fiat Fiorino, 2013. - https://darosleiloes.com.br/eventos/leilao/5/sucata-veiculo-fiat-fiorino-2013/lote" target="_blank">
+                            <i class="fa-brands fa-whatsapp"></i>WhatsApp
+                        </a>
+
+                        <a href="https://www.facebook.com/sharer/sharer.php?u=https://darosleiloes.com.br/eventos/leilao/5/sucata-veiculo-fiat-fiorino-2013/lote" type="_blank">
+                            <i class="fa-brands fa-facebook-f" style="font-size: 12px;"></i>Facebook
+                        </a>
+
+                        <a href="https://twitter.com/intent/tweet?text=SUCATA veículo Fiat Fiorino, 2013.&url=https://darosleiloes.com.br/eventos/leilao/5/sucata-veiculo-fiat-fiorino-2013/lote" target="_blank">
+                            <i class="fa-brands fa-x-twitter"></i>Twitter
+                        </a>
+                        
+                        <a href="/cdn-cgi/l/email-protection#86b9f5f3e4ece3e5f2bbd5d3c5c7d2c7a6f0e3452be5f3eae9a6c0efe7f2a6c0efe9f4efe8e9aaa6b4b6b7b5a8a0e4e9e2ffbbeef2f2f6f5bca9a9e2e7f4e9f5eae3efeae9e3f5a8e5e9eba8e4f4a9e3f0e3e8f2e9f5a9eae3efeae7e9a9b3a9f5f3e5e7f2e7abf0e3efe5f3eae9abe0efe7f2abe0efe9f4efe8e9abb4b6b7b5a9eae9f2e3">
+                            <i class="fa-regular fa-envelopes-bulk"></i>E-mail
+                        </a>
+                    </div>
+
+                    <a class="favico bind-fav-leiloes" data-id="5"> <!-- @TODO -->
+                        <i class="fa-regular fa-star"></i>
+                    </a>
+                </div>
+                    </div>
+    </div>
+</article><!-- END Unique -->                                </div>
+    </div><!-- END Center -->
+</section><!-- END Section Eventos -->
+</div>
+<section class="section-vendedores">
+    <div class="center">
+        <h2>Vendedores</h2>
+
+        
+        <div class="swiper swiper04 cont-cards">
+            <div class="swiper-wrapper">
+                                                        <div class="swiper-slide">
+                        <article>
+                            <a href="/vendedor/1/proximos-eventos">
+                                <div class="cont-icon">
+                                                                            <div class="img-c-fake">
+                                            1 oportunidade
+                                        </div>
+                                                                    </div>
+
+                                <div class="cont-info">
+                                    <h3>PODER JUDICIARIO DO ESTADO DO ESPIRITO SANTO</h3> <!-- @TODO: Limitar uma linha -->
+                                </div>
+                            </a>
+                        </article>
+                    </div><!-- END Unique -->
+                                                </div>
+        </div>
+    </div><!-- END Center -->
+</section><!-- END Section Vendedores -->
+
+<section class="section-newsletter">
+    <div class="center">
+        <div class="c-left">
+            <h4>Fique por dentro de todas as <strong>oportunidades</strong></h4>
+            <p>Receba notificações em tempo real sobre os melhores leilões. Não perca a chance de arrematar bens exclusivos com preços incríveis. Acompanhe os lotes, faça seus lances e garanta as melhores ofertas!</p>
+
+            <div class="show-social">
+                
+                            </div>
+        </div>
+
+        <div class="c-right">
+            <h3>Cadastre-se na nossa&nbsp;<br><strong>Newsletter</strong></h3>
+            <form method="post" action="/send-newsletter">
+                <input type="hidden" name="_token" value="4031fb66eb38d2133508ef8d0f2d.u3Lbiu6fDOgy6R1wtbEc2VfguprzAfHZemvykuw1ZzE.6Bai4LflerpznF8E--J1uzGBwq7EOYKcLF-k6qNkPnL4AYzoifVcjUe_RA">
+                <div class="cont-input">
+                    <input id="news-nome" type="text" name="nome" placeholder="Nome" required>
+                </div>
+
+                <div class="cont-input">
+                    <input id="news-email" type="email" name="email" placeholder="E-mail" required>
+                </div>
+
+                <div class="cont-input">
+                    <input id="news-telefone" type="text" name="celular" placeholder="WhatsApp" class="br_celphones">
+                </div>
+
+                <button type="submit">Enviar</button>
+            </form>
+        </div>
+    </div><!-- END Center -->
+</section><!-- END Section Newsletter -->
+
+    <div class="c-left-whats">
+        <a href="https://wa.me/55" target="_blank">
+            <img src="/build/images/whats.22d66ffd.png">
+        </a>
+    </div>
+
+    <div class="c-right-whats">
+        <a href="https://wa.me/55" target="_blank">
+            <span>Precisa de ajuda?</span>
+            <small>Entre em contato conosco.</small>
+        </a>
+    </div>
+
+<footer>
+    <div class="center">
+        <div class="row-1">
+            <div class="c-left">
+                <div class="cont-logoFooter">
+                    <a href="/" class="logo-footer" style="background-image: url('https://www.darosleiloes.com.br/client/logo-transparent.png');"></a>
+                </div>
+            </div>
+
+            <div class="c-right">
+                <div class="col col-01">
+                    <h6>Institucional</h6>
+
+                    <ul class="ul-footer">
+                        <li class="lf-01">
+                            <a href="/quem-somos">Quem Somos</a>
+                        </li>
+
+                        <li class="lf-02">
+                            <a href="/duvidas-frequentes">Dúvidas Frequentes</a>
+                        </li>
+
+                        <li class="lf-03">
+                            <a href="/imprensa">Imprensa</a>
+                        </li>
+
+                        <li class="lf-04">
+                            <a href="/legislacao">Legislação</a>
+                        </li>
+                    </ul>
+                </div><!-- END Col 01 -->
+
+                <div class="col col-02">
+                    <h6>Leilões</h6>
+
+                    <ul class="ul-footer">
+                        <li class="lf-05">
+                            <a href="/leiloes-judiciais">Judiciais</a>
+                        </li>
+
+                        <li class="lf-06">
+                            <a href="/leiloes-extrajudiciais">Extrajudiciais</a>
+                        </li>
+
+                        <li class="lf-07">
+                            <a href="/agenda">Agenda</a>
+                        </li>
+
+                        <li class="lf-08">
+                            <a href="https://arrematante.darosleiloes.com.br/#/live">Auditório virtual</a>
+                        </li>
+                    </ul>
+                </div><!-- END Col 02 -->
+
+                <div class="col col-03">
+                    <h6>Contato</h6>
+
+                    <ul class="ul-footer">
+                        <li class="lf-09">
+                            <a href="/fale-conosco">Fale Conosco</a>
+                        </li>
+
+                        <li class="lf-10">
+                            <a href="/trabalhe-conosco">Trabalhe Conosco</a>
+                        </li>
+                    </ul>
+                </div><!-- END Col 03 -->
+
+                <div class="col col-04">
+                                            <a href="https://wa.me/55" target="_blank" class="a1">
+                            
+                            <i class="fa-brands fa-whatsapp"></i>
+                        </a>
+                    
+                                                                                                <a href="tel:" class="a1" style="margin-top: 8px;">
+                                
+                                                                    <i class="fa-solid fa-phone" style="font-size: 14px;"></i>
+                                                            </a>
+                                            
+                    <br>
+
+                                                                                                <a href="/cdn-cgi/l/email-protection#bc" class="a2"></a>
+                                            
+                    <br>
+
+                    <p class="p1">&nbsp;<br></p>
+
+                    <p class="p2">
+                        <strong>Leiloeiro Oficial</strong>
+                        
+                    </p>
+
+                    <div class="logo-desenvolvimento">
+                        <a href="https://www.suporteleiloes.com.br" class="logo-sl" target="_blank">Suporte Leilões</a>
+                    </div>
+                </div><!-- END Col 04 -->
+            </div>
+        </div><!---->
+
+        <div class="row-2">
+            <div class="f-left">
+                <p class="copy">&copy; 2026-present - Todos os direitos reservados</p>
+
+                <a href="/politica-de-privacidade">Política de Privacidade</a>
+                <a href="/aviso-de-cookies">Aviso de Cookies</a>
+                <a href="/termos-uso">Termos de Uso</a>
+            </div>
+
+            <div class="f-right">
+                <ul class="lista-social">
+                                        <li>
+                        <a href="" target="_blank">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+                    </li>
+                    
+                    
+                                            <li>
+                            <a href="" target="_blank">
+                                <i class="fa-brands fa-facebook-f"></i>
+                            </a>
+                        </li>
+                    
+                                    </ul>
+            </div>
+        </div><!---->
+    </div><!-- END Center -->
+</footer>
+<section class="cont-cookies cookie ativo" id="cookie-banner">
+    <div class="c-left">
+        <h5>Aviso de cookies</h5>
+
+        <p>Utilizamos cookies para que o site possa funcionar, para melhorar a sua navegação, personalizar conteúdo
+            apresentado a você, bem como para obter informações estatísticas sobre o uso do site. Saiba mais no <a
+                    href="/aviso-de-cookies">Aviso de Cookies</a></p>
+    </div>
+
+    <div class="c-right">
+        <a class="a-aceite" id="aceitarTodosCookies">Aceitar todos os cookies</a>
+        <a id="btnCookieDef" href="#" class="a-preferencias">Preferências de cookies</a>
+    </div>
+</section>
+
+<section class="cont-cookies definicoes" id="cookie-config">
+    <div class="c-left">
+        <h5>Configurações de cookies</h5>
+
+        <form id="cookie-form">
+            <div class="cookie-form-item">
+                <label>
+                    <input type="checkbox" checked disabled>
+                    Cookies Essenciais (obrigatórios)
+                </label>
+            </div>
+            <div class="cookie-form-item">
+                <label>
+                    <input type="checkbox" checked id="analytics">
+                    Cookies de Análise (Google Analytics, etc)
+                </label>
+            </div>
+            <div class="cookie-form-item">
+                <label>
+                    <input type="checkbox" checked id="marketing">
+                    Cookies de Marketing (Remarketing, Facebook Ads, etc)
+                </label>
+            </div>
+            <div class="cookie-buttons">
+                <button type="button" id="preferenciaCookiesBtn">Salvar Preferências</button>
+                <a href="#" class="fechar-janela-cookies">Cancelar</a>
+            </div>
+        </form>
+    </div>
+</section>
+<section class="modal-redirectLeilao">
+	<div class="fundo"></div>
+
+	<div class="cont-redirectLeilao">
+		<div class="bg-panel">
+			<h6>Redirecionamento de site</h6>
+
+			<h5>Atenção:</h5>
+			<p>Você será redirecionado para o site responsável pelo leilão solicitado.</p>
+			<p>Sendo assim, para participar deste leilão, será necessário cadastrar-se e habilitar-se no site de destino.</p>
+
+			<div class="flex-actions">
+				<span class="cta cta-cancele">Cancelar</span>
+				<a class="cta btn-action">Continuar</a>
+			</div>
+		</div>
+	</div>
+</section>
+
+
+        <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script type="text/javascript">
+                    var SL_USER = null;
+            </script>
+    <script src="/build/runtime.7576e7bf.js"></script><script src="/build/0.a11e63ec.js"></script><script src="/build/1.6edd98df.js"></script><script src="/build/app.c60458b6.js"></script>
+    <link rel="stylesheet" href="/css/extra.css?version=1778556634">
+        <script type="text/javascript">
+        (function (d,w,s,e) {var z = d.createElement(s);z.src = e;z.async = true;d.body.appendChild(z);})(document,window,'script', 'https://static.suporteleiloes.com.br/stats/client.js');
+                var stat = function (entity, entityId, event = null) {
+            try {
+                if (!event) {
+                    event = SL_EVENT_TYPES.LOAD_PAGE
+                }
+                /* eslint-disable */
+                SLEventClient && SLEventClient(event, entity, entityId, window && window.location.href || document && document.URL, SL_USER ? SL_USER.id : null)
+            } catch (e) {
+                console.error(e)
+            }
+        }
+    </script>
+
+    <script type="text/javascript">
+        var isHome = true
+    </script>
+    <script src="/build/home.9dc395e4.js"></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"f6cf7d57ba7a49fd96bf2f29f47fa6d0","r":1,"spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>
