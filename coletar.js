@@ -5,14 +5,14 @@ const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/
 const dormir = (ms) => new Promise((r) => setTimeout(r, ms));
 
 // ---------- MARCAS E MODELOS ----------
-const MARCAS = ['Mercedes-Benz', 'Mercedes Benz', 'Land Rover', 'Alfa Romeo', 'Royal Enfield', 'Harley Davidson', 'Harley-Davidson', 'Caoa Chery', 'Caoa-Chery', 'Rolls-Royce', 'Chevrolet', 'Volkswagen', 'Mitsubishi', 'Mercedes', 'Peugeot', 'Citroën', 'Citroen', 'Hyundai', 'Renault', 'Renalt', 'Renaut', 'Kawasaki', 'Triumph', 'Harley', 'Shineray', 'Jincheng', 'Haojian', 'Kasinski', 'Sundown', 'Avelloz', 'Ssangyong', 'Maserati', 'Chrysler', 'Porsche', 'Jaguar', 'Toyota', 'Suzuki', 'Yamaha', 'Nissan', 'Subaru', 'Troller', 'Agrale', 'Iveco', 'Scania', 'Volvo', 'Honda', 'Fiat', 'Ford', 'Jeep', 'Audi', 'Dafra', 'Lexus', 'Chery', 'Caoa', 'Lifan', 'Dodge', 'Mazda', 'Tesla', 'Ducati', 'Aprilia', 'Piaggio', 'Vespa', 'Effa', 'Mini', 'BMW', 'BYD', 'JAC', 'GWM', 'Kia', 'Ram', 'GM', 'VW', 'DAF', 'MAN', 'Volks'];
-const ALIAS = { gm: 'Chevrolet', vw: 'Volkswagen', volks: 'Volkswagen', mercedes: 'Mercedes-Benz', 'mercedes benz': 'Mercedes-Benz', 'caoa-chery': 'Caoa Chery', 'caoa chery': 'Caoa Chery', chery: 'Caoa Chery', caoa: 'Caoa Chery', renalt: 'Renault', renaut: 'Renault', harley: 'Harley-Davidson', 'harley davidson': 'Harley-Davidson', citroen: 'Citroën', kia: 'Kia', bmw: 'BMW', byd: 'BYD', jac: 'JAC', gwm: 'GWM', daf: 'DAF', man: 'MAN' };
+const MARCAS = ['M.Benz', 'M. Benz', 'MBenz', 'Volkswagem', 'Volksbus', 'Marcopolo', 'Bajaj', 'Kymco', 'MMC', 'Mercedes-Benz', 'Mercedes Benz', 'Land Rover', 'Alfa Romeo', 'Royal Enfield', 'Harley Davidson', 'Harley-Davidson', 'Caoa Chery', 'Caoa-Chery', 'Rolls-Royce', 'Chevrolet', 'Volkswagen', 'Mitsubishi', 'Mercedes', 'Peugeot', 'Citroën', 'Citroen', 'Hyundai', 'Renault', 'Renalt', 'Renaut', 'Kawasaki', 'Triumph', 'Harley', 'Shineray', 'Jincheng', 'Haojian', 'Kasinski', 'Sundown', 'Avelloz', 'Ssangyong', 'Maserati', 'Chrysler', 'Porsche', 'Jaguar', 'Toyota', 'Suzuki', 'Yamaha', 'Nissan', 'Subaru', 'Troller', 'Agrale', 'Iveco', 'Scania', 'Volvo', 'Honda', 'Fiat', 'Ford', 'Jeep', 'Audi', 'Dafra', 'Lexus', 'Chery', 'Caoa', 'Lifan', 'Dodge', 'Mazda', 'Tesla', 'Ducati', 'Aprilia', 'Piaggio', 'Vespa', 'Effa', 'Mini', 'BMW', 'BYD', 'JAC', 'GWM', 'Kia', 'Ram', 'GM', 'VW', 'DAF', 'MAN', 'Volks', 'Caio'];
+const ALIAS = { 'm.benz': 'Mercedes-Benz', 'm. benz': 'Mercedes-Benz', mbenz: 'Mercedes-Benz', volkswagem: 'Volkswagen', volksbus: 'Volkswagen', mmc: 'Mitsubishi', gm: 'Chevrolet', vw: 'Volkswagen', volks: 'Volkswagen', mercedes: 'Mercedes-Benz', 'mercedes benz': 'Mercedes-Benz', 'caoa-chery': 'Caoa Chery', 'caoa chery': 'Caoa Chery', chery: 'Caoa Chery', caoa: 'Caoa Chery', renalt: 'Renault', renaut: 'Renault', harley: 'Harley-Davidson', 'harley davidson': 'Harley-Davidson', citroen: 'Citroën', kia: 'Kia', bmw: 'BMW', byd: 'BYD', jac: 'JAC', gwm: 'GWM', daf: 'DAF', man: 'MAN' };
 const MODELOS_POR_MARCA = {
   Volkswagen: ['gol', 'voyage', 'fox', 'polo', 'saveiro', 'parati', 'santana', 'kombi', 'golf', 'jetta', 'amarok', 'virtus', 'nivus', 'tcross', 't-cross', 'tiguan', 'passat', 'fusca', 'crossfox', 'spacefox', 'quantum', 'brasilia', 'taos', 'delivery', 'constellation'],
   Fiat: ['uno', 'palio', 'siena', 'strada', 'mobi', 'argo', 'toro', 'fiorino', 'doblo', 'punto', 'bravo', 'idea', 'linea', 'cronos', 'weekend', 'stilo', 'tempra', 'elba', 'fastback', 'pulse', 'ducato', 'freemont'],
   Chevrolet: ['onix', 'prisma', 'celta', 'corsa', 'classic', 'astra', 'vectra', 'cobalt', 'spin', 's10', 'tracker', 'montana', 'agile', 'meriva', 'zafira', 'kadett', 'opala', 'chevette', 'camaro', 'cruze', 'equinox', 'captiva', 'blazer', 'silverado', 'trailblazer', 'sonic', 'omega'],
   Ford: ['fiesta', 'ka', 'focus', 'fusion', 'ecosport', 'ranger', 'courier', 'escort', 'verona', 'belina', 'edge', 'territory', 'maverick', 'f-250', 'f250', 'cargo', 'transit', 'mustang'],
-  Honda: ['civic', 'hrv', 'hr-v', 'crv', 'cr-v', 'accord', 'wrv', 'wr-v', 'cg', 'biz', 'bros', 'nxr', 'xre', 'pcx', 'cb', 'titan', 'xr', 'cbr', 'cbx', 'lead', 'elite', 'sh', 'nc'],
+  Honda: ['pop', 'civic', 'hrv', 'hr-v', 'crv', 'cr-v', 'accord', 'wrv', 'wr-v', 'cg', 'biz', 'bros', 'nxr', 'xre', 'pcx', 'cb', 'titan', 'xr', 'cbr', 'cbx', 'lead', 'elite', 'sh', 'nc'],
   Toyota: ['hilux', 'corolla', 'etios', 'yaris', 'sw4', 'camry', 'rav4', 'bandeirante', 'prius'],
   Renault: ['sandero', 'logan', 'duster', 'kwid', 'clio', 'megane', 'captur', 'fluence', 'master', 'symbol', 'oroch', 'kangoo', 'scenic'],
   Hyundai: ['hb20', 'hb20s', 'creta', 'tucson', 'ix35', 'i30', 'azera', 'santa', 'hr', 'veloster', 'elantra'],
@@ -21,6 +21,8 @@ const MODELOS_POR_MARCA = {
   Citroën: ['c3', 'c4', 'c5', 'xsara', 'aircross', 'jumper', 'berlingo'],
   Jeep: ['renegade', 'compass', 'commander', 'wrangler', 'cherokee'],
   Yamaha: ['factor', 'fazer', 'ybr', 'xtz', 'lander', 'nmax', 'crypton', 'mt-03', 'mt-07', 'mt-09', 'tenere', 'xj6', 'fz25', 'fluo', 'neo'],
+  'Mercedes-Benz': ['sprinter', 'atron', 'axor', 'actros', 'accelo', 'atego', 'classe', 'vito'],
+  Marcopolo: ['volare', 'paradiso', 'viaggio', 'torino'],
   Suzuki: ['intruder', 'gsx', 'burgman', 'yes', 'hayabusa', 'bandit', 'vstrom', 'v-strom']
 };
 const MODELO_PARA_MARCA = {};
@@ -42,15 +44,23 @@ function bonitoModelo(m) {
   return /[\d\-]/.test(t) ? t.toUpperCase() : t[0].toUpperCase() + t.slice(1).toLowerCase();
 }
 function marcaModeloDoTitulo(titulo) {
-  const t = limpar(titulo);
+  const t = limpar(titulo).replace(/\b(marca\s*\/\s*modelo|marca|modelo)\s*:?\s*/gi, '');
   for (const m of MARCAS) {
-    const re = new RegExp('(?:^|[\\s/\\-\\\\])' + m.replace(/[-]/g, '\\-') + '(?:\\s*[/\\-\\\\]\\s*|\\s+)([A-Za-z0-9\\-\\.]+)', 'i');
+    const re = new RegExp('(?:^|[\\s/\\-\\\\])' + m.replace(/[.*+?^${}()|[\]\\\-]/g, '\\$&') + '(?:\\s*[/\\-\\\\]\\s*|\\s+)([A-Za-z0-9\\-\\.]+)', 'i');
     const x = t.match(re);
     if (x) return [bonitoMarca(m), bonitoModelo(x[1])];
   }
+  // marca no fim do título (ex.: "CG150 FAN ESDI - HONDA, 2011")
+  for (const m of MARCAS) {
+    if (m.length <= 4 || /^mini$/i.test(m)) continue;
+    if (new RegExp('(?:^|[\\s/\\-])' + m.replace(/[.*+?^${}()|[\]\\\-]/g, '\\$&') + '(?=[\\s,;.)]|$)', 'i').test(t)) return [bonitoMarca(m), bonitoModelo(t.split(/[\s,]+/)[0])];
+  }
   // sem marca no título: tenta reconhecer pelo modelo (ex.: "GOL CL" -> Volkswagen)
   const palavras = t.toLowerCase().replace(/[^a-z0-9\- ]/g, ' ').split(/\s+/).filter(Boolean).slice(0, 8);
-  for (const w of palavras) if (MODELO_PARA_MARCA[w]) return [MODELO_PARA_MARCA[w], bonitoModelo(w)];
+  for (const w of palavras) {
+    const k = MODELO_PARA_MARCA[w] ? w : w.replace(/\d+[a-z]*$/, '');
+    if (k && MODELO_PARA_MARCA[k]) return [MODELO_PARA_MARCA[k], bonitoModelo(w)];
+  }
   return ['', ''];
 }
 function anoDoTitulo(titulo) {
@@ -102,6 +112,7 @@ function classificarSuperbid(p) {
   if (!/carros|caminh/.test(tipo) && (/\bcodigo:? ?\d{6,}/.test(titulo) || (titulo.match(/;/g) || []).length >= 2)) return '';
   const PARTE_NO_INICIO = /^(\d+ |uma |um |jogo de |kit de |lote de )?(pneu|pneus|roda|rodas|peca|pecas|capacete|bateria|escapamento|cambio|cabine|eixo|chicote)/;
   if (/carros/.test(tipo)) {
+    if (/cota de consorcio/.test(titulo)) return '';
     if (RE_PECAS.test(cs) || PARTE_NO_INICIO.test(inicio)) return 'Peças, Reboques e Acessórios';
     if (RE_QUADRI.test(cs) || RE_QUADRI.test(inicio)) return 'Quadriciclos e Outros Veículos';
     if (/sucata/.test(sub) || /\bsucata\b/.test(titulo)) return 'Sucatas de Veículos';
@@ -137,6 +148,14 @@ function classificarSuperbid(p) {
 }
 const VEICULOS = ['Carros', 'Motos', 'Utilitários', 'Caminhões e Ônibus', 'Quadriciclos e Outros Veículos', 'Sucatas de Veículos'];
 
+// ---------- PERÍODO ----------
+// Só entram leilões que terminam de hoje até DIAS_A_FRENTE dias. Para mudar, troque o número abaixo.
+// Use 0 para NÃO limitar (traz todos os leilões abertos).
+const DIAS_A_FRENTE = 0;
+const HOJE = new Date(Date.now() - 3 * 3600e3).toISOString().slice(0, 10); // data de hoje no Brasil (UTC-3)
+const DATA_LIMITE = DIAS_A_FRENTE ? new Date(Date.now() - 3 * 3600e3 + DIAS_A_FRENTE * 86400e3).toISOString().slice(0, 10) : '9999-12-31';
+const LIMITE_MS = DIAS_A_FRENTE ? Date.parse(DATA_LIMITE + 'T23:59:59-03:00') : Infinity;
+const MARCAS_CONHECIDAS = new Set(MARCAS.map((m) => bonitoMarca(m)));
 // ---------- LEILO ----------
 const TIPOS_LEILO = { Carros: 'Carros', Motos: 'Motos', Utilitarios: 'Utilitários' };
 async function coletarLeilo(log) {
@@ -156,12 +175,19 @@ async function coletarLeilo(log) {
       if (!r.ok) { log.push(`Leilo ${tipo}: HTTP ${r.status}`); break; }
       const lista = await r.json();
       if (!Array.isArray(lista) || lista.length === 0) break;
+      let todosDepois = true;
       for (const x of lista) {
+        const dFim = String(x.dataFim || '').slice(0, 10);
+        if (!dFim || dFim <= DATA_LIMITE) todosDepois = false;
+        if (dFim && (dFim > DATA_LIMITE || dFim < HOJE)) continue;
         if (x.tipoDocumento && x.tipoDocumento !== 'lote') continue;
         const v = x.veiculo || {};
         const loc = x.localizacao || {};
         let [marca, modelo] = [bonitoMarca(v.infocarMarca), bonitoModelo(String(v.infocarModelo || '').split(' ')[0])];
-        if (!marca) [marca, modelo] = marcaModeloDoTitulo(x.nome);
+        if (!marca || !MARCAS_CONHECIDAS.has(marca)) {
+          [marca, modelo] = marcaModeloDoTitulo(limpar(v.infocarMarca) + ' ' + limpar(v.infocarModelo));
+          if (!marca) [marca, modelo] = marcaModeloDoTitulo(x.nome);
+        }
         itens.push({
           marca, modelo, estado: loc.estado || '', cidade: bonitaCidade(loc.cidade),
           data: String(x.dataFim || '').slice(0, 10),
@@ -175,7 +201,7 @@ async function coletarLeilo(log) {
           ano: v.anoModelo || anoDoTitulo(x.nome)
         });
       }
-      if (lista.length < 36) break;
+      if (lista.length < 36 || todosDepois) break;
       await dormir(300);
     }
   }
@@ -199,11 +225,14 @@ async function paginarSuperbid(filtro, rotulo, log, itens, tax, maxPaginas, opc)
     } catch (e) { log.push(`Superbid ${rotulo} pág ${pagina}: erro ${String(e).slice(0, 80)}`); break; }
     if (total === null) { total = d.total; if (!opc.quieto) log.push(`Superbid ${rotulo}: total informado ${d.total}`); if (opc.quieto && d.total > 9900) log.push(`Superbid ${rotulo}: ${d.total} itens (acima do limite de 10 mil)`); }
     const ofertas = d.offers || [];
+    let todosDepois = ofertas.length > 0;
     for (const o of ofertas) {
+      if (!(o.endDateTime && o.endDateTime > LIMITE_MS)) todosDepois = false;
       if (opc.lojas && o.store && o.store.id) opc.lojas.set(o.store.id, o.store.name || '');
       const st = o.offerStatus || {};
       if (st.closed || st.sold || st.removed || st.closedToBids) continue; // lote já encerrado
       if (o.endDateTime && o.endDateTime < Date.now()) continue; // prazo já passou
+      if (o.endDateTime && o.endDateTime > LIMITE_MS) continue; // fora da janela de dias
       const p = o.product || {};
       const categoria = classificarSuperbid(p);
       if (tax) {
@@ -230,6 +259,7 @@ async function paginarSuperbid(filtro, rotulo, log, itens, tax, maxPaginas, opc)
       });
     }
     if (ofertas.length < 100) break;
+    if (todosDepois && ordem === 'endDate:asc') break; // o resto termina depois da janela
     if (pagina === maxPaginas && !opc.quieto) log.push(`Superbid ${rotulo}: parou na página ${maxPaginas} (limite)`);
     await dormir(200);
   }
@@ -240,9 +270,9 @@ async function coletarSuperbid(log) {
   const tax = {};
   const lojas = new Map();
   // 1) as 10 mil ofertas que terminam primeiro e as 10 mil que terminam por último (limite do Superbid por busca)
-  await paginarSuperbid('', 'todas (mais próximas)', log, itens, tax, 100, { lojas, ordem: 'endDate:asc' });
-  await paginarSuperbid('', 'todas (mais distantes)', log, itens, null, 100, { lojas, ordem: 'endDate:desc' });
+  await paginarSuperbid('', 'todas', log, itens, tax, 100, { lojas, ordem: 'endDate:asc' });
   // 2) categorias já verificadas
+  if (!DIAS_A_FRENTE) await paginarSuperbid('', 'todas (mais distantes)', log, itens, null, 100, { lojas, ordem: 'endDate:desc' });
   await paginarSuperbid('product.productType.description:carros-motos', 'carros-motos', log, itens, null, 100, { lojas });
   await paginarSuperbid('product.productType.description:caminhoes-onibus', 'caminhoes-onibus', log, itens, null, 100, { lojas });
   await paginarSuperbid('product.productType.description:imoveis', 'imoveis', log, itens, null, 100, { lojas });
@@ -250,7 +280,6 @@ async function coletarSuperbid(log) {
   log.push(`Superbid: ${lojas.size} lojas encontradas`);
   for (const [id] of Array.from(lojas.entries())) {
     const tot = await paginarSuperbid('stores.id:' + id, 'loja ' + id, log, itens, null, 100, { quieto: true });
-    if (tot > 9900) await paginarSuperbid('stores.id:' + id, 'loja ' + id + ' (ordem inversa)', log, itens, null, 100, { quieto: true, ordem: 'endDate:desc' });
   }
   const linhas = Object.entries(tax).sort((a, b) => b[1].n - a[1].n).map(([k, v]) => `${v.n}\t${k}\t=> ${v.cat}\t(ex.: ${v.ex})`);
   fs.mkdirSync('dados', { recursive: true });
@@ -267,11 +296,12 @@ function csv(itens) {
 }
 
 async function principal() {
-  const log = [];
+  const log = [DIAS_A_FRENTE ? `Período: de ${HOJE} até ${DATA_LIMITE} (${DIAS_A_FRENTE} dias)` : 'Período: sem limite de data'];
   let todos = [];
   for (const [nome, fn] of [['Leilo', coletarLeilo], ['Superbid', coletarSuperbid]]) {
     try { todos = todos.concat(await fn(log)); } catch (e) { log.push(`${nome}: ERRO ${String(e).slice(0, 200)}`); }
   }
+  todos = todos.filter((i) => !i.data || i.data <= DATA_LIMITE);
   const vistos = new Set();
   todos = todos.filter((i) => i.link && !vistos.has(i.link) && vistos.add(i.link));
   const porCat = {};
