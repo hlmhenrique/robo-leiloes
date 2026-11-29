@@ -292,7 +292,9 @@ function tipoLeilaoGenerico(judicial, quem, texto, categoria) {
   return T_EXTRA;
 }
 
-// ---------- LEILOTECH (sites de leiloeiros que usam a plataforma Leilotech) ----------
+// ---------- LEILOTECH: DESLIGADO ----------
+// Os sites Leilotech assinam cada pedido com uma chave que só a própria página recebe (proteção contra robôs).
+// Não reproduzimos essa assinatura; por isso esta função não é chamada.
 function dominiosDaPlataforma(nome) {
   try {
     return fs.readFileSync('diagnostico3/sites.csv', 'utf8').split(/\r?\n/).slice(1)
@@ -442,10 +444,13 @@ function csv(itens) {
 async function principal() {
   const log = [DIAS_A_FRENTE ? `Período: de ${HOJE} até ${DATA_LIMITE} (${DIAS_A_FRENTE} dias)` : 'Período: sem limite de data'];
   let todos = [];
-  for (const [nome, fn] of [['Leilo', coletarLeilo], ['Leilotech', coletarLeilotech], ['Superbid', coletarSuperbid]]) {
+  for (const [nome, fn] of [['Leilo', coletarLeilo], ['Superbid', coletarSuperbid]]) {
     try { todos = todos.concat(await fn(log)); } catch (e) { log.push(`${nome}: ERRO ${String(e).slice(0, 200)}`); }
   }
   todos = todos.filter((i) => !i.data || i.data <= DATA_LIMITE);
+  const semFoto = todos.filter((i) => !String(i.imagem || '').trim()).length;
+  todos = todos.filter((i) => String(i.imagem || '').trim()); // só entram itens com foto
+  log.push(`Itens sem foto descartados: ${semFoto}`);
   const vistos = new Set();
   todos = todos.filter((i) => i.link && !vistos.has(i.link) && vistos.add(i.link));
   const porCat = {};
