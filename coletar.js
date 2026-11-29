@@ -146,6 +146,51 @@ function classificarSuperbid(p) {
   if (generico && RE_CASA.test(CS)) return 'Casa e Decoração';
   return '';
 }
+
+// ---------- TIPO DE LEILÃO ----------
+const T_JUDICIAL = 'Judicial';
+const T_PUBLICO = 'Público / Administrativo (prefeituras)';
+const T_ORGAOS = 'Órgãos públicos (Detran, Junta Comercial…)';
+const T_DIRETA = 'Venda direta';
+const T_RECUP = 'Recuperado de financiamento';
+const T_EXTRA = 'Extrajudicial / Empresas';
+const RE_SEGURADORA = /(seguro|seguradora|sinistr)/;
+const RE_FINANC = /(banco|financeira|financiamento|financiamentos|sicoob|sicredi|bradesco|santander|itau|omni|\bbv\b|creditas|cooperativa de credito|consorcio|leasing|arrendamento|cnh|servicos financeiros|gm fleet|stellantis)/;
+const RE_PUBLICO = /(prefeitura|municipio|municipal|camara municipal|camara de vereadores)/;
+const RE_ORGAOS = /(detran|departamento estadual de transito|junta comercial|jucesp|jucemg|jucerja|jucepar|receita federal|policia|\bprf\b|exercito|marinha|aeronautica|ministerio|governo do estado|governo federal|secretaria de estado|secretaria da fazenda|tribunal de contas|correios|autarquia|universidade|\binss\b|uniao federal|empresa publica|fundacao|superintendencia|estado d[eoa]s? )/;
+function montaDoTexto(t, padrao) {
+  if (/grande monta/.test(t)) return 'Sinistrado - Grande monta';
+  if (/(media|media) monta|monta media/.test(t)) return 'Sinistrado - Média monta';
+  if (/pequena monta/.test(t)) return 'Sinistrado - Pequena monta';
+  if (/sucata/.test(t)) return 'Sinistrado - Sucata';
+  return padrao || 'Sinistrado - Monta não informada';
+}
+function tipoLeilaoSuperbid(o, categoria, p) {
+  const a = o.auction || {};
+  const subs = (a.subMarketplaces || []).map((x) => norm(x.subMarketplaceDesc)).join(' ');
+  const quem = norm([o.seller && o.seller.name, o.manager && o.manager.name, o.store && o.store.name, a.desc].join(' | '));
+  const texto = norm([p.shortDesc, a.desc, o.offerDescription && o.offerDescription.offerDescription].join(' ').slice(0, 2500));
+  const veiculo = VEICULOS.includes(categoria);
+  if (/judicial/.test(subs) || (p.judicial && p.judicial.processNumber) || (o.seller && o.seller.courtId) || /tribunal de justica|justica federal|vara (civel|do trabalho|federal)/.test(quem)) return T_JUDICIAL;
+  if (/venda direta/.test(norm(a.modalityDesc) + ' ' + subs) || o.isShopping || o.shoppingOfferType) return T_DIRETA;
+  if (veiculo && (categoria === 'Sucatas de Veículos' || /sinistr|recuperad[oa] de seguradora/.test(texto) || RE_SEGURADORA.test(quem))) return montaDoTexto(texto, categoria === 'Sucatas de Veículos' ? 'Sinistrado - Sucata' : '');
+  if (RE_FINANC.test(quem) || /recuperad[oa] de financiamento|retomad[oa]|busca e apreensao|alienacao fiduciaria/.test(texto)) return T_RECUP;
+  if (RE_PUBLICO.test(quem) || /prefeitura/.test(texto)) return T_PUBLICO;
+  if (RE_ORGAOS.test(quem) || /detran|receita federal|policia rodoviaria/.test(texto)) return T_ORGAOS;
+  return T_EXTRA;
+}
+function tipoLeilaoLeilo(x, categoria) {
+  const v = x.veiculo || {};
+  const quem = norm([x.comitente && x.comitente.nome, x.leilao && x.leilao.nome, v.retomada].join(' | '));
+  if (/judicial/.test(quem) || (x.leilao && x.leilao.dataPrimeiraPraca)) return T_JUDICIAL;
+  if (x.somenteBuyNowProposta || /venda direta/.test(quem)) return T_DIRETA;
+  if (categoria === 'Sucatas de Veículos') return 'Sinistrado - Sucata';
+  if (/seguradora|sinistr/.test(quem) || RE_SEGURADORA.test(norm(x.comitente && x.comitente.nome))) return montaDoTexto(norm(x.nome));
+  if (RE_FINANC.test(quem) || /financ|retomad/.test(norm(v.retomada))) return T_RECUP;
+  if (RE_PUBLICO.test(quem)) return T_PUBLICO;
+  if (RE_ORGAOS.test(quem)) return T_ORGAOS;
+  return T_EXTRA;
+}
 const VEICULOS = ['Carros', 'Motos', 'Utilitários', 'Caminhões e Ônibus', 'Quadriciclos e Outros Veículos', 'Sucatas de Veículos'];
 
 // ---------- PERÍODO ----------
@@ -157,7 +202,7 @@ const DATA_LIMITE = DIAS_A_FRENTE ? new Date(Date.now() - 3 * 3600e3 + DIAS_A_FR
 const LIMITE_MS = DIAS_A_FRENTE ? Date.parse(DATA_LIMITE + 'T23:59:59-03:00') : Infinity;
 const MARCAS_CONHECIDAS = new Set(MARCAS.map((m) => bonitoMarca(m)));
 // ---------- LEILO ----------
-const TIPOS_LEILO = { Carros: 'Carros', Motos: 'Motos', Utilitarios: 'Utilitários' };
+const TIPOS_LEILO = { Carros: 'Carros', Motos: 'Motos', Utilitarios: 'Utilitários', Sucatas: 'Sucatas de Veículos', Pesados: 'Caminhões e Ônibus' };
 async function coletarLeilo(log) {
   const itens = [];
   for (const tipo of Object.keys(TIPOS_LEILO)) {
@@ -198,7 +243,9 @@ async function coletarLeilo(log) {
           valor: x.valor && x.valor.minimo ? x.valor.minimo : '',
           fonte: 'Leilo',
           categoria: (TIPOS_LEILO[tipo] === 'Motos' && RE_QUADRI.test(norm(x.nome))) ? 'Quadriciclos e Outros Veículos' : TIPOS_LEILO[tipo],
-          ano: v.anoModelo || anoDoTitulo(x.nome)
+          ano: v.anoModelo || anoDoTitulo(x.nome),
+          tipoLeilao: tipoLeilaoLeilo(x, TIPOS_LEILO[tipo]),
+          origem: String((x.comitente && x.comitente.nome) || '')
         });
       }
       if (lista.length < 36 || todosDepois) break;
@@ -255,7 +302,9 @@ async function paginarSuperbid(filtro, rotulo, log, itens, tax, maxPaginas, opc)
         valor: o.price || '',
         fonte: 'Superbid',
         categoria,
-        ano: veiculo ? anoDoTitulo(p.shortDesc) : ''
+        ano: veiculo ? anoDoTitulo(p.shortDesc) : '',
+        tipoLeilao: tipoLeilaoSuperbid(o, categoria, p),
+        origem: String((o.seller && o.seller.name) || (o.manager && o.manager.name) || (o.store && o.store.name) || '')
       });
     }
     if (ofertas.length < 100) break;
@@ -290,9 +339,9 @@ async function coletarSuperbid(log) {
 }
 
 function csv(itens) {
-  const cab = ['Marca', 'Modelo', 'Estado', 'Cidade', 'Data do leilão', 'Link da imagem', 'Original do Leilão', 'Título', 'Site', 'Valor', 'Fonte', 'Categoria', 'Ano'];
+  const cab = ['Marca', 'Modelo', 'Estado', 'Cidade', 'Data do leilão', 'Link da imagem', 'Original do Leilão', 'Título', 'Site', 'Valor', 'Fonte', 'Categoria', 'Ano', 'Tipo de leilão'];
   const esc = (v) => '"' + String(v ?? '').replace(/"/g, '""').replace(/[\r\n]+/g, ' ') + '"';
-  const linhas = itens.map((i) => [i.marca, i.modelo, i.estado, i.cidade, i.data, i.imagem, i.link, i.titulo, i.site, i.valor, i.fonte, i.categoria, i.ano].map(esc).join(','));
+  const linhas = itens.map((i) => [i.marca, i.modelo, i.estado, i.cidade, i.data, i.imagem, i.link, i.titulo, i.site, i.valor, i.fonte, i.categoria, i.ano, i.tipoLeilao].map(esc).join(','));
   return [cab.map(esc).join(','), ...linhas].join('\n');
 }
 
@@ -307,10 +356,18 @@ async function principal() {
   todos = todos.filter((i) => i.link && !vistos.has(i.link) && vistos.add(i.link));
   const porCat = {};
   todos.forEach((i) => { porCat[i.categoria] = (porCat[i.categoria] || 0) + 1; });
+  const porTipo = {};
+  const origens = {};
+  todos.forEach((i) => {
+    porTipo[i.tipoLeilao] = (porTipo[i.tipoLeilao] || 0) + 1;
+    const k = i.tipoLeilao + ' | ' + (i.origem || '(sem nome)');
+    origens[k] = (origens[k] || 0) + 1;
+  });
   fs.mkdirSync('dados', { recursive: true });
+  fs.writeFileSync('dados/tipos.txt', 'itens\ttipo de leilão | quem vende\n' + Object.entries(origens).sort((a, b) => b[1] - a[1]).slice(0, 400).map(([k, n]) => `${n}\t${k}`).join('\n'));
   fs.writeFileSync('dados/itens.csv', csv(todos));
-  fs.writeFileSync('dados/resumo.txt', [`Atualizado em ${new Date().toISOString()}`, `Total: ${todos.length}`, `Por categoria: ${JSON.stringify(porCat)}`, ...log].join('\n'));
+  fs.writeFileSync('dados/resumo.txt', [`Atualizado em ${new Date().toISOString()}`, `Total: ${todos.length}`, `Por categoria: ${JSON.stringify(porCat)}`, `Por tipo de leilão: ${JSON.stringify(porTipo)}`, ...log].join('\n'));
   console.log(log.join('\n'), '\nTotal', todos.length, porCat);
 }
 if (require.main === module) principal();
-module.exports = { coletarLeilo, coletarSuperbid, marcaModeloDoTitulo, anoDoTitulo, classificarSuperbid, csv };
+module.exports = { tipoLeilaoSuperbid, tipoLeilaoLeilo, coletarLeilo, coletarSuperbid, marcaModeloDoTitulo, anoDoTitulo, classificarSuperbid, csv };
