@@ -1,0 +1,14 @@
+{
+ "cabecalhos": {
+  "sec-ch-ua-platform": "\"Windows\"",
+  "referer": "https://arrematabem.com.br/",
+  "sec-ch-ua": "\"HeadlessChrome\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\"",
+  "sec-ch-ua-mobile": "?0",
+  "x-trace-id": "1795992616038.9aab67fb0d0f0aec76dac693c36cb92e760a22ab3e3e1f3dd83e1494ff05f1c9",
+  "x-requested-with": "XMLHttpRequest",
+  "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/124 Safari/537.36",
+  "accept": "application/json, */*",
+  "content-type": "application/json"
+ },
+ "corpo": "{\"operationName\":\"HomeBootstrap\",\"variables\":{\"page\":1,\"perPage\":12},\"query\":\"query HomeBootstrap($page: Int = 1, $perPage: Int, $destaquesLimit: Int) {\\n  site {\\n    ...SiteFields\\n    __typename\\n  }\\n  banners {\\n    id\\n    type\\n    image\\n    url\\n    __typename\\n  }\\n  leiloesHome(page: $pag"
+}

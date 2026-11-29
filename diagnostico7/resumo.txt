@@ -1,0 +1,7 @@
+scripts vistos: 32 | com x-trace-id: https://arrematabem.com.br/build/assets/go-sig-CF5Js1ke.js
+V1 igual ao navegador: 200 {"data":{"site":{"appName":"Arremata Bem","branding":{"primaryLogoUrl":"https://
+V2 sem x-trace-id: 403 {"error":"forbidden"}
+V3 x-trace-id aleatório (mesmo formato): 403 {"error":"forbidden"}
+V4 sem cabeçalhos sec-ch-ua: 200 {"data":{"site":{"appName":"Arremata Bem","branding":{"primaryLogoUrl":"https://
+V5 sem accept/x-requested-with: 403 {"error":"forbidden"}
+V6 igual ao navegador, depois de 60s: 200 {"data":{"site":{"appName":"Arremata Bem","branding":{"primaryLogoUrl":"https://
