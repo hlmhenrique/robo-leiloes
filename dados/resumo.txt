@@ -1,18 +1,12 @@
-Atualizado em 2026-11-29T22:45:39.493Z
-Total: 8986
-Por categoria: {"Carros":1137,"Motos":433,"Utilitários":108,"Sucatas de Veículos":1354,"Caminhões e Ônibus":689,"Imóveis":1259,"Implementos Agrícolas":1089,"Quadriciclos e Outros Veículos":20,"Peças, Reboques e Acessórios":473,"Ferramentas":873,"Informática":722,"Casa e Decoração":504,"Joias e Relógios":184,"Eletrodomésticos":118,"Arte":23}
-Por tipo de leilão: {"Recuperado de financiamento":1034,"Sinistrado - Monta não informada":149,"Extrajudicial / Empresas":3712,"Sinistrado - Sucata":80,"Público / Administrativo (prefeituras)":825,"Judicial":861,"Venda direta":874,"Sinistrado - Grande monta":1,"Órgãos públicos (Detran, Junta Comercial…)":1440,"Sinistrado - Média monta":7,"Sinistrado - Pequena monta":3}
+Atualizado em 2026-11-30T09:34:54.269Z
+Total: 8838
+Por categoria: {"Carros":1091,"Motos":407,"Utilitários":92,"Sucatas de Veículos":1351,"Caminhões e Ônibus":661,"Imóveis":1248,"Implementos Agrícolas":1089,"Quadriciclos e Outros Veículos":20,"Peças, Reboques e Acessórios":472,"Ferramentas":877,"Informática":713,"Casa e Decoração":499,"Joias e Relógios":177,"Eletrodomésticos":118,"Arte":23}
+Por tipo de leilão: {"Recuperado de financiamento":943,"Sinistrado - Monta não informada":137,"Extrajudicial / Empresas":3702,"Sinistrado - Sucata":77,"Público / Administrativo (prefeituras)":820,"Judicial":837,"Venda direta":871,"Sinistrado - Grande monta":1,"Órgãos públicos (Detran, Junta Comercial…)":1440,"Sinistrado - Média monta":7,"Sinistrado - Pequena monta":3}
 Período: sem limite de data
 Leilo: 683 itens
-Leilotech arrematabem.com.br: resposta sem dados {"error":"forbidden"}
-Leilotech bringelleiloes.com.br: resposta sem dados {"error":"forbidden"}
-Leilotech jorgemarcoleiloes.com.br: resposta sem dados {"error":"forbidden"}
-Leilotech abrantesleiloes.com: resposta sem dados {"error":"forbidden"}
-Leilotech alleiloes.com.br: resposta sem dados {"error":"forbidden"}
-Leilotech: 0 itens de 0 sites (27 sites na lista)
-Superbid todas: total informado 23965
+Superbid todas: total informado 24037
 Superbid todas: parou na página 100 (limite)
-Superbid todas (mais distantes): total informado 23965
+Superbid todas (mais distantes): total informado 24037
 Superbid todas (mais distantes): parou na página 100 (limite)
 Superbid carros-motos: total informado 2514
 Superbid caminhoes-onibus: total informado 1047
@@ -20,4 +14,5 @@ Superbid imoveis: total informado 1267
 Superbid: 82 lojas encontradas
 Superbid loja 1161: 16118 itens (acima do limite de 10 mil)
 Superbid loja 1161 (ordem inversa): 16118 itens (acima do limite de 10 mil)
-Superbid: 28542 itens (com repetições, que são removidas depois)
+Superbid: 28554 itens (com repetições, que são removidas depois)
+Itens sem foto descartados: 265
