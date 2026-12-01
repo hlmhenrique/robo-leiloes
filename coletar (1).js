@@ -157,7 +157,7 @@ const T_EXTRA = 'Extrajudicial / Empresas';
 const RE_SEGURADORA = /(seguro|seguradora|sinistr)/;
 const RE_FINANC = /(banco|financeira|financiamento|financiamentos|sicoob|sicredi|bradesco|santander|itau|omni|\bbv\b|creditas|cooperativa de credito|consorcio|leasing|arrendamento|cnh|servicos financeiros|gm fleet|stellantis)/;
 const RE_PUBLICO = /(prefeitura|municipio|municipal|camara municipal|camara de vereadores)/;
-const RE_ORGAOS = /(detran|departamento estadual de transito|junta comercial|jucesp|jucemg|jucerja|jucepar|receita federal|policia|\bprf\b|exercito|marinha|aeronautica|ministerio|governo do estado|governo federal|secretaria de estado|secretaria da fazenda|tribunal de contas|correios|autarquia|universidade|\binss\b|uniao federal|empresa publica|fundacao|superintendencia|estado d[eoa]s? )/;
+const RE_ORGAOS = /(transito|detran|departamento estadual de transito|junta comercial|jucesp|jucemg|jucerja|jucepar|receita federal|policia|\bprf\b|exercito|marinha|aeronautica|ministerio|governo do estado|governo federal|secretaria de estado|secretaria da fazenda|tribunal de contas|correios|autarquia|universidade|\binss\b|uniao federal|empresa publica|fundacao|superintendencia|estado d[eoa]s? )/;
 function montaDoTexto(t, padrao) {
   if (/grande monta/.test(t)) return 'Sinistrado - Grande monta';
   if (/(media|media) monta|monta media/.test(t)) return 'Sinistrado - Média monta';
@@ -173,6 +173,9 @@ function tipoLeilaoSuperbid(o, categoria, p) {
   const veiculo = VEICULOS.includes(categoria);
   if (/judicial/.test(subs) || (p.judicial && p.judicial.processNumber) || (o.seller && o.seller.courtId) || /tribunal de justica|justica federal|vara (civel|do trabalho|federal)/.test(quem)) return T_JUDICIAL;
   if (/venda direta/.test(norm(a.modalityDesc) + ' ' + subs) || o.isShopping || o.shoppingOfferType) return T_DIRETA;
+  const vendedorPublico = !RE_FINANC.test(quem);
+  if (vendedorPublico && RE_PUBLICO.test(quem)) return T_PUBLICO;
+  if (vendedorPublico && RE_ORGAOS.test(quem)) return T_ORGAOS;
   if (veiculo && (categoria === 'Sucatas de Veículos' || /sinistr|recuperad[oa] de seguradora/.test(texto) || RE_SEGURADORA.test(quem))) return montaDoTexto(texto, categoria === 'Sucatas de Veículos' ? 'Sinistrado - Sucata' : '');
   if (RE_FINANC.test(quem) || /recuperad[oa] de financiamento|retomad[oa]|busca e apreensao|alienacao fiduciaria/.test(texto)) return T_RECUP;
   if (RE_PUBLICO.test(quem) || /prefeitura/.test(texto)) return T_PUBLICO;
@@ -257,6 +260,165 @@ async function coletarLeilo(log) {
 }
 
 // ---------- SUPERBID ----------
+
+// ---------- CLASSIFICAÇÃO PARA SITES SEM CATEGORIAS PRÓPRIAS (só título) ----------
+const RE_IMOVEL = /(\bcasa\b|casas|apartamento|\bapto?\b|terreno|imovel|imoveis|sala comercial|galpao|fazenda|\bsitio\b|chacara|\bgleba|\blote de terra|loteamento|cobertura|kitnet|edificio|condominio|\bponto comercial|\bpredio|barracao)/;
+const RE_CAMINHAO = /(caminhao|cavalo mecanico|onibus|micro-?onibus|carreta|semirreboque|semi-reboque|reboque)/;
+function classificarLivre(titulo) {
+  const t = norm(titulo);
+  const [marca] = marcaModeloDoTitulo(titulo);
+  const temAno = /(19[5-9]\d|20[0-3]\d)/.test(t);
+  if (RE_IMOVEL.test(t) && !/(movel|moveis)\b/.test(t.replace(/imovel|imoveis/g, ''))) return 'Imóveis';
+  if (marca && (temAno || /placa|renavam|chassi/.test(t))) {
+    if (/sucata/.test(t)) return 'Sucatas de Veículos';
+    if (RE_QUADRI.test(t)) return 'Quadriciclos e Outros Veículos';
+    if (RE_CAMINHAO.test(t)) return /(reboque|carreta)/.test(t) && !/caminhao|cavalo/.test(t) ? 'Peças, Reboques e Acessórios' : 'Caminhões e Ônibus';
+    if (RE_MOTO.test(t) || (['Honda', 'Suzuki'].includes(marca) && /\b(cg ?\d*|biz|pop ?\d*|bros|titan|xre|nxr|cb ?\d+|cbr|cbx|pcx|nmax|intruder|burgman|sh ?\d+|gsx|dl ?\d+)\b/.test(t)) || ['Yamaha', 'Kawasaki', 'Harley-Davidson', 'Dafra', 'Shineray', 'Kasinski', 'Sundown', 'Triumph', 'Ducati', 'Royal Enfield', 'Haojian', 'Jincheng', 'Bajaj'].includes(marca)) return 'Motos';
+    return 'Carros';
+  }
+  if (/sucata/.test(t) && /(moto|carro|veiculo|automovel|caminhao)/.test(t)) return 'Sucatas de Veículos';
+  return classificarSuperbid({ productType: { description: 'Oportunidades' }, subCategory: { description: '', category: { description: '' } }, shortDesc: titulo });
+}
+function tipoLeilaoGenerico(judicial, quem, texto, categoria) {
+  const q = norm(quem), t = norm(texto);
+  const veiculo = VEICULOS.includes(categoria);
+  if (judicial || /tribunal|vara (civel|do trabalho|federal|de familia)|justica/.test(q)) return T_JUDICIAL;
+  if (/venda direta/.test(t)) return T_DIRETA;
+  const ehFinanc = RE_FINANC.test(q);
+  if (!ehFinanc && RE_PUBLICO.test(q)) return T_PUBLICO;
+  if (!ehFinanc && RE_ORGAOS.test(q)) return T_ORGAOS;
+  if (veiculo && (categoria === 'Sucatas de Veículos' || /sinistr/.test(t) || RE_SEGURADORA.test(q))) return montaDoTexto(t, categoria === 'Sucatas de Veículos' ? 'Sinistrado - Sucata' : '');
+  if (ehFinanc || /recuperad[oa] de financiamento|retomad[oa]|busca e apreensao|alienacao fiduciaria/.test(t)) return T_RECUP;
+  return T_EXTRA;
+}
+
+
+// ---------- LEILÃO PRO (Biasi/Bidgo): páginas por categoria, HTML simples ----------
+const UFS = ['AC','AL','AP','AM','BA','CE','DF','ES','GO','MA','MT','MS','MG','PA','PB','PR','PE','PI','RJ','RN','RS','RO','RR','SC','SP','SE','TO'];
+const CATS_LEILAOPRO = ['veiculos', 'sucatas', 'imoveis', 'maquinas', 'eletronicos', 'equipamentos', 'diversos'];
+function lerCartoesLeilaoPro(html, dom) {
+  const out = [];
+  const tira = (x) => limpar(String(x || '').replace(/<[^>]+>/g, ' ').replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&'));
+  const partes = html.split('<div class="card-vertical').slice(1);
+  for (let c of partes) {
+    c = c.replace(/<script[\s\S]*?<\/script>/g, '');
+    const link = (c.match(/href="(\/leilao\/[^"]+\/lote_id\/\d+)"/) || [])[1];
+    if (!link) continue;
+    let img = (c.match(/<img[^>]+src="([^"]+)"/) || [])[1] || '';
+    if (!/^https?:\/\//.test(img) || /nopicture|no-image|semfoto/i.test(img)) img = '';
+    let titulo = tira((c.match(/<h5 class="card-title">([\s\S]*?)<\/h5>/) || [])[1]);
+    const alt = tira(((c.match(/<img[^>]+alt="([^"]*)"/) || [])[1] || '').replace(/^LOTE\s*\d+\s*-\s*/i, ''));
+    if (alt.length > titulo.length && /\.\.\.$|…$/.test(titulo)) titulo = alt;
+    const origem = tira((c.match(/<h6 class="info-title">([\s\S]*?)<\/h6>/) || [])[1]);
+    const dt = ((c.match(/class="info-meta"[\s\S]*?<\/div>/) || [''])[0]).match(/(\d{2})\/(\d{2})\/(\d{4})/);
+    const v = (c.match(/class="bid-value"[^>]*>\s*R\$\s*([\d.]+,\d{2})/) || [])[1];
+    if (!titulo) continue;
+    out.push({ link: `https://${dom}${link}`, imagem: img, titulo, data: dt ? `${dt[3]}-${dt[2]}-${dt[1]}` : '', valor: v ? parseFloat(v.replace(/\./g, '').replace(',', '.')) : '', origem });
+  }
+  return out;
+}
+async function coletarLeilaoPro(log, dominios) {
+  const itens = [];
+  dominios = dominios || dominiosDaPlataforma('Biasi/Bidgo/Leilão Pro');
+  let sitesComLotes = 0, falhas = 0;
+  for (const dom of dominios) {
+    const host = 'www.' + dom.replace(/^www\./, '');
+    let doSite = 0;
+    for (const cat of CATS_LEILAOPRO) {
+      let html = '';
+      try {
+        const ctl = new AbortController(); const t = setTimeout(() => ctl.abort(), 30000);
+        const r = await fetch(`https://${host}/leilao/lotes/${cat}`, { headers: { 'User-Agent': UA, Accept: 'text/html,*/*' }, redirect: 'follow', signal: ctl.signal });
+        clearTimeout(t);
+        if (!r.ok) { if (falhas++ < 5) log.push(`LeilaoPro ${dom}/${cat}: HTTP ${r.status}`); continue; }
+        html = await r.text();
+      } catch (e) { if (falhas++ < 5) log.push(`LeilaoPro ${dom}/${cat}: erro ${String(e).slice(0, 60)}`); continue; }
+      for (const x of lerCartoesLeilaoPro(html, host)) {
+        if (x.data && (x.data < HOJE || x.data > DATA_LIMITE || x.data > '2035-12-31')) continue;
+        let categoria = classificarLivre(x.titulo);
+        if (cat === 'sucatas' && VEICULOS.includes(categoria)) categoria = 'Sucatas de Veículos';
+        if (cat === 'imoveis') categoria = 'Imóveis';
+        if ((cat === 'veiculos' || cat === 'sucatas') && !VEICULOS.includes(categoria)) continue;
+        if (!categoria) continue;
+        const veiculo = VEICULOS.includes(categoria);
+        const [marca, modelo] = veiculo ? marcaModeloDoTitulo(x.titulo) : ['', ''];
+        const uf = (x.origem.match(/[-\s\/]([A-Z]{2})\s*$/) || [])[1] || '';
+        itens.push({
+          marca, modelo, estado: UFS.includes(uf) ? uf : '', cidade: '', data: x.data, imagem: x.imagem, link: x.link,
+          titulo: x.titulo, site: dom, valor: x.valor, fonte: 'Leilão Pro', categoria, ano: veiculo ? anoDoTitulo(x.titulo) : '',
+          tipoLeilao: tipoLeilaoGenerico(/judicia/i.test(x.origem) && !/extra/i.test(x.origem), x.origem, x.titulo, categoria), origem: x.origem || dom
+        });
+        doSite++;
+      }
+      await dormir(600);
+    }
+    if (doSite) sitesComLotes++;
+  }
+  log.push(`Leilão Pro: ${itens.length} itens em ${sitesComLotes} de ${dominios.length} sites`);
+  return itens;
+}
+
+// ---------- LEILOTECH: DESLIGADO ----------
+// Os sites Leilotech assinam cada pedido com uma chave que só a própria página recebe (proteção contra robôs).
+// Não reproduzimos essa assinatura; por isso esta função não é chamada.
+function dominiosDaPlataforma(nome) {
+  try {
+    return fs.readFileSync('diagnostico3/sites.csv', 'utf8').split(/\r?\n/).slice(1)
+      .map((l) => l.replace(/^"|"$/g, '').split('","'))
+      .filter((c) => c[2] === nome && c[1] === '200').map((c) => c[0]);
+  } catch (e) { return []; }
+}
+const Q_LEILOTECH = "query HomeBootstrap($page: Int = 1, $perPage: Int, $destaquesLimit: Int) {\n  site {\n    ...SiteFields\n    __typename\n  }\n  banners {\n    id\n    type\n    image\n    url\n    __typename\n  }\n  leiloesHome(page: $page, perPage: $perPage) {\n    items {\n      ...LeilaoListItem\n      __typename\n    }\n    pagination {\n      ...PaginationFields\n      __typename\n    }\n    __typename\n  }\n  destaques(limit: $destaquesLimit) {\n    modoDestaque\n    items {\n      ...DestaqueLoteItem\n      __typename\n    }\n    __typename\n  }\n}\n\nfragment LoteCardFromEntity on LoteEntity {\n  id\n  slug\n  numero\n  titulo\n  status\n  avaliacao\n  lanceAtual\n  lanceUserApelido\n  coverImageUrl\n  valores\n  infoBox\n  siteLabel {\n    text\n    backgroundColor\n    __typename\n  }\n  visitsCount\n  location {\n    city\n    uf\n    __typename\n  }\n  categoria {\n    id\n    nome\n    __typename\n  }\n  primeiraFoto {\n    id\n    url\n    alt\n    __typename\n  }\n  __typename\n}\n\nfragment SiteFields on SiteData {\n  appName\n  branding {\n    primaryLogoUrl\n    menuLogoUrl\n    footerLogoUrl\n    faviconUrl\n    hasCustomPrimaryLogo\n    hasCustomMenuLogo\n    hasCustomFooterLogo\n    hasCustomFavicon\n    __typename\n  }\n  footer {\n    copyright\n    endereco\n    cidade\n    uf\n    fone1\n    fone2\n    email\n    facebook\n    instagram\n    twitter\n    youtube\n    linkedin\n    __typename\n  }\n  head {\n    scriptsHeadStart\n    scriptsHeadEnd\n    scriptsBodyStart\n    scriptsBodyEnd\n    scriptsAnalyticsHead\n    scriptsAnalyticsBody\n    defaultTitle\n    defaultDescription\n    __typename\n  }\n  topBar {\n    text\n    __typename\n  }\n  leiloeiros {\n    nome\n    registrations {\n      junta\n      matricula\n      __typename\n    }\n    __typename\n  }\n  __typename\n}\n\nfragment LeilaoListItem on LeilaoEntity {\n  id\n  slug\n  code\n  title\n  description\n  status\n  modalidade\n  tipo\n  isTeste\n  startsAt\n  endsAt\n  dataControle\n  dataDisponibilizar\n  local\n  isModoPreparacao\n  logoUrl\n  coverImageUrl\n  coverImageSource\n  cidadeUfMascara\n  categoriaMascara\n  location {\n    city\n    uf\n    __typename\n  }\n  comitente {\n    id\n    nome\n    __typename\n  }\n  pracas {\n    id\n    ordem\n    modalidade\n    data\n    mascara\n    realizado\n    __typename\n  }\n  lotesCount\n  lotesAtivosCount\n  visitsCount\n  primaryLote {\n    id\n    slug\n    numero\n    titulo\n    status\n    avaliacao\n    coverImageUrl\n    valores\n    infoBox\n    siteLabel {\n      text\n      backgroundColor\n      __typename\n    }\n    visitsCount\n    location {\n      city\n      uf\n      __typename\n    }\n    categoria {\n      id\n      nome\n      __typename\n    }\n    __typename\n  }\n  __typename\n}\n\nfragment PaginationFields on Pagination {\n  currentPage\n  perPage\n  total\n  lastPage\n  hasMore\n  __typename\n}\n\nfragment DestaqueLoteItem on DestaqueLoteEntity {\n  lote {\n    ...LoteCardFromEntity\n    __typename\n  }\n  leilao {\n    id\n    slug\n    title\n    status\n    modalidade\n    tipo\n    isTeste\n    startsAt\n    endsAt\n    dataControle\n    dataDisponibilizar\n    isModoPreparacao\n    logoUrl\n    lotesCount\n    lotesAtivosCount\n    location {\n      city\n      uf\n      __typename\n    }\n    comitente {\n      id\n      nome\n      cidade\n      uf\n      __typename\n    }\n    pracas {\n      id\n      ordem\n      modalidade\n      data\n      mascara\n      realizado\n      __typename\n    }\n    __typename\n  }\n  __typename\n}";
+async function coletarLeilotech(log, dominios) {
+  const itens = [];
+  dominios = dominios || dominiosDaPlataforma('Leilotech');
+  let sitesOk = 0, erros = 0;
+  for (const dom of dominios) {
+    let pagina = 1, ultima = 1, doSite = 0;
+    while (pagina <= ultima && pagina <= 40) {
+      let d;
+      try {
+        const r = await fetch(`https://${dom}/go/graphql`, { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json, */*', 'X-Requested-With': 'XMLHttpRequest', 'X-Trace-Id': `${Date.now()}.${[...Array(64)].map(() => '0123456789abcdef'[Math.floor(Math.random() * 16)]).join('')}`, 'User-Agent': UA, Origin: 'https://' + dom, Referer: `https://${dom}/` }, body: JSON.stringify({ operationName: 'HomeBootstrap', variables: { page: pagina, perPage: 12 }, query: Q_LEILOTECH }) });
+        d = await r.json();
+      } catch (e) { if (erros++ < 5) log.push(`Leilotech ${dom}: erro ${String(e).slice(0, 80)}`); break; }
+      if (!d || !d.data || !d.data.leiloesHome) { if (erros++ < 5) log.push(`Leilotech ${dom}: resposta sem dados ${JSON.stringify(d && d.errors || d).slice(0, 220)}`); break; }
+      const lh = d.data.leiloesHome;
+      ultima = (lh.pagination && lh.pagination.lastPage) || 1;
+      for (const a of lh.items || []) {
+        if (a.status && !/ABERTO|ATIVO|EM_ANDAMENTO/i.test(a.status)) continue;
+        // próxima data de praça/encerramento que ainda não passou
+        const agora = Date.now();
+        const datas = [...(a.pracas || []).filter((x) => !x.realizado).map((x) => x.data), a.endsAt, a.startsAt].filter(Boolean).map((x) => Date.parse(x)).filter((x) => x >= agora - 3600e3).sort((x, y) => x - y);
+        if (!datas.length) continue;
+        const dataIso = new Date(datas[0] - 3 * 3600e3).toISOString().slice(0, 10);
+        if (dataIso > DATA_LIMITE || dataIso < HOJE) continue;
+        const pl = a.primaryLote || {};
+        const titulo = limpar(pl.titulo || a.title);
+        const categoria = classificarLivre(titulo);
+        if (!categoria) continue;
+        const veiculo = VEICULOS.includes(categoria);
+        const loc = a.location || pl.location || {};
+        const [marca, modelo] = veiculo ? marcaModeloDoTitulo(titulo) : ['', ''];
+        const valor = (pl.valores || []).find((v) => v > 0) || pl.avaliacao || '';
+        itens.push({
+          marca, modelo, estado: loc.uf || '', cidade: bonitaCidade(loc.city || ''),
+          data: dataIso, imagem: pl.coverImageUrl || a.coverImageUrl || '',
+          link: a.lotesCount > 1 || !pl.id ? `https://${dom}/leilao/${a.id}/${a.slug}` : `https://${dom}/lote/${pl.id}/${pl.slug}`,
+          titulo, site: dom, valor, fonte: 'Leilotech', categoria, ano: veiculo ? anoDoTitulo(titulo) : '',
+          tipoLeilao: tipoLeilaoGenerico(/JUDICIAL/i.test(a.tipo || '') && !/EXTRA/i.test(a.tipo || ''), (a.comitente && a.comitente.nome) || '', titulo, categoria),
+          origem: (a.comitente && a.comitente.nome) || dom
+        });
+        doSite++;
+      }
+      pagina++;
+      await dormir(150);
+    }
+    if (doSite) sitesOk++;
+  }
+  log.push(`Leilotech: ${itens.length} itens de ${sitesOk} sites (${dominios.length} sites na lista)`);
+  return itens;
+}
+
 async function paginarSuperbid(filtro, rotulo, log, itens, tax, maxPaginas, opc) {
   opc = opc || {};
   const ordem = opc.ordem || 'endDate:asc';
@@ -348,10 +510,13 @@ function csv(itens) {
 async function principal() {
   const log = [DIAS_A_FRENTE ? `Período: de ${HOJE} até ${DATA_LIMITE} (${DIAS_A_FRENTE} dias)` : 'Período: sem limite de data'];
   let todos = [];
-  for (const [nome, fn] of [['Leilo', coletarLeilo], ['Superbid', coletarSuperbid]]) {
+  for (const [nome, fn] of [['Leilo', coletarLeilo], ['Superbid', coletarSuperbid], ['LeilaoPro', coletarLeilaoPro]]) {
     try { todos = todos.concat(await fn(log)); } catch (e) { log.push(`${nome}: ERRO ${String(e).slice(0, 200)}`); }
   }
   todos = todos.filter((i) => !i.data || i.data <= DATA_LIMITE);
+  const semFoto = todos.filter((i) => !String(i.imagem || '').trim()).length;
+  todos = todos.filter((i) => String(i.imagem || '').trim()); // só entram itens com foto
+  log.push(`Itens sem foto descartados: ${semFoto}`);
   const vistos = new Set();
   todos = todos.filter((i) => i.link && !vistos.has(i.link) && vistos.add(i.link));
   const porCat = {};
@@ -370,4 +535,4 @@ async function principal() {
   console.log(log.join('\n'), '\nTotal', todos.length, porCat);
 }
 if (require.main === module) principal();
-module.exports = { tipoLeilaoSuperbid, tipoLeilaoLeilo, coletarLeilo, coletarSuperbid, marcaModeloDoTitulo, anoDoTitulo, classificarSuperbid, csv };
+module.exports = { coletarLeilaoPro, lerCartoesLeilaoPro, coletarLeilotech, classificarLivre, tipoLeilaoSuperbid, tipoLeilaoLeilo, coletarLeilo, coletarSuperbid, marcaModeloDoTitulo, anoDoTitulo, classificarSuperbid, csv };
