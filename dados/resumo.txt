@@ -1,18 +1,18 @@
-Atualizado em 2026-11-30T09:34:54.269Z
-Total: 8838
-Por categoria: {"Carros":1091,"Motos":407,"Utilitários":92,"Sucatas de Veículos":1351,"Caminhões e Ônibus":661,"Imóveis":1248,"Implementos Agrícolas":1089,"Quadriciclos e Outros Veículos":20,"Peças, Reboques e Acessórios":472,"Ferramentas":877,"Informática":713,"Casa e Decoração":499,"Joias e Relógios":177,"Eletrodomésticos":118,"Arte":23}
-Por tipo de leilão: {"Recuperado de financiamento":943,"Sinistrado - Monta não informada":137,"Extrajudicial / Empresas":3702,"Sinistrado - Sucata":77,"Público / Administrativo (prefeituras)":820,"Judicial":837,"Venda direta":871,"Sinistrado - Grande monta":1,"Órgãos públicos (Detran, Junta Comercial…)":1440,"Sinistrado - Média monta":7,"Sinistrado - Pequena monta":3}
+Atualizado em 2026-12-01T10:42:44.232Z
+Total: 8273
+Por categoria: {"Carros":1053,"Motos":518,"Utilitários":94,"Sucatas de Veículos":1349,"Caminhões e Ônibus":642,"Imóveis":1091,"Joias e Relógios":268,"Implementos Agrícolas":1061,"Informática":637,"Eletrodomésticos":108,"Casa e Decoração":225,"Ferramentas":745,"Peças, Reboques e Acessórios":447,"Arte":24,"Quadriciclos e Outros Veículos":11}
+Por tipo de leilão: {"Sinistrado - Monta não informada":147,"Recuperado de financiamento":941,"Extrajudicial / Empresas":3419,"Sinistrado - Sucata":76,"Público / Administrativo (prefeituras)":742,"Judicial":828,"Venda direta":668,"Órgãos públicos (Detran, Junta Comercial…)":1441,"Sinistrado - Média monta":8,"Sinistrado - Pequena monta":3}
 Período: sem limite de data
-Leilo: 683 itens
-Superbid todas: total informado 24037
+Leilo: 759 itens
+Superbid todas: total informado 23093
 Superbid todas: parou na página 100 (limite)
-Superbid todas (mais distantes): total informado 24037
+Superbid todas (mais distantes): total informado 23093
 Superbid todas (mais distantes): parou na página 100 (limite)
-Superbid carros-motos: total informado 2514
-Superbid caminhoes-onibus: total informado 1047
-Superbid imoveis: total informado 1267
-Superbid: 82 lojas encontradas
-Superbid loja 1161: 16118 itens (acima do limite de 10 mil)
-Superbid loja 1161 (ordem inversa): 16118 itens (acima do limite de 10 mil)
-Superbid: 28554 itens (com repetições, que são removidas depois)
-Itens sem foto descartados: 265
+Superbid carros-motos: total informado 2481
+Superbid caminhoes-onibus: total informado 969
+Superbid imoveis: total informado 1107
+Superbid: 86 lojas encontradas
+Superbid loja 1161: 15289 itens (acima do limite de 10 mil)
+Superbid loja 1161 (ordem inversa): 15289 itens (acima do limite de 10 mil)
+Superbid: 26609 itens (com repetições, que são removidas depois)
+Itens sem foto descartados: 193
