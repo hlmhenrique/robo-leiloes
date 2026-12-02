@@ -1,7 +1,7 @@
 itens	tipo de leilão | quem vende
 1141	Órgãos públicos (Detran, Junta Comercial…) | DEPARTAMENTO ESTADUAL DE TRANSITO
 398	Extrajudicial / Empresas | ARGONSOLDAS COMERCIAL LTDA
-345	Judicial | TRIBUNAL DE JUSTICA DO PARANA
+344	Judicial | TRIBUNAL DE JUSTICA DO PARANA
 307	Judicial | Tribunal De Justiça Do Estado De São Paulo
 276	Órgãos públicos (Detran, Junta Comercial…) | COMPANHIA DE TRÂNSITO E TRANSPORTE DE MACAPÁ
 236	Extrajudicial / Empresas | best informatica comercio digital ltda
@@ -62,6 +62,7 @@ itens	tipo de leilão | quem vende
 23	Extrajudicial / Empresas | K-Tha Transportes Pesados Ltda
 23	Extrajudicial / Empresas | RJ ARDOSIA EXPLORACAO E BENEFICIAMENTO LTDA
 23	Venda direta | VOLKSWAGEN CAMINHOES E ONIBUS COMERCIO E SERVICOS LTDA
+23	Extrajudicial / Empresas | VENDA DIRETA CIVIA- IMÓVEIS NA REGIÃO DE SANTA CATARINA E PA...
 22	Extrajudicial / Empresas | Lisa Maria Bezerra Silva
 22	Venda direta | Arremaq - MXM
 22	Recuperado de financiamento | COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO VALE DO PIQUIRI ABCD SICREDI VALE DO PIQUIRI
@@ -70,13 +71,12 @@ itens	tipo de leilão | quem vende
 21	Extrajudicial / Empresas | L4B LOGISTICA LTDA
 21	Público / Administrativo (prefeituras) | PREFEITURA MUNICIPAL DE MACAJUBA
 21	Venda direta | PORTO SEGURO COMPANHIA DE SEGUROS GERAIS
+20	Judicial | TRIBUNAL DE JUSTICA DE SANTA CATARINA
 20	Extrajudicial / Empresas | Antonio Carlos Barros
 19	Extrajudicial / Empresas | LEILOSHOP
 19	Público / Administrativo (prefeituras) | Prefeitura Municipal Vicente Dutra
 19	Extrajudicial / Empresas | Andreza de Carvalho Pereira
 19	Extrajudicial / Empresas | MANINALDO BARBOSA COMERCIO DE PEÇAS
-19	Extrajudicial / Empresas | VENDA DIRETA CIVIA- IMÓVEIS NA REGIÃO DE SANTA CATARINA E PA...
-18	Judicial | TRIBUNAL DE JUSTICA DE SANTA CATARINA
 18	Público / Administrativo (prefeituras) | Município de Tramandaí/RS
 18	Extrajudicial / Empresas | SERVENG CIVILSAN S A EMPRESAS ASSOCIADAS DE ENGENHARIA
 18	Venda direta | EISA - ESTALEIRO ILHA S/A - EM RECUPERACAO JUDICIAL
@@ -139,7 +139,6 @@ itens	tipo de leilão | quem vende
 11	Público / Administrativo (prefeituras) | MUNICÍPIO DE LINDOESTE
 11	Extrajudicial / Empresas | IND&GROUP INTER-LOGISTICA INDUSTRIAIS LTDA
 11	Público / Administrativo (prefeituras) | PREFEITURA DE NOVA PRATA/RS
-11	Recuperado de financiamento | VENDA DIRETA IMÓVEIS UNIÃO CATARINENSE DE CONSÓRCIO
 10	Recuperado de financiamento | STELLANTIS FINANCIAMENTOS S/A
 10	Recuperado de financiamento | BANCO SANTANDER S/A 
 10	Venda direta | Arremaq Arremaq
@@ -159,6 +158,7 @@ itens	tipo de leilão | quem vende
 9	Judicial | 5 Vara Federal de Maringá PR
 9	Extrajudicial / Empresas | LEILÕES DE IMÓVEIS
 9	Público / Administrativo (prefeituras) | PREFEITURA DE GAURAMA/RS
+9	Extrajudicial / Empresas | VENDA DIRETA CIVIA- IMÓVEIS SC E PR
 8	Extrajudicial / Empresas | 55 361 344 BRUNO ELIAS DE SOUZA
 8	Extrajudicial / Empresas | DIEGO FIRMINO DA SILVA
 8	Extrajudicial / Empresas | PETROLEO BRASILEIRO S A PETROBRAS
@@ -242,7 +242,6 @@ itens	tipo de leilão | quem vende
 5	Extrajudicial / Empresas | LEILÃO FEDERAL - SÃO PAULO
 5	Judicial | JUSTIÇA CÍVEL DE SANTIAGO/RS
 5	Extrajudicial / Empresas | TABLET SANSUNG TAB 10.5
-5	Recuperado de financiamento | VENDA DIRETA SICOOB
 4	Judicial | TRIBUNAL REGIONAL DO TRABALHO DO PARANA
 4	Venda direta | COMPANHIA DE LOCACAO DAS AMERICAS
 4	Extrajudicial / Empresas | PLANETA PE INJETADOS LTDA
@@ -399,3 +398,4 @@ itens	tipo de leilão | quem vende
 1	Sinistrado - Monta não informada | MAUCIRIO JOSE DA SILVA
 1	Sinistrado - Monta não informada | Willian Bastida Silva
 1	Sinistrado - Média monta | Amanda Massucatti Benedicto
+1	Sinistrado - Monta não informada | FICA EM CASA PONTO COM LTDA
