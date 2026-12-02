@@ -358,6 +358,77 @@ async function coletarLeilaoPro(log, dominios) {
   return itens;
 }
 
+
+// ---------- SOLEON (plataforma de ~119 sites; só abre de computador comum, não do GitHub) ----------
+const CATS_SOLEON = ['veiculo', 'imovel', 'diversos'];
+function lerCartoesSoleon(html, host) {
+  const out = [];
+  const tira = (x) => limpar(String(x || '').replace(/<[^>]+>/g, ' ').replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/&atilde;/g, 'ã').replace(/&eacute;/g, 'é').replace(/&iacute;/g, 'í').replace(/&ccedil;/g, 'ç').replace(/&oacute;/g, 'ó').replace(/&aacute;/g, 'á').replace(/&ecirc;/g, 'ê').replace(/&uacute;/g, 'ú'));
+  const partes = html.split(/<div class="lote\s*">/).slice(1);
+  for (let c of partes) {
+    c = c.replace(/<script[\s\S]*?<\/script>/g, '');
+    const link = (c.match(/href="(https?:\/\/[^"]*\/item\/\d+\/detalhes)[^"]*"/) || [])[1];
+    if (!link) continue;
+    const img = (c.match(/background:\s*url\('(https?:\/\/[^']+)'\)/) || [])[1] || '';
+    if (!img || /semfoto|sem-foto|nopicture/i.test(img)) continue;
+    let titulo = tira((c.match(/<h5>([\s\S]*?)<\/h5>/) || [])[1]);
+    const desc = tira((c.match(/<b>Descri[çc][ãa]o:\s*<\/b>([\s\S]*?)<\/div>/) || [])[1]).replace(/\s*-?\s*(CHASSIS?|RENAVAM?|RENAVAN|CRV)\b.*$/i, '');
+    if (desc && (!titulo || titulo.length < 30)) titulo = (titulo ? titulo + ' - ' : '') + desc.slice(0, 200);
+    if (!titulo) continue;
+    const status = (c.match(/label_lote\s+([a-z_]+)/) || [])[1] || '';
+    if (status && !/aberto_lance|aguarde_abertura|em_breve/.test(status)) continue; // só lotes ainda abertos
+    const mm = tira((c.match(/<b>Marca\/Modelo:<\/b>([\s\S]*?)<br/) || [])[1]);
+    const anoMod = (c.match(/<b>Ano\/Modelo:<\/b>\s*(\d{4})/) || [])[1];
+    const local = tira((c.match(/<b>Local de Exposi[çc][ãa]o:<\/b>([\s\S]*?)<\/div>/) || [])[1]);
+    const v = (c.match(/R\$\s*([\d.]+,\d{2})/) || [])[1];
+    const cu = local.match(/-\s*([^-]+?)\s*-\s*([A-Z]{2})\s*$/);
+    out.push({ link, imagem: img, titulo, mm, ano: anoMod ? Number(anoMod) : '', local, cidade: cu ? cu[1].trim() : '', uf: cu ? cu[2] : (c.match(/<b>UF:<\/b>\s*([A-Z]{2})/) || [])[1] || '', valor: v ? parseFloat(v.replace(/\./g, '').replace(',', '.')) : '' });
+  }
+  return out;
+}
+async function coletarSoleon(log, dominios) {
+  const itens = [];
+  let sitesComLotes = 0, falhas = 0;
+  for (const dom of dominios) {
+    let doSite = 0;
+    for (const cat of CATS_SOLEON) {
+      let html = '';
+      try {
+        const ctl = new AbortController(); const t = setTimeout(() => ctl.abort(), 30000);
+        const r = await fetch(`https://${dom}/lotes/${cat}`, { headers: { 'User-Agent': UA, Accept: 'text/html,*/*' }, redirect: 'follow', signal: ctl.signal });
+        clearTimeout(t);
+        if (!r.ok) { if (falhas++ < 8) log.push(`Soleon ${dom}/${cat}: HTTP ${r.status}`); continue; }
+        html = await r.text();
+      } catch (e) { if (falhas++ < 8) log.push(`Soleon ${dom}/${cat}: erro ${String(e).slice(0, 60)}`); continue; }
+      for (const x of lerCartoesSoleon(html, dom)) {
+        const texto = x.titulo + ' ' + x.mm;
+        let categoria = cat === 'imovel' ? 'Imóveis' : classificarLivre(texto);
+        if (!categoria && cat === 'veiculo') { // a página já é de veículos: usa pistas simples quando o título é pouco claro
+          const t = norm(texto);
+          if (/semirreboque|semi reboque|reboque|carreta|carroceria/.test(t)) categoria = 'Peças, Reboques e Acessórios';
+          else if (/scania|volvo|iveco|caminh|onibus|\bmb \d|mercedes|man tgx|cavalo mecanico|\bfh\b/.test(t)) categoria = 'Caminhões e Ônibus';
+          else if (marcaModeloDoTitulo(x.mm ? x.mm.replace(/\//g, ' ') : x.titulo)[0]) categoria = 'Carros';
+        }
+        if (!categoria) continue;
+        if (cat === 'veiculo' && !VEICULOS.includes(categoria) && categoria !== 'Peças, Reboques e Acessórios') continue;
+        const veiculo = VEICULOS.includes(categoria);
+        let marca = '', modelo = '';
+        if (veiculo) { [marca, modelo] = marcaModeloDoTitulo(x.mm ? x.mm.replace(/\//g, ' ') : x.titulo); if (!marca) [marca, modelo] = marcaModeloDoTitulo(x.titulo); }
+        itens.push({
+          marca, modelo, estado: UFS.includes(x.uf) ? x.uf : '', cidade: x.cidade, data: '', imagem: x.imagem, link: x.link,
+          titulo: x.titulo, site: dom, valor: x.valor, fonte: 'Soleon', categoria, ano: veiculo ? (x.ano || anoDoTitulo(x.titulo)) : '',
+          tipoLeilao: tipoLeilaoGenerico(false, x.local, x.titulo, categoria), origem: x.local || dom
+        });
+        doSite++;
+      }
+      await dormir(600);
+    }
+    if (doSite) sitesComLotes++;
+  }
+  log.push(`Soleon: ${itens.length} itens em ${sitesComLotes} de ${dominios.length} sites`);
+  return itens;
+}
+
 // ---------- LEILOTECH: DESLIGADO ----------
 // Os sites Leilotech assinam cada pedido com uma chave que só a própria página recebe (proteção contra robôs).
 // Não reproduzimos essa assinatura; por isso esta função não é chamada.
@@ -507,12 +578,41 @@ function csv(itens) {
   return [cab.map(esc).join(','), ...linhas].join('\n');
 }
 
+
+// ---------- ITENS DO ROBÔ LOCAL (rodado no computador do dono; o GitHub não consegue abrir esses sites) ----------
+function lerCsvSimples(texto) {
+  const linhas = []; let campo = '', linha = [], aspas = false;
+  for (let i = 0; i < texto.length; i++) {
+    const ch = texto[i];
+    if (aspas) { if (ch === '"') { if (texto[i + 1] === '"') { campo += '"'; i++; } else aspas = false; } else campo += ch; }
+    else if (ch === '"') aspas = true;
+    else if (ch === ',') { linha.push(campo); campo = ''; }
+    else if (ch === '\n') { linha.push(campo); linhas.push(linha); linha = []; campo = ''; }
+    else if (ch !== '\r') campo += ch;
+  }
+  if (campo || linha.length) { linha.push(campo); linhas.push(linha); }
+  return linhas;
+}
+function itensDoRoboLocal(log) {
+  try {
+    if (!fs.existsSync('dados/itens_local.csv')) return [];
+    let dias = 0;
+    try { dias = (Date.now() - Date.parse(fs.readFileSync('dados/itens_local_data.txt', 'utf8').trim())) / 86400e3; } catch (e) { dias = 99; }
+    if (!(dias <= 10)) { log.push(`Robô local: arquivo com mais de 10 dias (${Math.round(dias)}); itens ignorados`); return []; }
+    const l = lerCsvSimples(fs.readFileSync('dados/itens_local.csv', 'utf8')).slice(1).filter((c) => c.length >= 14);
+    const out = l.map((c) => ({ marca: c[0], modelo: c[1], estado: c[2], cidade: c[3], data: c[4], imagem: c[5], link: c[6], titulo: c[7], site: c[8], valor: c[9], fonte: c[10], categoria: c[11], ano: c[12], tipoLeilao: c[13], origem: c[8] }));
+    log.push(`Robô local: ${out.length} itens (arquivo de ${Math.round(dias * 10) / 10} dias atrás)`);
+    return out;
+  } catch (e) { log.push('Robô local: erro ' + String(e).slice(0, 100)); return []; }
+}
+
 async function principal() {
   const log = [DIAS_A_FRENTE ? `Período: de ${HOJE} até ${DATA_LIMITE} (${DIAS_A_FRENTE} dias)` : 'Período: sem limite de data'];
   let todos = [];
   for (const [nome, fn] of [['Leilo', coletarLeilo], ['Superbid', coletarSuperbid], ['LeilaoPro', coletarLeilaoPro]]) {
     try { todos = todos.concat(await fn(log)); } catch (e) { log.push(`${nome}: ERRO ${String(e).slice(0, 200)}`); }
   }
+  todos = todos.concat(itensDoRoboLocal(log));
   todos = todos.filter((i) => !i.data || i.data <= DATA_LIMITE);
   const semFoto = todos.filter((i) => !String(i.imagem || '').trim()).length;
   todos = todos.filter((i) => String(i.imagem || '').trim()); // só entram itens com foto
@@ -535,4 +635,4 @@ async function principal() {
   console.log(log.join('\n'), '\nTotal', todos.length, porCat);
 }
 if (require.main === module) principal();
-module.exports = { coletarLeilaoPro, lerCartoesLeilaoPro, coletarLeilotech, classificarLivre, tipoLeilaoSuperbid, tipoLeilaoLeilo, coletarLeilo, coletarSuperbid, marcaModeloDoTitulo, anoDoTitulo, classificarSuperbid, csv };
+module.exports = { itensDoRoboLocal, lerCsvSimples, coletarSoleon, lerCartoesSoleon, coletarLeilaoPro, lerCartoesLeilaoPro, coletarLeilotech, classificarLivre, tipoLeilaoSuperbid, tipoLeilaoLeilo, coletarLeilo, coletarSuperbid, marcaModeloDoTitulo, anoDoTitulo, classificarSuperbid, csv };
