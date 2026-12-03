@@ -133,7 +133,6 @@ itens	tipo de leilão | quem vende
 19	Extrajudicial / Empresas | VIA VAREJO S A
 19	Judicial | cargneluttileiloes.com.br
 19	Extrajudicial / Empresas | nsleiloes.lel.br
-18	Judicial | TRIBUNAL DE JUSTICA DE SANTA CATARINA
 18	Público / Administrativo (prefeituras) | Município de Tramandaí/RS
 18	Órgãos públicos (Detran, Junta Comercial…) | COMPANHIA DE ELETRICIDADE DO ESTADO DA BAHIA COELBA
 18	Extrajudicial / Empresas | SERVENG CIVILSAN S A EMPRESAS ASSOCIADAS DE ENGENHARIA
@@ -143,6 +142,7 @@ itens	tipo de leilão | quem vende
 18	Extrajudicial / Empresas | lottileiloes.com.br
 18	Judicial | agencialeilao.com.br
 18	Extrajudicial / Empresas | marceloleiloeiro.com.br
+17	Judicial | TRIBUNAL DE JUSTICA DE SANTA CATARINA
 17	Extrajudicial / Empresas | LSI ADMINISTRACAO E SERVICOS S A
 17	Extrajudicial / Empresas | Rodrigão Carretas Ltda
 17	Extrajudicial / Empresas | COMERCIAL DE VANS E UTILITARIOS LTDA
