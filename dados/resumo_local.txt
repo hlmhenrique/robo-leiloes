@@ -1,5 +1,8 @@
-Atualizado em 2026-12-02T22:53:34.029Z
-Total: 2722 (de 2803 lidos, sem foto/repetidos descartados)
-Por categoria: {"Imóveis":1030,"Carros":920,"Caminhões e Ônibus":125,"Peças, Reboques e Acessórios":45,"Casa e Decoração":80,"Joias e Relógios":15,"Eletrodomésticos":80,"Motos":93,"Implementos Agrícolas":87,"Sucatas de Veículos":114,"Ferramentas":55,"Arte":6,"Informática":72}
-Soleon: 2184 itens em 90 de 119 sites
+Atualizado em 2026-12-03T00:08:25.553Z
+Total: 2656 (de 2737 lidos, sem foto/repetidos descartados)
+Por categoria: {"Imóveis":1030,"Carros":877,"Caminhões e Ônibus":119,"Peças, Reboques e Acessórios":44,"Casa e Decoração":79,"Joias e Relógios":15,"Eletrodomésticos":80,"Motos":93,"Implementos Agrícolas":87,"Sucatas de Veículos":109,"Ferramentas":49,"Arte":6,"Informática":68}
+Soleon leilaosantos.com.br/veiculo: erro TypeError: fetch failed
+Soleon ricoleiloes.com.br/veiculo: erro TypeError: fetch failed
+Soleon: 2146 itens em 89 de 119 sites
+Soleon detalhes: 1739 de 2146 lotes completados, 379 falhas, 28 descartados por data vencida
 Leilão Pro: 619 itens em 29 de 37 sites
