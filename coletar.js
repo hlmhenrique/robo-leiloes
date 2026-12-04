@@ -327,12 +327,12 @@ async function coletarLeilaoPro(log, dominios) {
     for (const cat of CATS_LEILAOPRO) {
       let html = '';
       try {
-        const ctl = new AbortController(); const t = setTimeout(() => ctl.abort(), 30000);
+        const ctl = new AbortController(); const t = setTimeout(() => ctl.abort(), 15000);
         const r = await fetch(`https://${host}/leilao/lotes/${cat}`, { headers: { 'User-Agent': UA, Accept: 'text/html,*/*' }, redirect: 'follow', signal: ctl.signal });
         clearTimeout(t);
         if (!r.ok) { if (falhas++ < 5) log.push(`LeilaoPro ${dom}/${cat}: HTTP ${r.status}`); continue; }
         html = await r.text();
-      } catch (e) { if (falhas++ < 5) log.push(`LeilaoPro ${dom}/${cat}: erro ${String(e).slice(0, 60)}`); continue; }
+      } catch (e) { if (falhas++ < 5) log.push(`LeilaoPro ${dom}/${cat}: erro ${String(e).slice(0, 60)}`); break; }
       for (const x of lerCartoesLeilaoPro(html, host)) {
         if (x.data && (x.data < HOJE || x.data > DATA_LIMITE || x.data > '2035-12-31')) continue;
         let categoria = classificarLivre(x.titulo);
@@ -353,6 +353,7 @@ async function coletarLeilaoPro(log, dominios) {
       await dormir(600);
     }
     if (doSite) sitesComLotes++;
+    if (process.env.ROBO_LOCAL) console.log(`Leilão Pro ${dominios.indexOf(dom) + 1}/${dominios.length} ${dom}: ${doSite} itens`);
   }
   log.push(`Leilão Pro: ${itens.length} itens em ${sitesComLotes} de ${dominios.length} sites`);
   return itens;
@@ -386,7 +387,49 @@ function lerCartoesSoleon(html, host) {
   }
   return out;
 }
-async function coletarSoleon(log, dominios) {
+
+// Abre a página de cada lote Soleon para pegar cidade/UF, data do leilão e comitente (só no robô local)
+function lerDetalheSoleon(html) {
+  const b = html.replace(/<script[\s\S]*?<\/script>/g, '');
+  const t = b.replace(/<[^>]+>/g, '|').replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/\s+/g, ' ').replace(/(\| ?)+/g, '|');
+  const pega = (re) => ((t.match(re) || [])[1] || '').trim();
+  const comitente = pega(/Comitente:\|([^|]{1,80})/);
+  let cu = pega(/\|Cidade:\|([^|]{1,60})/);
+  let cidade = '', uf = '';
+  let m = cu.match(/^(.+?)\s*[\/-]\s*([A-Z]{2})\s*$/);
+  if (m) { cidade = m[1].trim(); uf = m[2]; }
+  if (!uf) { const loc = pega(/Local de Exposi[^|]*\|([^|]{1,120})/); m = loc.match(/-\s*([^-|]+?)\s*-\s*([A-Z]{2})\s*$/); if (!m) m = loc.match(/([^-|]+?)\s*-\s*([A-Z]{2})\s*$/); if (m) { cidade = m[1].trim(); uf = m[2]; } }
+  const datas = [];
+  for (const mm of t.matchAll(/Data[^|]{0,40}:\|(\d\d)\/(\d\d)\/(\d{4})/g)) datas.push(`${mm[3]}-${mm[2]}-${mm[1]}`);
+  const futuras = datas.filter((d) => d >= HOJE).sort();
+  return { comitente, cidade, uf, data: futuras[0] || '', encerrado: datas.length > 0 && futuras.length === 0 };
+}
+async function enriquecerSoleon(itens, log) {
+  let i = 0, ok = 0, falhas = 0, encerrados = 0;
+  async function trabalhador() {
+    while (i < itens.length) {
+      const it = itens[i++];
+      try {
+        const ctl = new AbortController(); const tmo = setTimeout(() => ctl.abort(), 12000);
+        const r = await fetch(it.link, { headers: { 'User-Agent': UA, Accept: 'text/html,*/*' }, redirect: 'follow', signal: ctl.signal });
+        clearTimeout(tmo);
+        if (!r.ok) { falhas++; continue; }
+        const d = lerDetalheSoleon(await r.text());
+        if (d.encerrado) { it.descartar = true; encerrados++; continue; }
+        if (d.uf && UFS.includes(d.uf)) { it.estado = d.uf; if (d.cidade) it.cidade = d.cidade; }
+        if (d.data) it.data = d.data;
+        if (d.comitente) { it.origem = d.comitente + ' ' + (it.origem || ''); it.tipoLeilao = tipoLeilaoGenerico(/\bjudicial\b|tribunal|\bvara\b/i.test(d.comitente), d.comitente + ' ' + (it.origem || ''), it.titulo, it.categoria); }
+        ok++;
+      } catch (e) { falhas++; }
+      if (process.env.ROBO_LOCAL && i % 100 === 0) console.log(`Detalhes ${i}/${itens.length}`);
+      await dormir(250);
+    }
+  }
+  await Promise.all([1, 2, 3, 4, 5].map(trabalhador));
+  log.push(`Soleon detalhes: ${ok} de ${itens.length} lotes completados, ${falhas} falhas, ${encerrados} descartados por data vencida`);
+  return itens.filter((x) => !x.descartar);
+}
+async function coletarSoleon(log, dominios, detalhes) {
   const itens = [];
   let sitesComLotes = 0, falhas = 0;
   for (const dom of dominios) {
@@ -394,12 +437,12 @@ async function coletarSoleon(log, dominios) {
     for (const cat of CATS_SOLEON) {
       let html = '';
       try {
-        const ctl = new AbortController(); const t = setTimeout(() => ctl.abort(), 30000);
+        const ctl = new AbortController(); const t = setTimeout(() => ctl.abort(), 12000);
         const r = await fetch(`https://${dom}/lotes/${cat}`, { headers: { 'User-Agent': UA, Accept: 'text/html,*/*' }, redirect: 'follow', signal: ctl.signal });
         clearTimeout(t);
         if (!r.ok) { if (falhas++ < 8) log.push(`Soleon ${dom}/${cat}: HTTP ${r.status}`); continue; }
         html = await r.text();
-      } catch (e) { if (falhas++ < 8) log.push(`Soleon ${dom}/${cat}: erro ${String(e).slice(0, 60)}`); continue; }
+      } catch (e) { if (falhas++ < 8) log.push(`Soleon ${dom}/${cat}: erro ${String(e).slice(0, 60)}`); break; }
       for (const x of lerCartoesSoleon(html, dom)) {
         const texto = x.titulo + ' ' + x.mm;
         let categoria = cat === 'imovel' ? 'Imóveis' : classificarLivre(texto);
@@ -424,8 +467,10 @@ async function coletarSoleon(log, dominios) {
       await dormir(600);
     }
     if (doSite) sitesComLotes++;
+    if (process.env.ROBO_LOCAL) console.log(`Soleon ${dominios.indexOf(dom) + 1}/${dominios.length} ${dom}: ${doSite} itens`);
   }
   log.push(`Soleon: ${itens.length} itens em ${sitesComLotes} de ${dominios.length} sites`);
+  if (detalhes) return await enriquecerSoleon(itens, log);
   return itens;
 }
 
@@ -606,6 +651,24 @@ function itensDoRoboLocal(log) {
   } catch (e) { log.push('Robô local: erro ' + String(e).slice(0, 100)); return []; }
 }
 
+
+// Corrige motos que vieram marcadas como Carros/Utilitários (acontece em vários leiloeiros)
+const MARCAS_SO_MOTO = /^(yamaha|dafra|sundown|kasinski|shineray|haojue|kawasaki|harley|harley-davidson|triumph|ducati|royal enfield|avelloz|traxx|bajaj|kymco|vespa|piaggio|mv agusta|aprilia|ktm|husqvarna|benelli|zontes|voltz)$/;
+const MODELO_MOTO = /^(cg\d*|cb\d*r?|cbr\d*|cbx\d*|xre\d*|nxr\d*|bros|biz|pop|pcx|titan|fan|xr\d*|xl\d*|twister|turuna|sahara|tornado|elite|lead|nc\d+|nx\d*|hornet|shadow|sh\d+|adv|falcon|intruder|en\d+|yes|gs\d+|gsx\w*|burgman|vstrom|dr\d*|address|125|150|160|250|300)$/;
+function ehMoto(i) {
+  const marca = norm(i.marca), modelo = norm(i.modelo).split(' ')[0];
+  const t = norm(i.titulo);
+  if (/\b(moto|motocicleta|ciclomotor|motoneta|scooter|triciclo)\b/.test(t) && !/\b(caminhao|carreta|reboque)\b/.test(t)) return true;
+  if (MARCAS_SO_MOTO.test(marca)) return true;
+  if (/^(honda|suzuki)$/.test(marca) && MODELO_MOTO.test(modelo)) return true;
+  return false;
+}
+function corrigeCategorias(itens) {
+  let n = 0;
+  for (const i of itens) if ((i.categoria === 'Carros' || i.categoria === 'Utilitários') && ehMoto(i)) { i.categoria = 'Motos'; n++; }
+  return n;
+}
+
 async function principal() {
   const log = [DIAS_A_FRENTE ? `Período: de ${HOJE} até ${DATA_LIMITE} (${DIAS_A_FRENTE} dias)` : 'Período: sem limite de data'];
   let todos = [];
@@ -613,6 +676,7 @@ async function principal() {
     try { todos = todos.concat(await fn(log)); } catch (e) { log.push(`${nome}: ERRO ${String(e).slice(0, 200)}`); }
   }
   todos = todos.concat(itensDoRoboLocal(log));
+  log.push(`Motos corrigidas (estavam como Carros/Utilitários): ${corrigeCategorias(todos)}`);
   todos = todos.filter((i) => !i.data || i.data <= DATA_LIMITE);
   const semFoto = todos.filter((i) => !String(i.imagem || '').trim()).length;
   todos = todos.filter((i) => String(i.imagem || '').trim()); // só entram itens com foto
@@ -635,4 +699,4 @@ async function principal() {
   console.log(log.join('\n'), '\nTotal', todos.length, porCat);
 }
 if (require.main === module) principal();
-module.exports = { itensDoRoboLocal, lerCsvSimples, coletarSoleon, lerCartoesSoleon, coletarLeilaoPro, lerCartoesLeilaoPro, coletarLeilotech, classificarLivre, tipoLeilaoSuperbid, tipoLeilaoLeilo, coletarLeilo, coletarSuperbid, marcaModeloDoTitulo, anoDoTitulo, classificarSuperbid, csv };
+module.exports = { ehMoto, corrigeCategorias, lerDetalheSoleon, itensDoRoboLocal, lerCsvSimples, coletarSoleon, lerCartoesSoleon, coletarLeilaoPro, lerCartoesLeilaoPro, coletarLeilotech, classificarLivre, tipoLeilaoSuperbid, tipoLeilaoLeilo, coletarLeilo, coletarSuperbid, marcaModeloDoTitulo, anoDoTitulo, classificarSuperbid, csv };
