@@ -16,11 +16,11 @@ itens	tipo de leilão | quem vende
 132	Extrajudicial / Empresas | USINA ELDORADO SA
 126	Extrajudicial / Empresas | GOLD WAY COMERCIO DE IMPORTAÇÃO E EXPORTAÇÃO LTDA
 112	Extrajudicial / Empresas | Vali Metais Ltda
+82	Extrajudicial / Empresas | DÉBSON MANCHINE HILÁRIO ME
 80	Extrajudicial / Empresas | Luiz Soares Guimarães
 80	Venda direta | Colliers International do Brasil Consultoria Ltda
 76	Venda direta | BANCO INTER S/A
 73	Público / Administrativo (prefeituras) | MUNICÍPIO DE MARINGA
-73	Extrajudicial / Empresas | DÉBSON MANCHINE HILÁRIO ME
 70	Extrajudicial / Empresas | WCP ELETRO - COMERCIO LTDA
 68	Recuperado de financiamento | BANCO CNH INDUSTRIAL CAPITAL S/A
 67	Recuperado de financiamento | renovarleiloes.com.br
@@ -46,6 +46,7 @@ itens	tipo de leilão | quem vende
 40	Extrajudicial / Empresas | LICITAÇÃO ABERTA CAIXA - 0046/0326 - CPVE/RE
 40	Extrajudicial / Empresas | fernandaleiloes.lel.br
 37	Extrajudicial / Empresas | MARCAO TRATORES E IMPLEMENTOS LTDA
+37	Extrajudicial / Empresas | Locaza Andaimes Maquinas e Equipamentos
 37	Extrajudicial / Empresas | leiloesceruli.com.br
 36	Extrajudicial / Empresas | BACURI IMPERIAL MAQUINAS E IMPLEMENTOS AGRICOLAS LTDA
 36	Extrajudicial / Empresas | isaiasleiloes.com.br
@@ -136,13 +137,13 @@ itens	tipo de leilão | quem vende
 20	Extrajudicial / Empresas | joaoemilio.com.br
 20	Extrajudicial / Empresas | machadoleiloeiro.com.br
 20	Extrajudicial / Empresas | construbemleiloes.com.br
-19	Judicial | TRIBUNAL DE JUSTICA DE SANTA CATARINA
 19	Extrajudicial / Empresas | Bunge Alimentos SA
 19	Extrajudicial / Empresas | Companhia Paulista de Força e Luz
 19	Extrajudicial / Empresas | VIA VAREJO S A
 19	Extrajudicial / Empresas | BRAPAN SERVICOS E COMERCIO LTDA
 19	Judicial | cargneluttileiloes.com.br
 19	Extrajudicial / Empresas | nsleiloes.lel.br
+18	Judicial | TRIBUNAL DE JUSTICA DE SANTA CATARINA
 18	Público / Administrativo (prefeituras) | Município de Tramandaí/RS
 18	Órgãos públicos (Detran, Junta Comercial…) | COMPANHIA DE ELETRICIDADE DO ESTADO DA BAHIA COELBA
 18	Extrajudicial / Empresas | SERVENG CIVILSAN S A EMPRESAS ASSOCIADAS DE ENGENHARIA
@@ -183,6 +184,7 @@ itens	tipo de leilão | quem vende
 15	Judicial | cravoleiloes.com.br
 15	Judicial | tenleilao.com.br
 14	Extrajudicial / Empresas | MANSERV FACILITIES LTDA
+14	Extrajudicial / Empresas | ALUISIO MENDES DOS ANJOS ME
 14	Recuperado de financiamento | COOPERATIVA DE CRÉDITO E INVESTIMENTO COM INTERAÇÃO SOLIDÁRIA TRANSFORMAÇÃO
 14	Extrajudicial / Empresas | Adriano Lopes Cambauva
 14	Público / Administrativo (prefeituras) | Município de Vargem/SC
@@ -217,7 +219,6 @@ itens	tipo de leilão | quem vende
 13	Público / Administrativo (prefeituras) | machadoleiloeiro.com.br
 13	Órgãos públicos (Detran, Junta Comercial…) | macedoleiloes.com.br
 12	Público / Administrativo (prefeituras) | MUNICIPIO DE CUNHATAI
-12	Extrajudicial / Empresas | ALUISIO MENDES DOS ANJOS ME
 12	Extrajudicial / Empresas | NEARA TRANSPORTE E TURISMO LTDA
 12	Público / Administrativo (prefeituras) | PREFEITURA DE VARJÃO
 12	Público / Administrativo (prefeituras) | Municipio de Sao Lourenco D Oeste
@@ -255,6 +256,7 @@ itens	tipo de leilão | quem vende
 10	Extrajudicial / Empresas | RB COMERCIO DE VEICULOS LTDA
 10	Extrajudicial / Empresas | IBQ INDUSTRIAS QUIMICAS SA
 10	Extrajudicial / Empresas | HYUNDAI MOTOR BRASIL MONTADORA DE AUTOMOVEIS LTDA
+10	Recuperado de financiamento | COOPERATIVA DE CRÉDITO E INVESTIMENTO COM INTEGRAÇÃO SOLIDÁRIA INTEGRAÇÃO ¿ CRESOL INTEGRAÇÃO
 10	Recuperado de financiamento | CONSORCIO PONTE RIO TOCANTINS
 10	Extrajudicial / Empresas | Salobo Metais SA
 10	Venda direta | ASA Aluminio S A
@@ -295,7 +297,9 @@ itens	tipo de leilão | quem vende
 8	Extrajudicial / Empresas | FOSTER EQUIPAMENTOS LTDA ME
 8	Extrajudicial / Empresas | VALORIZE COMERCIO E SERVIÇOS LTDA
 8	Público / Administrativo (prefeituras) | Prefeitura Municipal de Tomazina
+8	Extrajudicial / Empresas | TALUDE COMERCIAL E EMPREENDIMENTOS LTDA.
 8	Venda direta | Montreal Comercio de Equipamentos Industriais Ltda
+8	Judicial | LEILÃO DE JAZIGOS E CARNEIROS PERPÉTUOS — 48ª VARA CÍVEL DA ...
 8	Extrajudicial / Empresas | LEILÃO FEVEREIRO 2027
 8	Recuperado de financiamento | colodeteleiloes.com.br
 8	Sinistrado - Sucata | joaoemilio.com.br
@@ -321,6 +325,7 @@ itens	tipo de leilão | quem vende
 7	Extrajudicial / Empresas | USINA FRUTAL ACUCAR E ALCOOL
 7	Extrajudicial / Empresas | luis mielli augusto
 7	Público / Administrativo (prefeituras) | Município de Lupionópolis/PR
+7	Recuperado de financiamento | COOPERATIVA DE CRÉDITO E INVESTIMENTO COM INTERAÇÃO SOLIDÁRIA PLANALTO SUL
 7	Extrajudicial / Empresas | ENTEC SERVICOS E LOCACOES DE EQUIPAMENTOS LTDA
 7	Extrajudicial / Empresas | ECOGEN BRASIL SOLUCOES ENERGETICAS S.A.
 7	Extrajudicial / Empresas | VALLOUREC SOLUCOES TUBULARES DO BRASIL SA
@@ -343,7 +348,6 @@ itens	tipo de leilão | quem vende
 6	Recuperado de financiamento | Cooperativa de Crédito, Poupança e Investimento Norte Sul - Sicredi Norte Sul
 6	Extrajudicial / Empresas | Cooperativa de Produção e Consumo Concórdia
 6	Extrajudicial / Empresas | SUELI ADELINA MORESCO ZANELLA
-6	Recuperado de financiamento | COOPERATIVA DE CRÉDITO E INVESTIMENTO COM INTEGRAÇÃO SOLIDÁRIA INTEGRAÇÃO ¿ CRESOL INTEGRAÇÃO
 6	Extrajudicial / Empresas | EMPRESA DE CIMENTOS LIZ SA
 6	Venda direta | TROPICAL AGRÍCOLA LTDA.
 6	Público / Administrativo (prefeituras) | PREFEITURA MUNICIPAL DE VISTA ALEGRE
@@ -392,10 +396,6 @@ itens	tipo de leilão | quem vende
 5	Extrajudicial / Empresas | TECMAR TRANSPORTES LTDA
 5	Extrajudicial / Empresas | OXY COMPANHIA HIPOTECARIA
 5	Venda direta | PAULO CESAR PIRES DA SILVA
+5	Recuperado de financiamento | COOPERATIVA DE CRÉDITO E INVESTIMENTO COM INTERAÇÃO SOLIDÁRIA COOPERAR
 5	Extrajudicial / Empresas | INSTITUTO DE TECNOLOGIA PARA O DESENVOLVIMENTO
 5	Venda direta | Edevaldo Rovaris
-5	Recuperado de financiamento | COOPERATIVA DE CREDITO E INVESTIMENTO COM INTERACAO SOLIDARIA VALE DAS AGUAS PR/MG
-5	Extrajudicial / Empresas | LEILÃO DE IMÓVEIS DA CELESC S.A.
-5	Extrajudicial / Empresas | LEILÃO FEDERAL - DF, ES, GO, MS, MT, PR, RS, SC
-5	Extrajudicial / Empresas | LEILÃO FEDERAL - SÃO PAULO
-5	Judicial | LEILÃO DE JAZIGOS E CARNEIROS PERPÉTUOS — 48ª VARA CÍVEL DA ...
