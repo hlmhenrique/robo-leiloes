@@ -15,6 +15,7 @@ itens	tipo de leilão | quem vende
 132	Extrajudicial / Empresas | USINA ELDORADO SA
 129	Recuperado de financiamento | SANTANDER SOCIEDADE DE CREDITO FINANCIAMENTO E INVESTIMENTO S/A
 112	Extrajudicial / Empresas | Vali Metais Ltda
+110	Extrajudicial / Empresas | LUCILENE APARECIDA CAETANO DOVIGO ME
 98	Recuperado de financiamento | BANCO CNH INDUSTRIAL CAPITAL S/A
 82	Extrajudicial / Empresas | DÉBSON MANCHINE HILÁRIO ME
 80	Venda direta | Colliers International do Brasil Consultoria Ltda
@@ -149,11 +150,11 @@ itens	tipo de leilão | quem vende
 20	Extrajudicial / Empresas | construbemleiloes.com.br
 19	Sinistrado - Monta não informada | MAPFRE SEGUROS GERAIS S/A
 19	Sinistrado - Monta não informada | BRASIL VEICULOS CIA DE SEGUROS S/A
+19	Judicial | TRIBUNAL DE JUSTICA DE SANTA CATARINA
 19	Extrajudicial / Empresas | CPFL SERVICOS, EQUIPAMENTOS, INDUSTRIA E COMERCIO S/A
 19	Extrajudicial / Empresas | BRAPAN SERVICOS E COMERCIO LTDA
 19	Judicial | cargneluttileiloes.com.br
 19	Extrajudicial / Empresas | nsleiloes.lel.br
-18	Judicial | TRIBUNAL DE JUSTICA DE SANTA CATARINA
 18	Público / Administrativo (prefeituras) | Município de Tramandaí/RS
 18	Órgãos públicos (Detran, Junta Comercial…) | COMPANHIA DE ELETRICIDADE DO ESTADO DA BAHIA COELBA
 18	Extrajudicial / Empresas | SERVENG CIVILSAN S A EMPRESAS ASSOCIADAS DE ENGENHARIA
@@ -237,6 +238,7 @@ itens	tipo de leilão | quem vende
 12	Extrajudicial / Empresas | VERSA ENGENHARIA AMBIENTAL LTDA
 12	Extrajudicial / Empresas | ACL TRANSPORTES LTDA
 12	Público / Administrativo (prefeituras) | Município de São Joaquim SC
+12	Extrajudicial / Empresas | 3º LEILÃO DE NOVEMBRO 2026
 12	Público / Administrativo (prefeituras) | LEILÃO DA PREFEITURA MUNICIPAL DE BENTO GONÇALVES
 12	Judicial | moraesleiloes.com.br
 12	Judicial | lancese.com.br
@@ -253,6 +255,7 @@ itens	tipo de leilão | quem vende
 11	Público / Administrativo (prefeituras) | MUNICÍPIO DE LINDOESTE
 11	Extrajudicial / Empresas | CRV INDUSTRIAL LTDA
 11	Extrajudicial / Empresas | IND&GROUP INTER-LOGISTICA INDUSTRIAIS LTDA
+11	Extrajudicial / Empresas | ALUISIO MENDES DOS ANJOS ME
 11	Público / Administrativo (prefeituras) | PREFEITURA DE NOVA PRATA/RS
 11	Judicial | tribunaleiloes.com.br
 11	Extrajudicial / Empresas | leilaoprime.com.br
@@ -308,7 +311,6 @@ itens	tipo de leilão | quem vende
 8	Extrajudicial / Empresas | TALUDE COMERCIAL E EMPREENDIMENTOS LTDA.
 8	Extrajudicial / Empresas | SULNORTE SERVIÇOS MARÍTIMOS LTDA
 8	Venda direta | Montreal Comercio de Equipamentos Industriais Ltda
-8	Extrajudicial / Empresas | LEILÃO CONSTRUTORA CEILÂNDIA PARTE 2
 8	Judicial | LEILÃO DE JAZIGOS E CARNEIROS PERPÉTUOS — 48ª VARA CÍVEL DA ...
 8	Extrajudicial / Empresas | LEILÃO FEVEREIRO 2027
 8	Recuperado de financiamento | colodeteleiloes.com.br
@@ -397,5 +399,3 @@ itens	tipo de leilão | quem vende
 5	Extrajudicial / Empresas | RENTAF EQUIPAMENTOS E TRANSPORTES LTDA
 5	Extrajudicial / Empresas | Marcílio Antônio Carneiro de Santana
 5	Extrajudicial / Empresas | TORSANI'S CONTABILIDADE LTDA
-5	Extrajudicial / Empresas | Bunge Alimentos SA
-5	Extrajudicial / Empresas | AL SOUZA TOLEDO LTDA
