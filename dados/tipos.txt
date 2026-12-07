@@ -3,13 +3,13 @@ itens	tipo de leilão | quem vende
 398	Extrajudicial / Empresas | ARGONSOLDAS COMERCIAL LTDA
 336	Judicial | TRIBUNAL DE JUSTICA DO PARANA
 302	Extrajudicial / Empresas | Dairo Lages Rosa
-290	Judicial | Tribunal De Justiça Do Estado De São Paulo
+291	Judicial | Tribunal De Justiça Do Estado De São Paulo
 276	Órgãos públicos (Detran, Junta Comercial…) | COMPANHIA DE TRÂNSITO E TRANSPORTE DE MACAPÁ
 246	Extrajudicial / Empresas | Usina de Açucar Santa Terezinha Ltda - EM RECUPERACAO JUDICIAL
 236	Recuperado de financiamento | Banco Santander Brasil SA
 236	Extrajudicial / Empresas | best informatica comercio digital ltda
+227	Extrajudicial / Empresas | WCP ELETRO - COMERCIO LTDA
 200	Extrajudicial / Empresas | VALERIA SCHREIBER BORTOLETTO
-190	Extrajudicial / Empresas | WCP ELETRO - COMERCIO LTDA
 142	Recuperado de financiamento | BANCO VOTORANTIM S/A
 133	Recuperado de financiamento | CONSORCIO MONITORA GUARULHOS
 132	Recuperado de financiamento | SANTANDER SOCIEDADE DE CREDITO FINANCIAMENTO E INVESTIMENTO S/A
@@ -17,7 +17,7 @@ itens	tipo de leilão | quem vende
 112	Extrajudicial / Empresas | Vali Metais Ltda
 110	Extrajudicial / Empresas | LUCILENE APARECIDA CAETANO DOVIGO ME
 99	Recuperado de financiamento | BANCO CNH INDUSTRIAL CAPITAL S/A
-82	Extrajudicial / Empresas | DÉBSON MANCHINE HILÁRIO ME
+83	Extrajudicial / Empresas | DÉBSON MANCHINE HILÁRIO ME
 80	Venda direta | Colliers International do Brasil Consultoria Ltda
 79	Extrajudicial / Empresas | Luiz Soares Guimarães
 77	Extrajudicial / Empresas | 55 361 344 BRUNO ELIAS DE SOUZA
@@ -93,6 +93,7 @@ itens	tipo de leilão | quem vende
 29	Público / Administrativo (prefeituras) | jvleiloes.lel.br
 29	Extrajudicial / Empresas | siteleiloes.com.br
 28	Público / Administrativo (prefeituras) | MUNICIPIO DE BARBOSA FERRAZ
+28	Recuperado de financiamento | COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO VALE DO PIQUIRI ABCD SICREDI VALE DO PIQUIRI
 28	Extrajudicial / Empresas | GEOVANNI RODRIGUES LOPES
 28	Extrajudicial / Empresas | G2L LOGISTICA
 28	Extrajudicial / Empresas | ferreiraleiloes.com.br
@@ -118,7 +119,6 @@ itens	tipo de leilão | quem vende
 25	Judicial | vegasleiloes.com.br
 24	Judicial | Tribunal de Justiça de Minas Gerais
 24	Extrajudicial / Empresas | E&P INFRAESTRUTURA S.A.
-23	Recuperado de financiamento | COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO VALE DO PIQUIRI ABCD SICREDI VALE DO PIQUIRI
 23	Extrajudicial / Empresas | RJ ARDOSIA EXPLORACAO E BENEFICIAMENTO LTDA
 23	Extrajudicial / Empresas | BP BIOENERGIA TROPICAL SA
 23	Extrajudicial / Empresas | Megane Conecta LTDA
@@ -243,7 +243,6 @@ itens	tipo de leilão | quem vende
 12	Judicial | lancese.com.br
 12	Judicial | rauppleiloes.com.br
 12	Extrajudicial / Empresas | renovarleiloes.com.br
-11	Extrajudicial / Empresas | TRANSNATAL CUSTÓDIA
 11	Extrajudicial / Empresas | THM SERVIÇOS INDUSTRIAIS E SEGURANÇA DO TRABALHO
 11	Extrajudicial / Empresas | VALDEMIR TEODORO FERREIRA
 11	Extrajudicial / Empresas | TR ALENCAR LOCACOES - LTDA
@@ -399,3 +398,4 @@ itens	tipo de leilão | quem vende
 5	Extrajudicial / Empresas | Marcílio Antônio Carneiro de Santana
 5	Extrajudicial / Empresas | TORSANI'S CONTABILIDADE LTDA
 5	Extrajudicial / Empresas | Bunge Alimentos SA
+5	Extrajudicial / Empresas | AL SOUZA TOLEDO LTDA
