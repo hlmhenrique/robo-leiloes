@@ -1,26 +1,26 @@
-Atualizado em 2026-12-11T10:00:19.354Z
-Total: 11887
-Por categoria: {"Carros":1693,"Motos":388,"Utilitários":68,"Sucatas de Veículos":645,"Caminhões e Ônibus":965,"Imóveis":2598,"Implementos Agrícolas":1594,"Informática":1030,"Peças, Reboques e Acessórios":576,"Casa e Decoração":477,"Eletrodomésticos":378,"Ferramentas":837,"Quadriciclos e Outros Veículos":14,"Joias e Relógios":574,"Arte":50}
-Por tipo de leilão: {"Extrajudicial / Empresas":6833,"Recuperado de financiamento":1287,"Sinistrado - Monta não informada":78,"Sinistrado - Sucata":114,"Judicial":1201,"Órgãos públicos (Detran, Junta Comercial…)":650,"Venda direta":740,"Público / Administrativo (prefeituras)":965,"Sinistrado - Média monta":10,"Sinistrado - Pequena monta":7,"Sinistrado - Grande monta":2}
+Atualizado em 2026-12-12T09:32:19.630Z
+Total: 11506
+Por categoria: {"Carros":1873,"Motos":559,"Utilitários":115,"Sucatas de Veículos":235,"Caminhões e Ônibus":723,"Implementos Agrícolas":1592,"Imóveis":2558,"Casa e Decoração":474,"Ferramentas":755,"Eletrodomésticos":396,"Informática":1007,"Peças, Reboques e Acessórios":544,"Quadriciclos e Outros Veículos":34,"Joias e Relógios":576,"Arte":65}
+Por tipo de leilão: {"Recuperado de financiamento":1248,"Extrajudicial / Empresas":6816,"Sinistrado - Monta não informada":162,"Sinistrado - Sucata":137,"Venda direta":818,"Judicial":1140,"Público / Administrativo (prefeituras)":941,"Órgãos públicos (Detran, Junta Comercial…)":223,"Sinistrado - Média monta":12,"Sinistrado - Pequena monta":7,"Sinistrado - Grande monta":2}
 Período: sem limite de data
-Leilo: 669 itens
-Superbid todas: total informado 23572
+Leilo: 802 itens
+Superbid todas: total informado 22942
 Superbid todas: parou na página 100 (limite)
-Superbid todas (mais distantes): total informado 23572
+Superbid todas (mais distantes): total informado 22942
 Superbid todas (mais distantes): parou na página 100 (limite)
-Superbid carros-motos: total informado 1442
-Superbid caminhoes-onibus: total informado 1050
-Superbid imoveis: total informado 1252
-Superbid: 82 lojas encontradas
-Superbid loja 1161: 16216 itens (acima do limite de 10 mil)
-Superbid loja 1161 (ordem inversa): 16216 itens (acima do limite de 10 mil)
-Superbid: 27180 itens (com repetições, que são removidas depois)
+Superbid carros-motos: total informado 1071
+Superbid caminhoes-onibus: total informado 1047
+Superbid imoveis: total informado 1209
+Superbid: 77 lojas encontradas
+Superbid loja 1161: 16274 itens (acima do limite de 10 mil)
+Superbid loja 1161 (ordem inversa): 16274 itens (acima do limite de 10 mil)
+Superbid: 26411 itens (com repetições, que são removidas depois)
 LeilaoPro biasileiloes.com.br/veiculos: HTTP 404
 LeilaoPro biasileiloes.com.br/sucatas: HTTP 404
 LeilaoPro biasileiloes.com.br/imoveis: HTTP 404
 LeilaoPro biasileiloes.com.br/maquinas: HTTP 404
 LeilaoPro biasileiloes.com.br/eletronicos: HTTP 404
-Leilão Pro: 581 itens em 38 de 59 sites
-Robô local: 2632 itens (arquivo de 3.4 dias atrás)
+Leilão Pro: 587 itens em 38 de 59 sites
+Robô local: 2632 itens (arquivo de 4.4 dias atrás)
 Motos corrigidas (estavam como Carros/Utilitários): 125
-Itens sem foto descartados: 192
+Itens sem foto descartados: 221
