@@ -10,10 +10,10 @@ itens	tipo de leilão | quem vende
 147	Extrajudicial / Empresas | Studio Forma Industria e Comercio de Moveis Ltda
 134	Recuperado de financiamento | CONSORCIO MONITORA GUARULHOS
 131	Público / Administrativo (prefeituras) | Município de Bambuí
-129	Recuperado de financiamento | SANTANDER SOCIEDADE DE CREDITO FINANCIAMENTO E INVESTIMENTO S/A
+128	Recuperado de financiamento | SANTANDER SOCIEDADE DE CREDITO FINANCIAMENTO E INVESTIMENTO S/A
+126	Recuperado de financiamento | BANCO PAN S/A
 112	Extrajudicial / Empresas | AGROPECUARIA MAGGI LTDA
 112	Extrajudicial / Empresas | Vali Metais Ltda
-110	Recuperado de financiamento | BANCO PAN S/A
 102	Extrajudicial / Empresas | LUCILENE APARECIDA CAETANO DOVIGO ME
 101	Extrajudicial / Empresas | jose carlos sousa de oliveira
 88	Recuperado de financiamento | BANCO VOTORANTIM S/A
@@ -30,20 +30,19 @@ itens	tipo de leilão | quem vende
 73	Extrajudicial / Empresas | renovarleiloes.com.br
 70	Recuperado de financiamento | BANCO INTER S/A
 68	Venda direta | Waldemir Leopoldo Christino
-65	Extrajudicial / Empresas | CASA DOS CHEFS LTDA EPP
+62	Extrajudicial / Empresas | CASA DOS CHEFS LTDA EPP
 59	Público / Administrativo (prefeituras) | MUNICIPIO DE DOIS VIZINHOS
 56	Público / Administrativo (prefeituras) | leffaleiloes.com.br
 55	Extrajudicial / Empresas | Importway Comercio Importacao e Exportacao Ltda
+54	Extrajudicial / Empresas | NORSA REFRIGERANTES S/A
 53	Venda direta | JOHN DEERE BRASIL LTDA
 53	Extrajudicial / Empresas | FERRER E CIA LTDA
-50	Extrajudicial / Empresas | NORSA REFRIGERANTES S/A
 49	Extrajudicial / Empresas | CIDADE CENTER NORTE S.A
 49	Judicial | Tribunal de Justiça de São Paulo
 48	Venda direta | UNIKITCHEN ELETRODOMESTICOS LTDA
 47	Extrajudicial / Empresas | BRUNO POLETTI LAURINI EIRELI
 47	Extrajudicial / Empresas | qleilao.lel.br
 42	Extrajudicial / Empresas | LGA SHOP LTDA
-41	Recuperado de financiamento | BANCO HONDA S/A
 41	Extrajudicial / Empresas | HNK BR INDÚSTRIA DE BEBIDAS LTDA.
 41	Extrajudicial / Empresas | Maria Isabely Cruz nobre
 41	Extrajudicial / Empresas | mullerleiloes.com.br
@@ -63,9 +62,9 @@ itens	tipo de leilão | quem vende
 34	Extrajudicial / Empresas | BACURI IMPERIAL MAQUINAS E IMPLEMENTOS AGRICOLAS LTDA
 34	Extrajudicial / Empresas | COMERCIAL AGRO EQUIPAMENTOS AGRICOLAS LTDA
 34	Extrajudicial / Empresas | danielgarcialeiloes.com.br
+33	Sinistrado - Monta não informada | ZURICH MINAS BRASIL SEGUROS S/A
 33	Extrajudicial / Empresas | ME TRANSPORTES LTDA
 33	Extrajudicial / Empresas | Investpro Consultoria Ltda
-32	Sinistrado - Monta não informada | ZURICH MINAS BRASIL SEGUROS S/A
 32	Extrajudicial / Empresas | GOLD WAY COMERCIO DE IMPORTAÇÃO E EXPORTAÇÃO LTDA
 32	Extrajudicial / Empresas | leiloesceruli.com.br
 32	Extrajudicial / Empresas | oroleiloes.lel.br
@@ -137,6 +136,7 @@ itens	tipo de leilão | quem vende
 22	Judicial | agostinholeiloes.com.br
 22	Extrajudicial / Empresas | rosanavale.com.br
 21	Recuperado de financiamento | CREDITAS SOLUCOES FINANCEIRAS LTDA
+21	Extrajudicial / Empresas | LEILOSHOP
 21	Extrajudicial / Empresas | LEONARDO DA SILVA ALVES NASCIMENTO
 21	Venda direta | PORTO SEGURO COMPANHIA DE SEGUROS GERAIS
 21	Extrajudicial / Empresas | LEILÃO COMARCA DE ROSARIO DO SUL / MARÇO/2027
@@ -149,7 +149,7 @@ itens	tipo de leilão | quem vende
 20	Extrajudicial / Empresas | lottileiloes.com.br
 20	Público / Administrativo (prefeituras) | amtleiloes.com.br
 20	Público / Administrativo (prefeituras) | rubemgarcia.com.br
-19	Extrajudicial / Empresas | LEILOSHOP
+19	Extrajudicial / Empresas | FORD MOTOR COMPANY BRASIL LTDA
 19	Extrajudicial / Empresas | Salobo Metais SA
 19	Extrajudicial / Empresas | BRAPAN SERVICOS E COMERCIO LTDA
 19	Extrajudicial / Empresas | MANINALDO BARBOSA COMERCIO DE PEÇAS
@@ -165,7 +165,6 @@ itens	tipo de leilão | quem vende
 18	Extrajudicial / Empresas | construbemleiloes.com.br
 18	Extrajudicial / Empresas | wspleiloes.com.br
 18	Extrajudicial / Empresas | marceloleiloeiro.com.br
-17	Extrajudicial / Empresas | FORD MOTOR COMPANY BRASIL LTDA
 17	Judicial | TRIBUNAL DE JUSTICA DE SANTA CATARINA
 17	Extrajudicial / Empresas | Rodrigão Carretas Ltda
 17	Extrajudicial / Empresas | COMERCIAL DE VANS E UTILITARIOS LTDA
@@ -181,10 +180,10 @@ itens	tipo de leilão | quem vende
 17	Extrajudicial / Empresas | leilaoprime.com.br
 17	Extrajudicial / Empresas | superleiloes.net
 16	Sinistrado - Monta não informada | MAPFRE SEGUROS GERAIS S/A
-16	Venda direta | Arremaq - UND
 16	Público / Administrativo (prefeituras) | Prefeitura Municipal de Caibi
 16	Extrajudicial / Empresas | COMPANHIA DE GAS DE SAO PAULO COMGAS
 16	Extrajudicial / Empresas | RAIA DROGASIL S/A
+16	Venda direta | Arremaq - UND
 16	Extrajudicial / Empresas | COCAL COMERCIO INDUSTRIA CANAA AÇUCAR E ALCOOL LTDA
 16	Público / Administrativo (prefeituras) | MUNICIPIO DE PALMITINHO
 16	Extrajudicial / Empresas | FEDEX BRASIL LOGISTICA E TRANSPORTE LTDA
@@ -251,6 +250,7 @@ itens	tipo de leilão | quem vende
 11	Órgãos públicos (Detran, Junta Comercial…) | leffaleiloes.com.br
 11	Extrajudicial / Empresas | santayanaleiloes.com.br
 11	Público / Administrativo (prefeituras) | goldenbrazilleiloes.com.br
+10	Sinistrado - Sucata | MAPFRE SEGUROS GERAIS S/A
 10	Venda direta | Arremaq Arremaq
 10	Extrajudicial / Empresas | Duratex Florestal Ltda
 10	Extrajudicial / Empresas | ACL MANUTENÇÕES LTDA
@@ -274,7 +274,6 @@ itens	tipo de leilão | quem vende
 10	Público / Administrativo (prefeituras) | rjleiloes.com.br
 10	Extrajudicial / Empresas | pereiraleiloesce.com.br
 10	Órgãos públicos (Detran, Junta Comercial…) | danielgarcialeiloes.com.br
-9	Sinistrado - Sucata | MAPFRE SEGUROS GERAIS S/A
 9	Extrajudicial / Empresas | CERETTI INFORMATICA COMERCIO DE ELETRONICOS EIRELI
 9	Extrajudicial / Empresas | Nelson Santos rodrigues
 9	Extrajudicial / Empresas | Marcílio Antônio Carneiro de Santana
@@ -311,6 +310,7 @@ itens	tipo de leilão | quem vende
 8	Recuperado de financiamento | oroleiloes.lel.br
 8	Extrajudicial / Empresas | alemaoleiloeiro.com.br
 8	Recuperado de financiamento | gspleiloes.com.br
+7	Recuperado de financiamento | SANTANDER BRASIL ADMINISTRADORA DE CONSORCIO LTDA
 7	Sinistrado - Sucata | ZURICH MINAS BRASIL SEGUROS S/A
 7	Extrajudicial / Empresas | BRENCO COMPANHIA BRASILEIRA DE ENERGIA RENOVÁVEL
 7	Público / Administrativo (prefeituras) | Município de Lupionópolis/PR
@@ -365,6 +365,7 @@ itens	tipo de leilão | quem vende
 6	Público / Administrativo (prefeituras) | pimentelleiloes.com.br
 6	Judicial | arenaleilao.com.br
 6	Público / Administrativo (prefeituras) | renovarleiloes.com.br
+5	Recuperado de financiamento | BANCO TOYOTA
 5	Recuperado de financiamento | TRADICAO ADMINISTRADORA DE CONSORCIO LTDA
 5	Público / Administrativo (prefeituras) | Município de Campo Mourão
 5	Sinistrado - Sucata | ANTONIO FERREIRA DA SILVA
@@ -398,4 +399,3 @@ itens	tipo de leilão | quem vende
 5	Judicial | 3torresleiloes.com.br
 5	Judicial | bianchileiloes.com.br
 5	Público / Administrativo (prefeituras) | fernandaleiloes.lel.br
-5	Público / Administrativo (prefeituras) | rzleiloes.com.br
