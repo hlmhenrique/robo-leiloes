@@ -166,7 +166,6 @@ itens	tipo de leilão | quem vende
 17	Extrajudicial / Empresas | Harlo Comércio de Maquinas Ltda
 17	Extrajudicial / Empresas | Lucas Ricardo rubbo
 17	Público / Administrativo (prefeituras) | MUNICIPIO DE JARDINOPOLIS
-17	Extrajudicial / Empresas | GRANDE LEILÃO DE RELÍQUIAS E RARIDADES. (BELO HORIZONTE - MG...
 17	Judicial | oroleiloes.lel.br
 17	Judicial | rechleiloes.com.br
 16	Sinistrado - Monta não informada | MAPFRE SEGUROS GERAIS S/A
@@ -345,6 +344,7 @@ itens	tipo de leilão | quem vende
 6	Venda direta | AGROPEU AGRO INDUSTRIAL DE POMPEU SA
 6	Venda direta | CARGILL BIOENERGIA LTDA.
 6	Extrajudicial / Empresas | Menegotti Ind Met Ltda
+6	Extrajudicial / Empresas | 2º LEILÃO DE DEZEMBRO 2026
 6	Público / Administrativo (prefeituras) | PREFEITURA MUNICIPAL DE CHAPADA DO NORTE
 6	Extrajudicial / Empresas | LEILÕES DE DIVERSOS
 6	Extrajudicial / Empresas | LEILÃO DEZEMBRO 2026
