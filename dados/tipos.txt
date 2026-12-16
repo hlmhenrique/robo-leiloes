@@ -42,7 +42,6 @@ itens	tipo de leilão | quem vende
 42	Extrajudicial / Empresas | LGA SHOP LTDA
 40	Recuperado de financiamento | Banco Santander Brasil SA
 40	Extrajudicial / Empresas | HNK BR INDÚSTRIA DE BEBIDAS LTDA.
-40	Extrajudicial / Empresas | LEILÃO FEDERAL - IMÓVEIS PGNF
 40	Órgãos públicos (Detran, Junta Comercial…) | amtleiloes.com.br
 40	Órgãos públicos (Detran, Junta Comercial…) | rubemgarcia.com.br
 39	Extrajudicial / Empresas | Infotec Consultoria e Planejamento Ltda
@@ -57,6 +56,7 @@ itens	tipo de leilão | quem vende
 35	Extrajudicial / Empresas | gutembergaraujoleiloes.com.br
 34	Extrajudicial / Empresas | BACURI IMPERIAL MAQUINAS E IMPLEMENTOS AGRICOLAS LTDA
 34	Extrajudicial / Empresas | COMERCIAL AGRO EQUIPAMENTOS AGRICOLAS LTDA
+34	Extrajudicial / Empresas | LEILÃO FEDERAL - IMÓVEIS PGNF
 33	Extrajudicial / Empresas | Investpro Consultoria Ltda
 33	Recuperado de financiamento | renovarleiloes.com.br
 32	Extrajudicial / Empresas | MAX COMERCIO DE EQUIPAMENTOS E INTERMEDIACAO DE ATIVOS LTDA
@@ -138,6 +138,7 @@ itens	tipo de leilão | quem vende
 14	Extrajudicial / Empresas | L4B LOGISTICA LTDA
 14	Público / Administrativo (prefeituras) | PREFEITURA DE RIANÁPOLIS
 14	Extrajudicial / Empresas | TERRENOS NO CONDOMÍNIO RESIDENCIAL JOY CANTEGRIL, VIAMÃO/RS
+14	Extrajudicial / Empresas | VENDA DIRETA CIVIA- IMÓVEIS NA REGIÃO DE SANTA CATARINA E PA...
 14	Extrajudicial / Empresas | marceloleiloeiro.com.br
 14	Extrajudicial / Empresas | nsleiloes.lel.br
 14	Extrajudicial / Empresas | szortykaleiloes.com.br
@@ -184,8 +185,6 @@ itens	tipo de leilão | quem vende
 10	Sinistrado - Sucata | CLIC - CONSTRUCAO, LOCACAO, INDUSTRIA E COMERCIO LTDA
 10	Venda direta | ASA Aluminio S A
 10	Extrajudicial / Empresas | ACL MANUTENÇÕES LTDA
-10	Extrajudicial / Empresas | LEILÕES DE IMÓVEIS
-10	Extrajudicial / Empresas | VENDA DIRETA CIVIA- IMÓVEIS SC E PR
 10	Extrajudicial / Empresas | santayanaleiloes.com.br
 9	Recuperado de financiamento | CHEVROLET SERVIÇOS FINANCEIROS
 9	Recuperado de financiamento | BANCO DE LAGE LANDEN BRASIL S/A
@@ -196,6 +195,8 @@ itens	tipo de leilão | quem vende
 9	Venda direta | B-GREEN GESTAO AMBIENTAL
 9	Judicial | 5 Vara Federal de Maringá PR
 9	Público / Administrativo (prefeituras) | MUNICIPIO DE PINHEIRO PRETO
+9	Extrajudicial / Empresas | LEILÕES DE IMÓVEIS
+9	Judicial | LEILÃO JUDICIAL COMARCA DE ESPUMOSO
 9	Público / Administrativo (prefeituras) | fernandaleiloes.lel.br
 9	Público / Administrativo (prefeituras) | renovarleiloes.com.br
 9	Extrajudicial / Empresas | mpleilao.com.br
@@ -212,7 +213,6 @@ itens	tipo de leilão | quem vende
 8	Venda direta | Montreal Comercio de Equipamentos Industriais Ltda
 8	Judicial | LEILÃO DE JAZIGOS E CARNEIROS PERPÉTUOS — 48ª VARA CÍVEL DA ...
 8	Extrajudicial / Empresas | LEILÃO FEVEREIRO 2027
-8	Extrajudicial / Empresas | VENDA DIRETA DE IMÓVEIS NA REGIÃO NORTE DE SANTA CATARINA
 8	Extrajudicial / Empresas | leiloeirobarbieri.com.br
 8	Extrajudicial / Empresas | rauppleiloes.com.br
 7	Extrajudicial / Empresas | TF Agrícola Ltda
@@ -357,6 +357,7 @@ itens	tipo de leilão | quem vende
 3	Judicial | 14 Vara Federal de Curitiba - PR
 3	Público / Administrativo (prefeituras) | PREFEITURA MUNICIPAL DE TAQUARUCU DO SUL
 3	Recuperado de financiamento | COOPERATIVA: COOPERATIVA DE CRÉDITO E ECONOMIA COM INTERAÇÃO SOLIDÁRIA - CRESOL NOROESTE
+3	Extrajudicial / Empresas | IMÓVEIS COMERCIAIS E RESIDENCIAIS EM TRÊS CORAÇÕES/MG
 3	Extrajudicial / Empresas | MASSA FALIDA DE J&M ASSESSORIA GASTRONÔMICA LTDA E MASSA FAL...
 3	Extrajudicial / Empresas | MASSA FALIDA DE CLIPER - COMERCIO IMPORTACAO EXPORTACAO LTDA
 3	Extrajudicial / Empresas | MASSA FALIDA DE CONSTRUTORA LUPE LTDA E HALLSTATT INVESTIMEN...
@@ -365,7 +366,6 @@ itens	tipo de leilão | quem vende
 3	Extrajudicial / Empresas | zuccalmaglioleiloes.com.br
 2	Extrajudicial / Empresas | ITAPEVA II MULTICARTEIRA
 2	Recuperado de financiamento | TRADICAO ADMINISTRADORA DE CONSORCIO LTDA
-2	Recuperado de financiamento | COOPERATIVA DE CRÉDITO E ECONOMIA COM INTERAÇÃO SOLIDÁRIA - CRESOL EVOLUÇÃO
 2	Recuperado de financiamento | Cooperativa de Crédito, Poupança e Investimento Centro Sul- Sicredi Centro Sul PR/SC/RJ
 2	Extrajudicial / Empresas | COMISSAO NACIONAL DE ENERGIA NUCLEAR
 2	Sinistrado - Monta não informada | MVA Comercio e Serviços Automotivos Ltda
