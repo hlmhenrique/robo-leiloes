@@ -1,7 +1,7 @@
-Atualizado em 2026-12-20T14:01:41.877Z
-Total: 8752
-Por categoria: {"Carros":1223,"Motos":868,"Utilitários":88,"Sucatas de Veículos":100,"Caminhões e Ônibus":543,"Imóveis":1481,"Implementos Agrícolas":1192,"Casa e Decoração":488,"Informática":1076,"Joias e Relógios":77,"Ferramentas":883,"Eletrodomésticos":276,"Quadriciclos e Outros Veículos":52,"Peças, Reboques e Acessórios":360,"Arte":45}
-Por tipo de leilão: {"Recuperado de financiamento":924,"Sinistrado - Monta não informada":134,"Extrajudicial / Empresas":5011,"Sinistrado - Sucata":52,"Público / Administrativo (prefeituras)":401,"Venda direta":773,"Órgãos públicos (Detran, Junta Comercial…)":677,"Sinistrado - Grande monta":3,"Sinistrado - Pequena monta":4,"Sinistrado - Média monta":10,"Judicial":763}
+Atualizado em 2026-12-20T15:22:07.663Z
+Total: 9702
+Por categoria: {"Carros":1830,"Motos":943,"Utilitários":176,"Sucatas de Veículos":251,"Caminhões e Ônibus":572,"Imóveis":1481,"Implementos Agrícolas":1192,"Casa e Decoração":488,"Informática":1076,"Joias e Relógios":77,"Ferramentas":883,"Eletrodomésticos":276,"Quadriciclos e Outros Veículos":52,"Peças, Reboques e Acessórios":360,"Arte":45}
+Por tipo de leilão: {"Recuperado de financiamento":977,"Sinistrado - Monta não informada":136,"Extrajudicial / Empresas":5043,"Sinistrado - Sucata":203,"Público / Administrativo (prefeituras)":402,"Venda direta":857,"Órgãos públicos (Detran, Junta Comercial…)":677,"Sinistrado - Grande monta":3,"Sinistrado - Pequena monta":169,"Sinistrado - Média monta":472,"Judicial":763}
 Período: sem limite de data
 Leilo: 651 itens
 Superbid todas: total informado 22757
@@ -21,6 +21,6 @@ LeilaoPro biasileiloes.com.br/imoveis: HTTP 404
 LeilaoPro biasileiloes.com.br/maquinas: HTTP 404
 LeilaoPro biasileiloes.com.br/eletronicos: HTTP 404
 Leilão Pro: 477 itens em 35 de 59 sites
-Robô local: 525 itens (arquivo de 0.1 dias atrás)
+Robô local: 1475 itens (arquivo de 0 dias atrás)
 Motos corrigidas (estavam como Carros/Utilitários): 93
 Itens sem foto descartados: 228

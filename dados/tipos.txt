@@ -1,10 +1,13 @@
 itens	tipo de leilão | quem vende
 536	Órgãos públicos (Detran, Junta Comercial…) | Departamento Estadual de Transito do Estado do Amapa
+462	Sinistrado - Média monta | copart.com.br
 407	Extrajudicial / Empresas | ARGONSOLDAS COMERCIAL LTDA
 333	Judicial | TRIBUNAL DE JUSTICA DO PARANA
 255	Extrajudicial / Empresas | best informatica comercio digital ltda
 217	Judicial | Tribunal De Justiça Do Estado De São Paulo
+165	Sinistrado - Pequena monta | copart.com.br
 163	Extrajudicial / Empresas | Colombo Agroindustria SA
+151	Sinistrado - Sucata | copart.com.br
 147	Extrajudicial / Empresas | Studio Forma Industria e Comercio de Moveis Ltda
 138	Recuperado de financiamento | CONSORCIO MONITORA GUARULHOS
 131	Público / Administrativo (prefeituras) | Município de Bambuí
@@ -16,6 +19,7 @@ itens	tipo de leilão | quem vende
 102	Extrajudicial / Empresas | MAX COMERCIO DE EQUIPAMENTOS E INTERMEDIACAO DE ATIVOS LTDA
 101	Extrajudicial / Empresas | jose carlos sousa de oliveira
 86	Extrajudicial / Empresas | CASA SHOW OUTLET UTILIDADES DOMÉSTICAS LTDA
+84	Venda direta | copart.com.br
 83	Extrajudicial / Empresas | Luiz Soares Guimarães
 81	Extrajudicial / Empresas | DÉBSON MANCHINE HILÁRIO ME
 80	Venda direta | Colliers International do Brasil Consultoria Ltda
@@ -30,6 +34,7 @@ itens	tipo de leilão | quem vende
 54	Extrajudicial / Empresas | Importway Comercio Importacao e Exportacao Ltda
 53	Extrajudicial / Empresas | FERRER E CIA LTDA
 53	Venda direta | BANCO INTER S/A
+52	Recuperado de financiamento | copart.com.br
 50	Judicial | Tribunal de Justiça de São Paulo
 49	Recuperado de financiamento | Banco CNH Industrial Capital SA
 48	Extrajudicial / Empresas | BRUNO POLETTI LAURINI LTDA
@@ -49,6 +54,7 @@ itens	tipo de leilão | quem vende
 37	Extrajudicial / Empresas | Locaza Andaimes Maquinas e Equipamentos
 37	Extrajudicial / Empresas | MARCAO TRATORES E IMPLEMENTOS LTDA
 36	Extrajudicial / Empresas | BRANCO PERES ACUCAR E ALCOOL SA
+36	Extrajudicial / Empresas | copart.com.br
 35	Extrajudicial / Empresas | BACURI IMPERIAL MAQUINAS E IMPLEMENTOS AGRICOLAS LTDA
 35	Extrajudicial / Empresas | NOVA AMERICA AGRÍCOLA LTDA
 35	Extrajudicial / Empresas | gutembergaraujoleiloes.com.br
@@ -144,7 +150,6 @@ itens	tipo de leilão | quem vende
 14	Extrajudicial / Empresas | MIX COMERCIAL DE MOVEIS E EQUIPAMENTOS EIRELI
 14	Público / Administrativo (prefeituras) | PREFEITURA DE RIANÁPOLIS
 14	Extrajudicial / Empresas | 2º LEILÃO DE DEZEMBRO 2026 PARTE 2
-14	Extrajudicial / Empresas | joaoemilio.com.br
 14	Extrajudicial / Empresas | nsleiloes.lel.br
 14	Extrajudicial / Empresas | szortykaleiloes.com.br
 13	Recuperado de financiamento | Sicoob Coopermais
@@ -176,6 +181,7 @@ itens	tipo de leilão | quem vende
 11	Recuperado de financiamento | CONSORCIO PONTE RIO TOCANTINS
 11	Extrajudicial / Empresas | TIJOLARTE COM DE MAT P CONSTRUCAO LTDA ME
 11	Recuperado de financiamento | VENDA DIRETA IMÓVEIS UNIÃO CATARINENSE DE CONSÓRCIO
+11	Extrajudicial / Empresas | joaoemilio.com.br
 11	Judicial | renovarleiloes.com.br
 10	Venda direta | Arremaq Arremaq
 10	Extrajudicial / Empresas | TORSANI'S CONTABILIDADE LTDA
@@ -302,7 +308,6 @@ itens	tipo de leilão | quem vende
 4	Extrajudicial / Empresas | TERRENOS COMERCIAIS EM VIAMÃO SENADOR SALGADO FILHO
 4	Extrajudicial / Empresas | VENDA DIRETA DE IMÓVEIS NA REGIÃO NORTE DE SANTA CATARINA
 4	Extrajudicial / Empresas | VENDA DIRETA CIVIA- IMÓVEIS NA REGIÃO DE SANTA CATARINA E PA...
-4	Extrajudicial / Empresas | lanceleiloes.com.br
 4	Judicial | leiloestocantins.com
 4	Extrajudicial / Empresas | bianchileiloes.com.br
 4	Judicial | rauppleiloes.com.br
@@ -347,6 +352,7 @@ itens	tipo de leilão | quem vende
 3	Extrajudicial / Empresas | MASSA FALIDA DE CLIPER - COMERCIO IMPORTACAO EXPORTACAO LTDA
 3	Extrajudicial / Empresas | MASSA FALIDA DE CONSTRUTORA LUPE LTDA E HALLSTATT INVESTIMEN...
 3	Extrajudicial / Empresas | IMOVEIS EM GRAVATAÍ
+3	Extrajudicial / Empresas | lanceleiloes.com.br
 3	Extrajudicial / Empresas | rzleiloes.com.br
 3	Extrajudicial / Empresas | agilileiloes.com.br
 2	Sinistrado - Sucata | ITAPEVA II MULTICARTEIRA
@@ -393,9 +399,3 @@ itens	tipo de leilão | quem vende
 2	Extrajudicial / Empresas | TRANSMISSORA ALIANCA DE ENERGIA ELETRICA SA
 2	Sinistrado - Sucata | ASSOCIAÇÃO DE BENEFÍCIOS MÚTUOS DE AMIGOS
 2	Judicial | 15ª VARA FEDERAL DE CURITIBA
-2	Extrajudicial / Empresas | MOBICOM TELECOMUNICAÇÕES LTDA
-2	Extrajudicial / Empresas | BVN LOCACOES E SERVICOS LTDA
-2	Público / Administrativo (prefeituras) | Guincho Dois Irmãos LTDA
-2	Venda direta | AFRABELA EMPREENDIMENTOS LTDA
-2	Extrajudicial / Empresas | Fiasul Indústria de Fios Ltda
-2	Recuperado de financiamento | COOPERATIVA DE CRÉDITO E INVESTIMENTO COM INTERAÇÃO SOLIDÁRIA ALTO VALE
