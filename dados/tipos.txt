@@ -10,13 +10,14 @@ itens	tipo de leilão | quem vende
 131	Público / Administrativo (prefeituras) | Município de Bambuí
 121	Recuperado de financiamento | SANTANDER SOCIEDADE DE CREDITO FINANCIAMENTO E INVESTIMENTO S/A
 118	Extrajudicial / Empresas | AGROPECUARIA MAGGI LTDA
+115	Extrajudicial / Empresas | RAVI INDÚSTRIA E COMÉRCIO DE MATERIAIS EM GERAL LTDA
 112	Extrajudicial / Empresas | Vali Metais Ltda
 109	Extrajudicial / Empresas | SBM OFFSHORE DO BRASIL LTDA
 102	Extrajudicial / Empresas | MAX COMERCIO DE EQUIPAMENTOS E INTERMEDIACAO DE ATIVOS LTDA
 101	Extrajudicial / Empresas | jose carlos sousa de oliveira
 86	Extrajudicial / Empresas | CASA SHOW OUTLET UTILIDADES DOMÉSTICAS LTDA
 83	Extrajudicial / Empresas | Luiz Soares Guimarães
-82	Extrajudicial / Empresas | DÉBSON MANCHINE HILÁRIO ME
+81	Extrajudicial / Empresas | DÉBSON MANCHINE HILÁRIO ME
 80	Venda direta | Colliers International do Brasil Consultoria Ltda
 69	Recuperado de financiamento | BANCO INTER S/A
 66	Venda direta | Waldemir Leopoldo Christino
@@ -122,7 +123,6 @@ itens	tipo de leilão | quem vende
 17	Público / Administrativo (prefeituras) | Município de São Borja/RS
 17	Público / Administrativo (prefeituras) | MUNICIPIO DE JARDINOPOLIS
 16	Recuperado de financiamento | CHEVROLET SERVIÇOS FINANCEIROS
-16	Judicial | TRIBUNAL DE JUSTICA DE SANTA CATARINA
 16	Extrajudicial / Empresas | Rodrigão Carretas Ltda
 16	Extrajudicial / Empresas | COMERCIAL DE VANS E UTILITARIOS LTDA
 16	Extrajudicial / Empresas | Vander Carlos gnoatto
@@ -137,12 +137,14 @@ itens	tipo de leilão | quem vende
 15	Extrajudicial / Empresas | Adriano Lopes Cambauva
 15	Extrajudicial / Empresas | Salobo Metais SA
 15	Extrajudicial / Empresas | ALUISIO MENDES DOS ANJOS ME
+15	Judicial | TRIBUNAL DE JUSTICA DE SANTA CATARINA
 15	Extrajudicial / Empresas | TERRENOS NO CONDOMÍNIO RESIDENCIAL JOY CANTEGRIL, VIAMÃO/RS
 15	Extrajudicial / Empresas | snleiloes.com.br
 14	Sinistrado - Monta não informada | BRASIL VEICULOS CIA DE SEGUROS S/A
 14	Extrajudicial / Empresas | Andre de  Araujo
 14	Extrajudicial / Empresas | MIX COMERCIAL DE MOVEIS E EQUIPAMENTOS EIRELI
 14	Público / Administrativo (prefeituras) | PREFEITURA DE RIANÁPOLIS
+14	Extrajudicial / Empresas | 2º LEILÃO DE DEZEMBRO 2026 PARTE 2
 14	Extrajudicial / Empresas | marceloleiloeiro.com.br
 14	Extrajudicial / Empresas | nsleiloes.lel.br
 14	Extrajudicial / Empresas | szortykaleiloes.com.br
@@ -202,7 +204,6 @@ itens	tipo de leilão | quem vende
 9	Público / Administrativo (prefeituras) | fernandaleiloes.lel.br
 9	Público / Administrativo (prefeituras) | renovarleiloes.com.br
 9	Extrajudicial / Empresas | mpleilao.com.br
-8	Extrajudicial / Empresas | Mozart Krhishnaaor Rodrigues Freitas - ME
 8	Extrajudicial / Empresas | SEURECA LATAM LTDA
 8	Extrajudicial / Empresas | Rafael Bernardo dos Santos
 8	Recuperado de financiamento | Banco Nacional de Desenvolvimento Economico e Social
@@ -244,17 +245,15 @@ itens	tipo de leilão | quem vende
 6	Venda direta | CARGILL BIOENERGIA LTDA.
 6	Venda direta | COMERCIO DE METAIS PALMARES LTDA
 6	Extrajudicial / Empresas | João César Gomes
-6	Extrajudicial / Empresas | Menegotti Ind Met Ltda
 6	Recuperado de financiamento | Cooperativa de Crédito, Poupança e Investimento Norte Sul - Sicredi Norte Sul
+6	Extrajudicial / Empresas | Menegotti Ind Met Ltda
 6	Extrajudicial / Empresas | FORMULA MAQUINAS LTDA
-6	Extrajudicial / Empresas | 2º LEILÃO DE DEZEMBRO 2026
 6	Extrajudicial / Empresas | LEILÕES DE DIVERSOS
 6	Judicial | arenaleilao.com.br
 6	Público / Administrativo (prefeituras) | amtleiloes.com.br
 6	Judicial | bianchileiloes.com.br
 6	Público / Administrativo (prefeituras) | rubemgarcia.com.br
 5	Recuperado de financiamento | SAFRA CREDITO, FINANCIAMENTO E INVESTIMENTO S/A
-5	Sinistrado - Sucata | Mozart Krhishnaaor Rodrigues Freitas - ME
 5	Extrajudicial / Empresas | Companhia Paulista de Força e Luz
 5	Sinistrado - Sucata | MANINALDO BARBOSA COMERCIO DE PEÇAS
 5	Público / Administrativo (prefeituras) | PREFEITURA DE CAMPINORTE - GO
@@ -399,3 +398,4 @@ itens	tipo de leilão | quem vende
 2	Judicial | 15ª VARA FEDERAL DE CURITIBA
 2	Extrajudicial / Empresas | MOBICOM TELECOMUNICAÇÕES LTDA
 2	Extrajudicial / Empresas | BVN LOCACOES E SERVICOS LTDA
+2	Público / Administrativo (prefeituras) | Guincho Dois Irmãos LTDA
