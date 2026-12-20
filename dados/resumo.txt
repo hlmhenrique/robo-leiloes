@@ -1,7 +1,7 @@
-Atualizado em 2026-12-20T08:51:00.435Z
-Total: 8855
-Por categoria: {"Carros":1274,"Motos":861,"Utilitários":88,"Sucatas de Veículos":99,"Caminhões e Ônibus":548,"Imóveis":1523,"Implementos Agrícolas":1198,"Casa e Decoração":512,"Informática":1078,"Joias e Relógios":82,"Ferramentas":888,"Eletrodomésticos":246,"Quadriciclos e Outros Veículos":52,"Peças, Reboques e Acessórios":361,"Arte":45}
-Por tipo de leilão: {"Recuperado de financiamento":958,"Sinistrado - Monta não informada":137,"Extrajudicial / Empresas":5077,"Sinistrado - Sucata":56,"Público / Administrativo (prefeituras)":424,"Venda direta":773,"Órgãos públicos (Detran, Junta Comercial…)":655,"Sinistrado - Grande monta":3,"Sinistrado - Pequena monta":4,"Sinistrado - Média monta":10,"Judicial":758}
+Atualizado em 2026-12-20T11:31:27.387Z
+Total: 8752
+Por categoria: {"Carros":1223,"Motos":868,"Utilitários":88,"Sucatas de Veículos":100,"Caminhões e Ônibus":543,"Imóveis":1481,"Implementos Agrícolas":1192,"Casa e Decoração":488,"Informática":1076,"Joias e Relógios":77,"Ferramentas":883,"Eletrodomésticos":276,"Quadriciclos e Outros Veículos":52,"Peças, Reboques e Acessórios":360,"Arte":45}
+Por tipo de leilão: {"Recuperado de financiamento":924,"Sinistrado - Monta não informada":134,"Extrajudicial / Empresas":5011,"Sinistrado - Sucata":52,"Público / Administrativo (prefeituras)":401,"Venda direta":773,"Órgãos públicos (Detran, Junta Comercial…)":677,"Sinistrado - Grande monta":3,"Sinistrado - Pequena monta":4,"Sinistrado - Média monta":10,"Judicial":763}
 Período: sem limite de data
 Leilo: 651 itens
 Superbid todas: total informado 22757
@@ -21,6 +21,6 @@ LeilaoPro biasileiloes.com.br/imoveis: HTTP 404
 LeilaoPro biasileiloes.com.br/maquinas: HTTP 404
 LeilaoPro biasileiloes.com.br/eletronicos: HTTP 404
 Leilão Pro: 477 itens em 35 de 59 sites
-Robô local: 628 itens (arquivo de 4.4 dias atrás)
-Motos corrigidas (estavam como Carros/Utilitários): 85
+Robô local: 525 itens (arquivo de 0 dias atrás)
+Motos corrigidas (estavam como Carros/Utilitários): 93
 Itens sem foto descartados: 228
