@@ -1,8 +1,9 @@
 itens	tipo de leilão | quem vende
 536	Órgãos públicos (Detran, Junta Comercial…) | Departamento Estadual de Transito do Estado do Amapa
 462	Sinistrado - Média monta | copart.com.br
-407	Extrajudicial / Empresas | ARGONSOLDAS COMERCIAL LTDA
-333	Judicial | TRIBUNAL DE JUSTICA DO PARANA
+351	Judicial | TRIBUNAL DE JUSTICA DO PARANA
+330	Extrajudicial / Empresas | LIQUIDANDO. NET TECNOLOGIA E COMERCIO LTDA
+308	Extrajudicial / Empresas | ARGONSOLDAS COMERCIAL LTDA
 255	Extrajudicial / Empresas | best informatica comercio digital ltda
 217	Judicial | Tribunal De Justiça Do Estado De São Paulo
 165	Sinistrado - Pequena monta | copart.com.br
@@ -10,160 +11,148 @@ itens	tipo de leilão | quem vende
 151	Sinistrado - Sucata | copart.com.br
 147	Extrajudicial / Empresas | Studio Forma Industria e Comercio de Moveis Ltda
 138	Recuperado de financiamento | CONSORCIO MONITORA GUARULHOS
-131	Público / Administrativo (prefeituras) | Município de Bambuí
 121	Recuperado de financiamento | SANTANDER SOCIEDADE DE CREDITO FINANCIAMENTO E INVESTIMENTO S/A
 118	Extrajudicial / Empresas | AGROPECUARIA MAGGI LTDA
 115	Extrajudicial / Empresas | RAVI INDÚSTRIA E COMÉRCIO DE MATERIAIS EM GERAL LTDA
+114	Público / Administrativo (prefeituras) | Município de Bambuí
 112	Extrajudicial / Empresas | Vali Metais Ltda
 109	Extrajudicial / Empresas | SBM OFFSHORE DO BRASIL LTDA
 102	Extrajudicial / Empresas | MAX COMERCIO DE EQUIPAMENTOS E INTERMEDIACAO DE ATIVOS LTDA
 101	Extrajudicial / Empresas | jose carlos sousa de oliveira
+95	Público / Administrativo (prefeituras) | MUNICÍPIO DE MARINGA
+93	Recuperado de financiamento | BANCO VOTORANTIM S/A
 86	Extrajudicial / Empresas | CASA SHOW OUTLET UTILIDADES DOMÉSTICAS LTDA
 84	Venda direta | copart.com.br
 83	Extrajudicial / Empresas | Luiz Soares Guimarães
 81	Extrajudicial / Empresas | DÉBSON MANCHINE HILÁRIO ME
 80	Venda direta | Colliers International do Brasil Consultoria Ltda
+70	Recuperado de financiamento | BANCO PAN S/A
 69	Recuperado de financiamento | BANCO INTER S/A
 66	Venda direta | Waldemir Leopoldo Christino
-65	Recuperado de financiamento | BANCO VOTORANTIM S/A
 64	Extrajudicial / Empresas | Alexandre Silveira Pupo
 63	Venda direta | BRB BANCO DE BRASILIA SA
-62	Venda direta | ADDIANTE S/A
 61	Extrajudicial / Empresas | WITH FITNESS ACADEMIA LTDA
+60	Venda direta | ADDIANTE S/A
 56	Recuperado de financiamento | COOPERATIVA DE CREDITO E INVESTIMENTO COM INTERACAO SOLIDARIA GRANDES LAGOS PR/SP - CRESOL GRANDES L
-54	Extrajudicial / Empresas | Importway Comercio Importacao e Exportacao Ltda
 53	Extrajudicial / Empresas | FERRER E CIA LTDA
-53	Venda direta | BANCO INTER S/A
 52	Recuperado de financiamento | copart.com.br
+50	Venda direta | BANCO INTER S/A
 50	Judicial | Tribunal de Justiça de São Paulo
 49	Recuperado de financiamento | Banco CNH Industrial Capital SA
-48	Extrajudicial / Empresas | BRUNO POLETTI LAURINI LTDA
 48	Venda direta | UNIKITCHEN ELETRODOMESTICOS LTDA
-45	Recuperado de financiamento | BANCO PAN S/A
-43	Extrajudicial / Empresas | Agroindustrial Santa Juliana SA
+47	Extrajudicial / Empresas | BRUNO POLETTI LAURINI LTDA
+45	Extrajudicial / Empresas | LEILOSHOP
+45	Extrajudicial / Empresas | Maria Isabely Cruz nobre
 42	Extrajudicial / Empresas | GYNCELL CELULARES LTDA - ME
 42	Extrajudicial / Empresas | LGA SHOP LTDA
 42	Órgãos públicos (Detran, Junta Comercial…) | amtleiloes.com.br
 42	Órgãos públicos (Detran, Junta Comercial…) | rubemgarcia.com.br
+41	Sinistrado - Monta não informada | MAPFRE SEGUROS GERAIS S/A - SQG
+41	Recuperado de financiamento | OMNI S/A
 41	Extrajudicial / Empresas | zaccariasleiloes.com.br
 39	Extrajudicial / Empresas | HNT COMÉRCIO DE HORTIFRUTIGRANJEIROS S.A.
 39	Extrajudicial / Empresas | Infotec Consultoria e Planejamento Ltda
-38	Recuperado de financiamento | OMNI S/A
+38	Extrajudicial / Empresas | General Motors do Brasil Ltda
 38	Extrajudicial / Empresas | WILL COMERCIO DE MAQUINAS E EQUIPAMENTOS LTDA
 38	Extrajudicial / Empresas | renovarleiloes.com.br
-37	Extrajudicial / Empresas | Locaza Andaimes Maquinas e Equipamentos
 37	Extrajudicial / Empresas | MARCAO TRATORES E IMPLEMENTOS LTDA
 36	Extrajudicial / Empresas | BRANCO PERES ACUCAR E ALCOOL SA
 36	Extrajudicial / Empresas | copart.com.br
 35	Extrajudicial / Empresas | BACURI IMPERIAL MAQUINAS E IMPLEMENTOS AGRICOLAS LTDA
 35	Extrajudicial / Empresas | NOVA AMERICA AGRÍCOLA LTDA
 35	Extrajudicial / Empresas | gutembergaraujoleiloes.com.br
-34	Sinistrado - Monta não informada | ZURICH MINAS BRASIL SEGUROS S/A
-34	Extrajudicial / Empresas | HNK BR INDÚSTRIA DE BEBIDAS LTDA.
 34	Extrajudicial / Empresas | COMERCIAL AGRO EQUIPAMENTOS AGRICOLAS LTDA
 34	Extrajudicial / Empresas | LEILÃO FEDERAL - IMÓVEIS PGNF
 33	Recuperado de financiamento | Banco Santander Brasil SA
-33	Extrajudicial / Empresas | Investpro Consultoria Ltda
 33	Extrajudicial / Empresas | COBASI COMERCIO DE PROD BASICOS E INDUSTRIALIZADOS LTDA
-31	Recuperado de financiamento | ITAPEVA II MULTICARTEIRA
+32	Sinistrado - Monta não informada | ZURICH MINAS BRASIL SEGUROS S/A
 31	Extrajudicial / Empresas | ME TRANSPORTES LTDA
+30	Recuperado de financiamento | CREDITAS SOLUCOES FINANCEIRAS LTDA
 30	Extrajudicial / Empresas | GEOVANNI RODRIGUES LOPES
 30	Extrajudicial / Empresas | Cláudio grabowski Júnior
 30	Extrajudicial / Empresas | tudoleilao.com.br
 29	Órgãos públicos (Detran, Junta Comercial…) | lanceleiloes.com.br
-28	Sinistrado - Monta não informada | MAPFRE SEGUROS GERAIS S/A - SQG
 28	Extrajudicial / Empresas | MAQFORTE MAQUINAS AGRICOLAS LTDA
+28	Extrajudicial / Empresas | USINA SANTA ADELIA S A
 27	Extrajudicial / Empresas | Luiz Souza
 27	Venda direta | SERVENG CIVILSAN S A EMPRESAS ASSOCIADAS DE ENGENHARIA
 27	Público / Administrativo (prefeituras) | MUNICIPIO DE SAO PEDRO DO IVAI
-26	Órgãos públicos (Detran, Junta Comercial…) | COMPANHIA DE ELETRICIDADE DO ESTADO DA BAHIA COELBA
 26	Extrajudicial / Empresas | DESTILARIA VALE DO PARACATU AGROENERGIA S/A
 26	Extrajudicial / Empresas | Rodrigo Spalaor do Carmo
+26	Extrajudicial / Empresas | CARGILL BIOENERGIA LTDA.
 26	Extrajudicial / Empresas | HP COMERCIO DE EQUIPAMENTOS E MAQUINAS LTDA
 26	Extrajudicial / Empresas | AGROTERENAS S/A INDUSTRIAL CITRUS
 25	Extrajudicial / Empresas | BIOMA COMERCIO DE MOVEIS LTDA
 25	Extrajudicial / Empresas | ADEMIR BARBOSA
-25	Extrajudicial / Empresas | General Motors do Brasil Ltda
 25	Venda direta | Sertran Transportes e Servicos Ltda
 25	Extrajudicial / Empresas | M & M COMERCIO E IMPORTACAO DE PECAS LTDA
-24	Público / Administrativo (prefeituras) | PREFEITURA MUNICIPAL DE PINTÓPOLIS
-23	Extrajudicial / Empresas | Companhia Brasileira de Distribuição SA
-23	Extrajudicial / Empresas | L4B LOGISTICA LTDA
+24	Órgãos públicos (Detran, Junta Comercial…) | COMPANHIA DE ELETRICIDADE DO ESTADO DA BAHIA COELBA
+23	Recuperado de financiamento | STELLANTIS FINANCIAMENTOS S/A
 23	Extrajudicial / Empresas | Nova Celpra Implementos Industriais LTDA
 23	Público / Administrativo (prefeituras) | PREFEITURA MUNICIPAL DE MACAJUBA
 23	Público / Administrativo (prefeituras) | MUNICÍPIO DE OTACÍLIO COSTA/SC
 23	Extrajudicial / Empresas | Guincho Dois Irmãos LTDA
 23	Extrajudicial / Empresas | Danilo zago marcolino
 23	Extrajudicial / Empresas | qleilao.lel.br
-22	Extrajudicial / Empresas | HNK BR BEBIDAS LTDA.
-22	Extrajudicial / Empresas | COMPANHIA ENERGETICA DO RIO GRANDE DO NORTE COSERN
+22	Sinistrado - Monta não informada | MAPFRE SEGUROS GERAIS S/A
 22	Venda direta | Arremaq - MXM
 22	Venda direta | ASSOCIACAO DE POUPANCA E EMPRESTIMO POUPEX
 22	Venda direta | VOLKSWAGEN CAMINHOES E ONIBUS COMERCIO E SERVICOS LTDA
 22	Extrajudicial / Empresas | K-Tha Transportes Pesados Ltda
-21	Extrajudicial / Empresas | AGROPLANTA FERTILIZANTES E INOVAÇÕES LTDA
-21	Extrajudicial / Empresas | CARGILL BIOENERGIA LTDA.
+21	Recuperado de financiamento | BANCO HONDA S/A
 21	Venda direta | PORTO SEGURO COMPANHIA DE SEGUROS GERAIS
 21	Extrajudicial / Empresas | SLC AGRICOLA SA
 21	Extrajudicial / Empresas | LEILÃO COMARCA DE ROSARIO DO SUL / MARÇO/2027
 20	Extrajudicial / Empresas | Antonio Carlos Barros
+20	Extrajudicial / Empresas | Vander Carlos gnoatto
 20	Extrajudicial / Empresas | Lisa Maria Bezerra Silva
 20	Extrajudicial / Empresas | J. E. LEMOS DE LIMA & CIA LTDA
-19	Extrajudicial / Empresas | LEILOSHOP
-19	Recuperado de financiamento | BANCO HONDA S/A
-19	Extrajudicial / Empresas | MANINALDO BARBOSA COMERCIO DE PEÇAS
 19	Venda direta | SLC AGRICOLA SA
 19	Extrajudicial / Empresas | superleiloes.net
-18	Sinistrado - Monta não informada | MAPFRE SEGUROS GERAIS S/A
 18	Extrajudicial / Empresas | LEONARDO DA SILVA ALVES NASCIMENTO
 18	Venda direta | EISA - ESTALEIRO ILHA S/A - EM RECUPERACAO JUDICIAL
 18	Extrajudicial / Empresas | ALPER CONSULTORIA E CORRETORA DE SEGUROS S.A.
 18	Venda direta | AGROPECUARIA MAGGI LTDA
 18	Judicial | MINISTERIO DA JUSTICA E SEGURANCA PUBLICA (Senad)
-17	Recuperado de financiamento | CREDITAS SOLUCOES FINANCEIRAS LTDA
-17	Venda direta | Arremaq - UND
 17	Extrajudicial / Empresas | Harlo Comércio de Maquinas Ltda
+17	Venda direta | Arremaq - UND
 17	Extrajudicial / Empresas | O TELHAR AGROPECUARIA LTDA
 17	Extrajudicial / Empresas | AEROPORTOS BRASIL VIRACOPOS SA
 17	Público / Administrativo (prefeituras) | Município de São Borja/RS
 17	Público / Administrativo (prefeituras) | MUNICIPIO DE JARDINOPOLIS
-16	Recuperado de financiamento | CHEVROLET SERVIÇOS FINANCEIROS
+16	Sinistrado - Monta não informada | BRASIL VEICULOS CIA DE SEGUROS S/A
 16	Extrajudicial / Empresas | Rodrigão Carretas Ltda
-16	Extrajudicial / Empresas | COMERCIAL DE VANS E UTILITARIOS LTDA
-16	Extrajudicial / Empresas | Vander Carlos gnoatto
 16	Venda direta | KRAUSPENHAR E HARTMANN COMERCIO E REPRESENTACAO DE MAQUINAS AGRICOLAS LTDA
 16	Extrajudicial / Empresas | Pedro Afonso Açúcar e Bioenergia SA
 16	Extrajudicial / Empresas | Lucas Ricardo rubbo
 16	Recuperado de financiamento | Cooperativa de Crédito, Poupança e Investimento da Alta Noroeste de São Paulo - Sicredi Alta Noroest
-15	Extrajudicial / Empresas | 55 361 344 BRUNO ELIAS DE SOUZA
-15	Extrajudicial / Empresas | GAKA NACIONAIS & IMPORTADOS EM ELETRONICOS E INFORMATICA LTDA
 15	Extrajudicial / Empresas | Imetame Metalmecânica Ltda
 15	Extrajudicial / Empresas | LUCIANO DA SILVA VICENTE
 15	Extrajudicial / Empresas | Adriano Lopes Cambauva
+15	Extrajudicial / Empresas | COMERCIAL DE VANS E UTILITARIOS LTDA
 15	Extrajudicial / Empresas | Salobo Metais SA
-15	Extrajudicial / Empresas | ALUISIO MENDES DOS ANJOS ME
 15	Judicial | TRIBUNAL DE JUSTICA DE SANTA CATARINA
+15	Extrajudicial / Empresas | MRN - Mineracao Rio do Norte SA
 15	Extrajudicial / Empresas | TERRENOS NO CONDOMÍNIO RESIDENCIAL JOY CANTEGRIL, VIAMÃO/RS
 15	Extrajudicial / Empresas | snleiloes.com.br
-14	Sinistrado - Monta não informada | BRASIL VEICULOS CIA DE SEGUROS S/A
-14	Extrajudicial / Empresas | Andre de  Araujo
-14	Extrajudicial / Empresas | MIX COMERCIAL DE MOVEIS E EQUIPAMENTOS EIRELI
+14	Recuperado de financiamento | ITAPEVA II MULTICARTEIRA
+14	Recuperado de financiamento | Cooperativa de Crédito, Poupança e Investimento Progresso  Sicredi Progresso PR/SP
+14	Extrajudicial / Empresas | ALUISIO MENDES DOS ANJOS ME
 14	Público / Administrativo (prefeituras) | PREFEITURA DE RIANÁPOLIS
 14	Extrajudicial / Empresas | 2º LEILÃO DE DEZEMBRO 2026 PARTE 2
 14	Extrajudicial / Empresas | nsleiloes.lel.br
 14	Extrajudicial / Empresas | szortykaleiloes.com.br
-13	Recuperado de financiamento | Sicoob Coopermais
 13	Venda direta | M. A. MAQUINAS AGRICOLAS LTDA.
-13	Recuperado de financiamento | Cooperativa de Crédito, Poupança e Investimento Progresso  Sicredi Progresso PR/SP
+13	Extrajudicial / Empresas | Mozart Krhishnaaor Rodrigues Freitas - ME
 13	Extrajudicial / Empresas | HELCIO KRONBERG
 13	Recuperado de financiamento | Cooperativa de Crédito e Investimento com Interação Solidária Liderança - Cresol Liderança
-13	Público / Administrativo (prefeituras) | MUNICÍPIO DE SÃO LOURENÇO DA SERRA/SP
-13	Público / Administrativo (prefeituras) | MUNICIPIO DE PRESIDENTE GETULIO
-13	Extrajudicial / Empresas | AIR LOCACOES E OBRAS LTDA
 13	Venda direta | Banco Santander Brasil SA
+13	Público / Administrativo (prefeituras) | MUNICÍPIO DE SÃO LOURENÇO DA SERRA/SP
+13	Extrajudicial / Empresas | AIR LOCACOES E OBRAS LTDA
+13	Público / Administrativo (prefeituras) | MUNICIPIO DE PRESIDENTE GETULIO
 13	Extrajudicial / Empresas | leiloeiro.online
 13	Público / Administrativo (prefeituras) | cpkleiloes.com.br
-12	Extrajudicial / Empresas | planeta eletro
+12	Recuperado de financiamento | CHEVROLET SERVIÇOS FINANCEIROS
 12	Extrajudicial / Empresas | SILCON AMBIENTAL S/A
 12	Extrajudicial / Empresas | CERETTI INFORMATICA COMERCIO DE ELETRONICOS EIRELI
 12	Extrajudicial / Empresas | BRAZAURO RECURSOS MINERAIS
@@ -184,18 +173,20 @@ itens	tipo de leilão | quem vende
 11	Extrajudicial / Empresas | joaoemilio.com.br
 11	Judicial | renovarleiloes.com.br
 10	Venda direta | Arremaq Arremaq
-10	Extrajudicial / Empresas | TORSANI'S CONTABILIDADE LTDA
 10	Extrajudicial / Empresas | Marcílio Antônio Carneiro de Santana
 10	Extrajudicial / Empresas | VALDEMIR TEODORO FERREIRA
 10	Extrajudicial / Empresas | CLIC - CONSTRUCAO, LOCACAO, INDUSTRIA E COMERCIO LTDA
 10	Sinistrado - Sucata | CLIC - CONSTRUCAO, LOCACAO, INDUSTRIA E COMERCIO LTDA
+10	Órgãos públicos (Detran, Junta Comercial…) | USINA SANTA ADELIA S A
 10	Venda direta | ASA Aluminio S A
 10	Recuperado de financiamento | Cooperativa de Crédito e Investimento com Interação Solidária de Goiás - Cresol Goiás
 10	Extrajudicial / Empresas | ACL MANUTENÇÕES LTDA
+10	Público / Administrativo (prefeituras) | PREFEITURA MUNICIPAL DE PINTÓPOLIS
 10	Judicial | 29º LEILÃO JUDICIAL UNIFICADO DO TRIBUNAL REGIONAL DO TRABAL...
 10	Extrajudicial / Empresas | LEILÕES DE IMÓVEIS
 10	Extrajudicial / Empresas | VENDA DIRETA CIVIA- IMÓVEIS SC E PR
 10	Extrajudicial / Empresas | santayanaleiloes.com.br
+9	Recuperado de financiamento | SAFRA CREDITO, FINANCIAMENTO E INVESTIMENTO S/A
 9	Extrajudicial / Empresas | Agnaldo dos Santos
 9	Extrajudicial / Empresas | RB COMERCIO DE VEICULOS LTDA
 9	Extrajudicial / Empresas | ALINE ROBERTA TAVARES PAVAN
@@ -206,34 +197,35 @@ itens	tipo de leilão | quem vende
 9	Judicial | LEILÃO JUDICIAL COMARCA DE ESPUMOSO
 9	Extrajudicial / Empresas | leffaleiloes.com.br
 9	Extrajudicial / Empresas | marceloleiloeiro.com.br
+8	Extrajudicial / Empresas | FORD MOTOR COMPANY BRASIL LTDA
+8	Sinistrado - Sucata | MAPFRE SEGUROS GERAIS S/A
 8	Extrajudicial / Empresas | SEURECA LATAM LTDA
 8	Extrajudicial / Empresas | Rafael Bernardo dos Santos
+8	Extrajudicial / Empresas | Nelson Santos rodrigues
 8	Recuperado de financiamento | Banco Nacional de Desenvolvimento Economico e Social
 8	Extrajudicial / Empresas | TALUDE COMERCIAL E EMPREENDIMENTOS LTDA.
 8	Extrajudicial / Empresas | CAMPOFERT ARMAZÉNS GERAIS LTDA.
 8	Público / Administrativo (prefeituras) | Prefeitura Municipal de Tomazina
 8	Venda direta | aj empreendimentos ltda
-8	Público / Administrativo (prefeituras) | Municipio de Palmitos
+8	Extrajudicial / Empresas | INRODA INDUSTRIA DE ROCADEIRAS DESBRAVADOR AVARE LTDA
 8	Extrajudicial / Empresas | MAUA CAPITAL REAL ESTATE DEBT III - FUNDO DE INVESTIMENTO FINANCEIRO MULTIMERCADO
+8	Público / Administrativo (prefeituras) | Municipio de Palmitos
+8	Extrajudicial / Empresas | CONSTRUTORA QUEIROZ GALVÃO SA
 8	Venda direta | Montreal Comercio de Equipamentos Industriais Ltda
 8	Extrajudicial / Empresas | LEILÃO FEVEREIRO 2027
-7	Sinistrado - Sucata | MAPFRE SEGUROS GERAIS S/A
-7	Extrajudicial / Empresas | DIEGO FIRMINO DA SILVA
-7	Público / Administrativo (prefeituras) | Mineração Serra Grande SA
-7	Extrajudicial / Empresas | Barreto Noman Distribuidora de Bebidas Ltda
+7	Recuperado de financiamento | BANCO SAFRA S/A
 7	Extrajudicial / Empresas | FG Saneamento Ltda
 7	Extrajudicial / Empresas | COMPANHIA JAGUARI DE ENERGIA
-7	Extrajudicial / Empresas | Nelson Santos rodrigues
 7	Extrajudicial / Empresas | Tex Courier Ltda
 7	Extrajudicial / Empresas | TF Agrícola Ltda
+7	Extrajudicial / Empresas | DECOR SOCIAL
 7	Extrajudicial / Empresas | ACTION SOLUÇÕES INDUSTRIAIS EIRELI
 7	Venda direta | BRPEC AGRO-PECUARIA
 7	Público / Administrativo (prefeituras) | MUNICÍPIO DE BARRA DO RIO AZUL/RS
 7	Extrajudicial / Empresas | Max Mohr Filho e Cia Ltda
 7	Extrajudicial / Empresas | TERRENOS CONDOMÍNIO CARMEL
-6	Recuperado de financiamento | SICOOB MAXICREDITO
-6	Recuperado de financiamento | MPORT ADMINISTRACAO DE BENS E NEGOCIOS LTDA
-6	Extrajudicial / Empresas | CPFL SERVICOS, EQUIPAMENTOS, INDUSTRIA E COMERCIO S/A
+6	Recuperado de financiamento | BANCO TOYOTA
+6	Extrajudicial / Empresas | ITAPEVA II MULTICARTEIRA
 6	Extrajudicial / Empresas | Rb comércio de caminhões Ltda
 6	Extrajudicial / Empresas | AR BRASIL COMPRESSORES LTDA
 6	Extrajudicial / Empresas | EMPRESA DE CIMENTOS LIZ SA
@@ -245,26 +237,26 @@ itens	tipo de leilão | quem vende
 6	Venda direta | CARGILL BIOENERGIA LTDA.
 6	Venda direta | COMERCIO DE METAIS PALMARES LTDA
 6	Extrajudicial / Empresas | João César Gomes
-6	Recuperado de financiamento | Cooperativa de Crédito, Poupança e Investimento Norte Sul - Sicredi Norte Sul
 6	Extrajudicial / Empresas | Menegotti Ind Met Ltda
 6	Extrajudicial / Empresas | FORMULA MAQUINAS LTDA
+6	Recuperado de financiamento | Cooperativa de Crédito, Poupança e Investimento Norte Sul - Sicredi Norte Sul
 6	Extrajudicial / Empresas | LEILÕES DE DIVERSOS
 6	Público / Administrativo (prefeituras) | amtleiloes.com.br
 6	Judicial | bianchileiloes.com.br
 6	Extrajudicial / Empresas | leiloeirobarbieri.com.br
 6	Público / Administrativo (prefeituras) | rubemgarcia.com.br
 6	Público / Administrativo (prefeituras) | goldenbrazilleiloes.com.br
-5	Recuperado de financiamento | SAFRA CREDITO, FINANCIAMENTO E INVESTIMENTO S/A
-5	Extrajudicial / Empresas | Companhia Paulista de Força e Luz
-5	Sinistrado - Sucata | MANINALDO BARBOSA COMERCIO DE PEÇAS
+5	Sinistrado - Sucata | ITAPEVA II MULTICARTEIRA
 5	Público / Administrativo (prefeituras) | PREFEITURA DE CAMPINORTE - GO
 5	Extrajudicial / Empresas | OXY COMPANHIA HIPOTECARIA
 5	Extrajudicial / Empresas | AL SOUZA TOLEDO LTDA
 5	Venda direta | CASTERTECH FUNDICAO E TECNOLOGIA LTDA
+5	Recuperado de financiamento | COOPERATIVA DE CRÉDITO E INVESTIMENTO COM INTEGRAÇÃO SOLIDÁRIA PROGRESSO - CRESOL PROGRESSO
 5	Extrajudicial / Empresas | Monte Sião Veiculos Ltda
 5	Venda direta | Edevaldo Rovaris
 5	Judicial | 4 Vara Federal de Curitiba PR
 5	Recuperado de financiamento | COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO VALE DO PIQUIRI ABCD SICREDI VALE DO PIQUIRI
+5	Órgãos públicos (Detran, Junta Comercial…) | SENA SANTOS COBRANÇA
 5	Extrajudicial / Empresas | CORDITUR TRANSPORTES E TURISMO LTDA
 5	Público / Administrativo (prefeituras) | MUNICIPIO DE FAXINAL
 5	Recuperado de financiamento | COOPERATIVA DE CRÉDITO E INVESTIMENTO COM INTEGRAÇÃO SOLIDÁRIA INTEGRAÇÃO ¿ CRESOL INTEGRAÇÃO
@@ -274,31 +266,32 @@ itens	tipo de leilão | quem vende
 5	Recuperado de financiamento | COOPERATIVA DE CRÉDITO E INVESTIMENTO COM INTERAÇÃO SOLIDÁRIA COOPERAR
 5	Recuperado de financiamento | COOPERATIVA DE CREDITO E INVESTIMENTO COM INTERACAO SOLIDARIA VALE DAS AGUAS PR/MG
 5	Recuperado de financiamento | VENDA DIRETA SICOOB
+5	Extrajudicial / Empresas | VENDA DIRETA DE IMÓVEIS NA REGIÃO NORTE DE SANTA CATARINA
 5	Judicial | arenaleilao.com.br
 5	Extrajudicial / Empresas | rauppleiloes.com.br
 5	Judicial | scholanteleiloes.com.br
 5	Público / Administrativo (prefeituras) | rzleiloes.com.br
-4	Recuperado de financiamento | STELLANTIS FINANCIAMENTOS S/A
-4	Recuperado de financiamento | BANCO TOYOTA
-4	Recuperado de financiamento | TRADICAO ADMINISTRADORA DE CONSORCIO LTDA
 4	Sinistrado - Sucata | ZURICH MINAS BRASIL SEGUROS S/A
-4	Venda direta | COMPANHIA DE LOCACAO DAS AMERICAS
+4	Sinistrado - Sucata | BRASIL VEICULOS CIA DE SEGUROS S/A
+4	Extrajudicial / Empresas | Companhia Paulista de Força e Luz
+4	Extrajudicial / Empresas | CPFL SERVICOS, EQUIPAMENTOS, INDUSTRIA E COMERCIO S/A
 4	Extrajudicial / Empresas | ERITON PRADO BARBOSA
 4	Sinistrado - Monta não informada | VALDEMIR TEODORO FERREIRA
+4	Venda direta | COMPANHIA DE LOCACAO DAS AMERICAS
 4	Extrajudicial / Empresas | Rodrigo Bernardes de Oliveira
 4	Extrajudicial / Empresas | SUMITOMO CORPORATION DO BRASIL S/A
 4	Extrajudicial / Empresas | EMBALAGENS FLEXIVEIS DIADEMA S/A
 4	Extrajudicial / Empresas | ARPA COMERCIAL E CONSTRUTORA LTDA
-4	Recuperado de financiamento | COOPERATIVA DE CRÉDITO E INVESTIMENTO COM INTEGRAÇÃO SOLIDÁRIA PROGRESSO - CRESOL PROGRESSO
 4	Extrajudicial / Empresas | Arteleste Construções Ltda
+4	Sinistrado - Sucata | Mozart Krhishnaaor Rodrigues Freitas - ME
 4	Judicial | Tribunal Regional do Trabalho da 15ª Região
 4	Extrajudicial / Empresas | Nissin Foods do Brasil Ltda.
 4	Extrajudicial / Empresas | B3G ADMINISTRADORA DE BENS LTDA
 4	Extrajudicial / Empresas | CALTEC QUIMICA INDUSTRIAL SA
 4	Venda direta | TAM LINHAS AEREAS S/A.
 4	Extrajudicial / Empresas | PARANATRATOR LTDA
-4	Extrajudicial / Empresas | ASSOCIAÇÃO DE BENEFÍCIOS MÚTUOS DE AMIGOS
 4	Judicial | Tribunal de Justiça de Pernambuco
+4	Extrajudicial / Empresas | ASSOCIAÇÃO DE BENEFÍCIOS MÚTUOS DE AMIGOS
 4	Judicial | Tribunal de Justiça do Estado do Rio Grande do Sul
 4	Judicial | Banco Nacional de Desenvolvimento Economico e Social
 4	Extrajudicial / Empresas | Scarto Di Metallo Comercio de Metais Ltda
@@ -306,21 +299,18 @@ itens	tipo de leilão | quem vende
 4	Extrajudicial / Empresas | IMÓVEIS EM VENDA DIRETA PORTO ALEGRE
 4	Extrajudicial / Empresas | TERRENOS EM DOIS LAJEADOS
 4	Extrajudicial / Empresas | TERRENOS COMERCIAIS EM VIAMÃO SENADOR SALGADO FILHO
-4	Extrajudicial / Empresas | VENDA DIRETA DE IMÓVEIS NA REGIÃO NORTE DE SANTA CATARINA
 4	Extrajudicial / Empresas | VENDA DIRETA CIVIA- IMÓVEIS NA REGIÃO DE SANTA CATARINA E PA...
 4	Judicial | leiloestocantins.com
 4	Extrajudicial / Empresas | bianchileiloes.com.br
 4	Judicial | rauppleiloes.com.br
 4	Extrajudicial / Empresas | wendelgarcia.com.br
 4	Judicial | mpleilao.com.br
-3	Extrajudicial / Empresas | ITAPEVA II MULTICARTEIRA
-3	Sinistrado - Sucata | BRASIL VEICULOS CIA DE SEGUROS S/A
-3	Extrajudicial / Empresas | EDUARDO GOMES SILVA
-3	Recuperado de financiamento | JPORT ADMINISTRACAO DE BENS E NEGOCIOS EIRELI
-3	Extrajudicial / Empresas | RGE SUL DISTRIBUIDORA DE ENERGIA
-3	Extrajudicial / Empresas | UNIPAR INDUPA DO BRASIL S.A.
+3	Recuperado de financiamento | TRADICAO ADMINISTRADORA DE CONSORCIO LTDA
+3	Recuperado de financiamento | SANTANDER BRASIL ADMINISTRADORA DE CONSORCIO LTDA
+3	Recuperado de financiamento | BANCO ITAUCARD S/A
 3	Extrajudicial / Empresas | ARLANXEO BRASIL S/A
 3	Extrajudicial / Empresas | AMG Brasil SA
+3	Sinistrado - Monta não informada | Elton Ferreira Vajda
 3	Sinistrado - Monta não informada | Robson Rodrigues Barbosa
 3	Extrajudicial / Empresas | EMPREITEIRA SOUSA RABELO LTDA
 3	Sinistrado - Monta não informada | ME TRANSPORTES LTDA
@@ -332,10 +322,9 @@ itens	tipo de leilão | quem vende
 3	Recuperado de financiamento | COOPERATIVA DE CRÉDITO E ECONOMIA COM INTERAÇÃO SOLIDÁRIA - CRESOL EVOLUÇÃO
 3	Extrajudicial / Empresas | SETTEN TERRAPLENAGEM E LOCACAO DE MAQUINAS LTDA
 3	Extrajudicial / Empresas | HENRIQUE MATTES HORN ME
+3	Extrajudicial / Empresas | AGROPLANTA FERTILIZANTES E INOVAÇÕES LTDA
 3	Venda direta | COOPERATIVA TRADICAO
 3	Venda direta | Pedra Agroindustrial S A
-3	Venda direta | CONSTRUTORA BARBOSA MELLO SA
-3	Venda direta | SA PAULISTA DE CONSTRUÇÕES E COMÉRCIO
 3	Extrajudicial / Empresas | Felipe Comercio de Veiculos LTDA
 3	Sinistrado - Sucata | Rima Industrial SA
 3	Venda direta | Talita Ferreira da Silva
@@ -347,6 +336,8 @@ itens	tipo de leilão | quem vende
 3	Recuperado de financiamento | COOPERATIVA: COOPERATIVA DE CRÉDITO E ECONOMIA COM INTERAÇÃO SOLIDÁRIA - CRESOL NOROESTE
 3	Venda direta | COOPERATIVA DE CREDITO COCRE
 3	Judicial | Tribunal de Justiça do Distrito Federal e dos Territórios
+3	Venda direta | CONSTRUTORA BARBOSA MELLO SA
+3	Venda direta | SA PAULISTA DE CONSTRUÇÕES E COMÉRCIO
 3	Extrajudicial / Empresas | IMÓVEIS COMERCIAIS E RESIDENCIAIS EM TRÊS CORAÇÕES/MG
 3	Extrajudicial / Empresas | MASSA FALIDA DE J&M ASSESSORIA GASTRONÔMICA LTDA E MASSA FAL...
 3	Extrajudicial / Empresas | MASSA FALIDA DE CLIPER - COMERCIO IMPORTACAO EXPORTACAO LTDA
@@ -355,28 +346,21 @@ itens	tipo de leilão | quem vende
 3	Extrajudicial / Empresas | lanceleiloes.com.br
 3	Extrajudicial / Empresas | rzleiloes.com.br
 3	Extrajudicial / Empresas | agilileiloes.com.br
-2	Sinistrado - Sucata | ITAPEVA II MULTICARTEIRA
-2	Recuperado de financiamento | Cooperativa de Crédito, Poupança e Investimento Aliança - Sicredi Aliança PR/SP
-2	Recuperado de financiamento | Cooperativa de Crédito da Região Meridional do Brasil - Sicoob Unicoob Meridional
-2	Extrajudicial / Empresas | DETRONIC DESMONTES E TERRAPLENAGEM SA
-2	Recuperado de financiamento | VERT COMPANHIA SECURITIZADORA
-2	Extrajudicial / Empresas | Mason Equipamentos Ltda
-2	Extrajudicial / Empresas | ENTERSA ENG, PAVIMENTACAO E TERRAPLENAGEM LTDA
-2	Venda direta | RODOPARANA IMPLEMENTOS  RODOVIÁRIOS LTDA
-2	Extrajudicial / Empresas | UNIPAR CARBOCLORO S.A
-2	Venda direta | TRATORWEB COMERCIO E SERVICO TECNOLOGICO LTDA
-2	Extrajudicial / Empresas | KATIA CRISTINA CONSOLI BEVILACQUA
+2	Recuperado de financiamento | JS FINANCEIRA S/A
+2	Sinistrado - Sucata | BANCO ITAUCARD S/A
+2	Sinistrado - Sucata | LEILOSHOP
 2	Sinistrado - Sucata | TUDO EM EVENTO LTDA
 2	Extrajudicial / Empresas | SAID AUTOPARTS E ACESSORIOS LTDA
 2	Sinistrado - Monta não informada | MVA Comercio e Serviços Automotivos Ltda
 2	Sinistrado - Monta não informada | Tatiana Rodrigues Uehara
-2	Sinistrado - Monta não informada | Elton Ferreira Vajda
+2	Sinistrado - Monta não informada | CARLOS ALBERTO IAHENO NONAKA
 2	Sinistrado - Pequena monta | Robson Rodrigues Barbosa
 2	Sinistrado - Monta não informada | Amanda Massucatti Benedicto
 2	Sinistrado - Monta não informada | Edson Ferreira Almeida
 2	Extrajudicial / Empresas | IMETAME CONSTRUÇÕES LTDA.
 2	Sinistrado - Sucata | Luiz Soares Guimarães
 2	Extrajudicial / Empresas | ARBE LOCAÇÃO DE EQUIPAMENTOS
+2	Extrajudicial / Empresas | RGE SUL DISTRIBUIDORA DE ENERGIA
 2	Extrajudicial / Empresas | Companhia Piratininga de Força e Luz
 2	Extrajudicial / Empresas | Fernando Henrique de Faria Andrade
 2	Extrajudicial / Empresas | PETROSYNERGY LTDA
@@ -388,14 +372,30 @@ itens	tipo de leilão | quem vende
 2	Extrajudicial / Empresas | Ball Beverage Can South America SA
 2	Extrajudicial / Empresas | PHINIA DELPHI BRASIL LTDA
 2	Extrajudicial / Empresas | Concessionaria Auto Raposo Tavares S A
+2	Venda direta | RODOPARANA IMPLEMENTOS  RODOVIÁRIOS LTDA
+2	Venda direta | TRATORWEB COMERCIO E SERVICO TECNOLOGICO LTDA
 2	Extrajudicial / Empresas | JP COSTA LTDA
 2	Extrajudicial / Empresas | HOK TRANSPORTES LTDA
 2	Sinistrado - Monta não informada | AGROPECUARIA MAGGI LTDA
+2	Extrajudicial / Empresas | UNIPAR INDUPA DO BRASIL S.A.
+2	Extrajudicial / Empresas | MAXMIX COMERCIAL LTDA
 2	Extrajudicial / Empresas | PAULO CRISTIANO CATTANI
-2	Venda direta | SIMAK LOCACAO SERVICOS S.A.
 2	Extrajudicial / Empresas | Fernando de Miranda Quiterio
 2	Extrajudicial / Empresas | GIOVANNI MATIAS SOARES 511535688 02
 2	Extrajudicial / Empresas | Intelbrás S A Industria Tel Elet Brasileira
+2	Extrajudicial / Empresas | João Paulo Barbon
+2	Extrajudicial / Empresas | MOBICOM TELECOMUNICAÇÕES LTDA
+2	Venda direta | AFRABELA EMPREENDIMENTOS LTDA
 2	Extrajudicial / Empresas | TRANSMISSORA ALIANCA DE ENERGIA ELETRICA SA
 2	Sinistrado - Sucata | ASSOCIAÇÃO DE BENEFÍCIOS MÚTUOS DE AMIGOS
 2	Judicial | 15ª VARA FEDERAL DE CURITIBA
+2	Extrajudicial / Empresas | BVN LOCACOES E SERVICOS LTDA
+2	Público / Administrativo (prefeituras) | Guincho Dois Irmãos LTDA
+2	Extrajudicial / Empresas | Fiasul Indústria de Fios Ltda
+2	Recuperado de financiamento | COOPERATIVA DE CRÉDITO E INVESTIMENTO COM INTERAÇÃO SOLIDÁRIA ALTO VALE
+2	Judicial | Justiça Federal de Primeiro Grau no Paraná
+2	Venda direta | RECICLAATIVOS
+2	Venda direta | SIMAK LOCACAO SERVICOS S.A.
+2	Extrajudicial / Empresas | Marisete Zanatta
+2	Extrajudicial / Empresas | Mateus Alcides Pagliarini
+2	Público / Administrativo (prefeituras) | MUNICIPIO DE BANDEIRANTE
