@@ -5,7 +5,7 @@ itens	tipo de leilão | quem vende
 330	Extrajudicial / Empresas | LIQUIDANDO. NET TECNOLOGIA E COMERCIO LTDA
 308	Extrajudicial / Empresas | ARGONSOLDAS COMERCIAL LTDA
 255	Extrajudicial / Empresas | best informatica comercio digital ltda
-217	Judicial | Tribunal De Justiça Do Estado De São Paulo
+218	Judicial | Tribunal De Justiça Do Estado De São Paulo
 165	Sinistrado - Pequena monta | copart.com.br
 163	Extrajudicial / Empresas | Colombo Agroindustria SA
 151	Sinistrado - Sucata | copart.com.br
@@ -65,7 +65,7 @@ itens	tipo de leilão | quem vende
 34	Extrajudicial / Empresas | LEILÃO FEDERAL - IMÓVEIS PGNF
 33	Recuperado de financiamento | Banco Santander Brasil SA
 33	Extrajudicial / Empresas | COBASI COMERCIO DE PROD BASICOS E INDUSTRIALIZADOS LTDA
-32	Sinistrado - Monta não informada | ZURICH MINAS BRASIL SEGUROS S/A
+31	Sinistrado - Monta não informada | ZURICH MINAS BRASIL SEGUROS S/A
 31	Extrajudicial / Empresas | ME TRANSPORTES LTDA
 30	Recuperado de financiamento | CREDITAS SOLUCOES FINANCEIRAS LTDA
 30	Extrajudicial / Empresas | GEOVANNI RODRIGUES LOPES
@@ -100,6 +100,7 @@ itens	tipo de leilão | quem vende
 22	Venda direta | VOLKSWAGEN CAMINHOES E ONIBUS COMERCIO E SERVICOS LTDA
 22	Extrajudicial / Empresas | K-Tha Transportes Pesados Ltda
 21	Recuperado de financiamento | BANCO HONDA S/A
+21	Extrajudicial / Empresas | AGROPLANTA FERTILIZANTES E INOVAÇÕES LTDA
 21	Venda direta | PORTO SEGURO COMPANHIA DE SEGUROS GERAIS
 21	Extrajudicial / Empresas | SLC AGRICOLA SA
 21	Extrajudicial / Empresas | LEILÃO COMARCA DE ROSARIO DO SUL / MARÇO/2027
@@ -148,8 +149,8 @@ itens	tipo de leilão | quem vende
 13	Recuperado de financiamento | Cooperativa de Crédito e Investimento com Interação Solidária Liderança - Cresol Liderança
 13	Venda direta | Banco Santander Brasil SA
 13	Público / Administrativo (prefeituras) | MUNICÍPIO DE SÃO LOURENÇO DA SERRA/SP
-13	Extrajudicial / Empresas | AIR LOCACOES E OBRAS LTDA
 13	Público / Administrativo (prefeituras) | MUNICIPIO DE PRESIDENTE GETULIO
+13	Extrajudicial / Empresas | AIR LOCACOES E OBRAS LTDA
 13	Extrajudicial / Empresas | leiloeiro.online
 13	Público / Administrativo (prefeituras) | cpkleiloes.com.br
 12	Recuperado de financiamento | CHEVROLET SERVIÇOS FINANCEIROS
@@ -181,7 +182,6 @@ itens	tipo de leilão | quem vende
 10	Venda direta | ASA Aluminio S A
 10	Recuperado de financiamento | Cooperativa de Crédito e Investimento com Interação Solidária de Goiás - Cresol Goiás
 10	Extrajudicial / Empresas | ACL MANUTENÇÕES LTDA
-10	Público / Administrativo (prefeituras) | PREFEITURA MUNICIPAL DE PINTÓPOLIS
 10	Judicial | 29º LEILÃO JUDICIAL UNIFICADO DO TRIBUNAL REGIONAL DO TRABAL...
 10	Extrajudicial / Empresas | LEILÕES DE IMÓVEIS
 10	Extrajudicial / Empresas | VENDA DIRETA CIVIA- IMÓVEIS SC E PR
@@ -246,6 +246,7 @@ itens	tipo de leilão | quem vende
 6	Extrajudicial / Empresas | leiloeirobarbieri.com.br
 6	Público / Administrativo (prefeituras) | rubemgarcia.com.br
 6	Público / Administrativo (prefeituras) | goldenbrazilleiloes.com.br
+5	Sinistrado - Sucata | ZURICH MINAS BRASIL SEGUROS S/A
 5	Sinistrado - Sucata | ITAPEVA II MULTICARTEIRA
 5	Público / Administrativo (prefeituras) | PREFEITURA DE CAMPINORTE - GO
 5	Extrajudicial / Empresas | OXY COMPANHIA HIPOTECARIA
@@ -271,7 +272,6 @@ itens	tipo de leilão | quem vende
 5	Extrajudicial / Empresas | rauppleiloes.com.br
 5	Judicial | scholanteleiloes.com.br
 5	Público / Administrativo (prefeituras) | rzleiloes.com.br
-4	Sinistrado - Sucata | ZURICH MINAS BRASIL SEGUROS S/A
 4	Sinistrado - Sucata | BRASIL VEICULOS CIA DE SEGUROS S/A
 4	Extrajudicial / Empresas | Companhia Paulista de Força e Luz
 4	Extrajudicial / Empresas | CPFL SERVICOS, EQUIPAMENTOS, INDUSTRIA E COMERCIO S/A
@@ -322,7 +322,6 @@ itens	tipo de leilão | quem vende
 3	Recuperado de financiamento | COOPERATIVA DE CRÉDITO E ECONOMIA COM INTERAÇÃO SOLIDÁRIA - CRESOL EVOLUÇÃO
 3	Extrajudicial / Empresas | SETTEN TERRAPLENAGEM E LOCACAO DE MAQUINAS LTDA
 3	Extrajudicial / Empresas | HENRIQUE MATTES HORN ME
-3	Extrajudicial / Empresas | AGROPLANTA FERTILIZANTES E INOVAÇÕES LTDA
 3	Venda direta | COOPERATIVA TRADICAO
 3	Venda direta | Pedra Agroindustrial S A
 3	Extrajudicial / Empresas | Felipe Comercio de Veiculos LTDA
@@ -399,3 +398,4 @@ itens	tipo de leilão | quem vende
 2	Extrajudicial / Empresas | Marisete Zanatta
 2	Extrajudicial / Empresas | Mateus Alcides Pagliarini
 2	Público / Administrativo (prefeituras) | MUNICIPIO DE BANDEIRANTE
+2	Extrajudicial / Empresas | Marcos Da Campo
