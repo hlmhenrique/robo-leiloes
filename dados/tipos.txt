@@ -88,7 +88,6 @@ itens	tipo de leilão | quem vende
 23	Extrajudicial / Empresas | Guincho Dois Irmãos LTDA
 23	Extrajudicial / Empresas | Danilo zago marcolino
 23	Extrajudicial / Empresas | qleilao.lel.br
-22	Venda direta | Arremaq - MXM
 22	Venda direta | ASSOCIACAO DE POUPANCA E EMPRESTIMO POUPEX
 22	Venda direta | VOLKSWAGEN CAMINHOES E ONIBUS COMERCIO E SERVICOS LTDA
 22	Extrajudicial / Empresas | K-Tha Transportes Pesados Ltda
@@ -107,7 +106,6 @@ itens	tipo de leilão | quem vende
 18	Extrajudicial / Empresas | ALPER CONSULTORIA E CORRETORA DE SEGUROS S.A.
 18	Venda direta | AGROPECUARIA MAGGI LTDA
 18	Extrajudicial / Empresas | CONSTRUTORA QUEIROZ GALVÃO SA
-17	Venda direta | Arremaq - UND
 17	Extrajudicial / Empresas | O TELHAR AGROPECUARIA LTDA
 17	Extrajudicial / Empresas | Rodrigão Carretas Ltda
 17	Extrajudicial / Empresas | AEROPORTOS BRASIL VIRACOPOS SA
@@ -134,7 +132,6 @@ itens	tipo de leilão | quem vende
 14	Extrajudicial / Empresas | nsleiloes.lel.br
 14	Extrajudicial / Empresas | szortykaleiloes.com.br
 13	Recuperado de financiamento | CHEVROLET SERVIÇOS FINANCEIROS
-13	Venda direta | M. A. MAQUINAS AGRICOLAS LTDA.
 13	Extrajudicial / Empresas | Mozart Krhishnaaor Rodrigues Freitas - ME
 13	Extrajudicial / Empresas | HELCIO KRONBERG
 13	Recuperado de financiamento | Cooperativa de Crédito e Investimento com Interação Solidária Liderança - Cresol Liderança
@@ -180,7 +177,6 @@ itens	tipo de leilão | quem vende
 10	Extrajudicial / Empresas | VENDA DIRETA CIVIA- IMÓVEIS SC E PR
 10	Extrajudicial / Empresas | santayanaleiloes.com.br
 9	Sinistrado - Monta não informada | MAPFRE SEGUROS GERAIS S/A
-9	Venda direta | Arremaq Arremaq
 9	Venda direta | COOPERATIVA DE CREDITO EVOLUA
 9	Venda direta | B-GREEN GESTAO AMBIENTAL
 9	Judicial | 5 Vara Federal de Maringá PR
@@ -250,6 +246,7 @@ itens	tipo de leilão | quem vende
 5	Extrajudicial / Empresas | AL SOUZA TOLEDO LTDA
 5	Sinistrado - Sucata | MANINALDO BARBOSA COMERCIO DE PEÇAS
 5	Venda direta | Edevaldo Rovaris
+5	Venda direta | Arremaq Arremaq
 5	Judicial | 4 Vara Federal de Curitiba PR
 5	Recuperado de financiamento | COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO VALE DO PIQUIRI ABCD SICREDI VALE DO PIQUIRI
 5	Órgãos públicos (Detran, Junta Comercial…) | SENA SANTOS COBRANÇA
@@ -269,7 +266,6 @@ itens	tipo de leilão | quem vende
 5	Público / Administrativo (prefeituras) | rzleiloes.com.br
 4	Sinistrado - Sucata | PCG BRASIL MULTICARTEIRA
 4	Sinistrado - Sucata | SANTANDER SOCIEDADE DE CREDITO FINANCIAMENTO E INVESTIMENTO S/A
-4	Venda direta | COMPANHIA DE LOCACAO DAS AMERICAS
 4	Extrajudicial / Empresas | ARPA COMERCIAL E CONSTRUTORA LTDA
 4	Extrajudicial / Empresas | Arteleste Construções Ltda
 4	Sinistrado - Sucata | Mozart Krhishnaaor Rodrigues Freitas - ME
@@ -318,13 +314,13 @@ itens	tipo de leilão | quem vende
 3	Extrajudicial / Empresas | HOBRAS TERRAPLENAGEM E PAVIMENTACAO LTDA
 3	Extrajudicial / Empresas | MARIA DA SILVA WATANABE
 3	Recuperado de financiamento | COOPERATIVA: COOPERATIVA DE CRÉDITO E ECONOMIA COM INTERAÇÃO SOLIDÁRIA - CRESOL NOROESTE
-3	Recuperado de financiamento | COOPERATIVA DE CRÉDITO E INVESTIMENTO COM INTERAÇÃO SOLIDÁRIA PLANALTO SUL
 3	Judicial | 14 Vara Federal de Curitiba - PR
 3	Público / Administrativo (prefeituras) | PREFEITURA MUNICIPAL DE TAQUARUCU DO SUL
+3	Recuperado de financiamento | COOPERATIVA DE CRÉDITO E INVESTIMENTO COM INTERAÇÃO SOLIDÁRIA PLANALTO SUL
 3	Venda direta | COOPERATIVA DE CREDITO COCRE
 3	Judicial | Tribunal de Justiça do Distrito Federal e dos Territórios
-3	Venda direta | CONSTRUTORA BARBOSA MELLO SA
 3	Venda direta | SA PAULISTA DE CONSTRUÇÕES E COMÉRCIO
+3	Venda direta | CONSTRUTORA BARBOSA MELLO SA
 3	Extrajudicial / Empresas | IMÓVEIS COMERCIAIS E RESIDENCIAIS EM TRÊS CORAÇÕES/MG
 3	Extrajudicial / Empresas | MASSA FALIDA DE J&M ASSESSORIA GASTRONÔMICA LTDA E MASSA FAL...
 3	Extrajudicial / Empresas | MASSA FALIDA DE CLIPER - COMERCIO IMPORTACAO EXPORTACAO LTDA
@@ -337,8 +333,6 @@ itens	tipo de leilão | quem vende
 2	Recuperado de financiamento | SICOOB MAXICREDITO
 2	Sinistrado - Sucata | BANCO ITAUCARD S/A
 2	Sinistrado - Sucata | BRASIL VEICULOS CIA DE SEGUROS S/A
-2	Venda direta | RODOPARANA IMPLEMENTOS  RODOVIÁRIOS LTDA
-2	Venda direta | TRATORWEB COMERCIO E SERVICO TECNOLOGICO LTDA
 2	Extrajudicial / Empresas | HOK TRANSPORTES LTDA
 2	Sinistrado - Monta não informada | AMAGGI EXPORTAÇÃO E IMPORTAÇÃO LTDA
 2	Extrajudicial / Empresas | UNIPAR INDUPA DO BRASIL S.A.
@@ -378,6 +372,7 @@ itens	tipo de leilão | quem vende
 2	Judicial | Justiça Federal de Primeiro Grau no Paraná
 2	Venda direta | RECICLAATIVOS
 2	Venda direta | SIMAK LOCACAO SERVICOS S.A.
+2	Venda direta | Arremaq - MXM
 2	Extrajudicial / Empresas | Marcos Da Campo
 2	Extrajudicial / Empresas | LEILÃO EXTRAJUDICIAL IMÓVEL
 2	Extrajudicial / Empresas | LOTES EM GOVERNADOR VALADARES
@@ -399,3 +394,8 @@ itens	tipo de leilão | quem vende
 1	Recuperado de financiamento | COOPERATIVA DE CREDITO SICOOB UNI SUDESTE
 1	Sinistrado - Sucata | TRADICAO ADMINISTRADORA DE CONSORCIO LTDA
 1	Sinistrado - Sucata | SANTANDER BRASIL ADMINISTRADORA DE CONSORCIO LTDA
+1	Recuperado de financiamento | BANCO ITAUCARD S/A
+1	Recuperado de financiamento | COOPERATIVA DE CREDITO DE LIVRE ADMISSAO CENTRO BRASILEIRA LTDA
+1	Extrajudicial / Empresas | NORSA REFRIGERANTES S/A
+1	Recuperado de financiamento | OXY COMPANHIA HIPOTECARIA
+1	Recuperado de financiamento | 3MI Fundo de Investimento em Direitos Creditórios
