@@ -1,7 +1,7 @@
-Atualizado em 2026-12-26T08:52:57.243Z
-Total: 9623
-Por categoria: {"Carros":1884,"Motos":891,"Utilitários":212,"Sucatas de Veículos":384,"Caminhões e Ônibus":530,"Imóveis":1493,"Casa e Decoração":407,"Eletrodomésticos":254,"Implementos Agrícolas":1124,"Ferramentas":581,"Peças, Reboques e Acessórios":344,"Informática":1351,"Quadriciclos e Outros Veículos":39,"Joias e Relógios":83,"Arte":46}
-Por tipo de leilão: {"Extrajudicial / Empresas":4788,"Recuperado de financiamento":787,"Sinistrado - Monta não informada":86,"Sinistrado - Sucata":206,"Sinistrado - Grande monta":2,"Sinistrado - Média monta":471,"Venda direta":804,"Sinistrado - Pequena monta":170,"Órgãos públicos (Detran, Junta Comercial…)":675,"Judicial":827,"Público / Administrativo (prefeituras)":807}
+Atualizado em 2026-12-27T08:52:21.852Z
+Total: 9624
+Por categoria: {"Carros":1884,"Motos":891,"Utilitários":212,"Sucatas de Veículos":384,"Caminhões e Ônibus":530,"Imóveis":1494,"Casa e Decoração":407,"Eletrodomésticos":254,"Implementos Agrícolas":1124,"Ferramentas":581,"Peças, Reboques e Acessórios":344,"Informática":1351,"Quadriciclos e Outros Veículos":39,"Joias e Relógios":83,"Arte":46}
+Por tipo de leilão: {"Extrajudicial / Empresas":4787,"Recuperado de financiamento":786,"Sinistrado - Monta não informada":86,"Sinistrado - Sucata":206,"Sinistrado - Grande monta":2,"Sinistrado - Média monta":471,"Venda direta":807,"Sinistrado - Pequena monta":170,"Órgãos públicos (Detran, Junta Comercial…)":675,"Judicial":827,"Público / Administrativo (prefeituras)":807}
 Período: sem limite de data
 Leilo: 543 itens
 Superbid todas: total informado 22124
@@ -21,6 +21,6 @@ LeilaoPro gestorleiloes.com.br/imoveis: HTTP 526
 LeilaoPro gestorleiloes.com.br/maquinas: HTTP 526
 LeilaoPro gestorleiloes.com.br/eletronicos: HTTP 526
 Leilão Pro: 456 itens em 35 de 59 sites
-Robô local: 1475 itens (arquivo de 5.8 dias atrás)
+Robô local: 1475 itens (arquivo de 6.8 dias atrás)
 Motos corrigidas (estavam como Carros/Utilitários): 115
-Itens sem foto descartados: 198
+Itens sem foto descartados: 197

@@ -124,6 +124,7 @@ itens	tipo de leilão | quem vende
 15	Judicial | TRIBUNAL DE JUSTICA DE SANTA CATARINA
 15	Extrajudicial / Empresas | MRN - Mineracao Rio do Norte SA
 15	Extrajudicial / Empresas | TERRENOS NO CONDOMÍNIO RESIDENCIAL JOY CANTEGRIL, VIAMÃO/RS
+15	Extrajudicial / Empresas | VENDA DIRETA CIVIA- IMÓVEIS NA REGIÃO DE SANTA CATARINA E PA...
 15	Extrajudicial / Empresas | snleiloes.com.br
 14	Extrajudicial / Empresas | Adriano Lopes Cambauva
 14	Extrajudicial / Empresas | ALUISIO MENDES DOS ANJOS ME
@@ -139,7 +140,6 @@ itens	tipo de leilão | quem vende
 13	Extrajudicial / Empresas | AIR LOCACOES E OBRAS LTDA
 13	Público / Administrativo (prefeituras) | MUNICIPIO DE PRESIDENTE GETULIO
 13	Público / Administrativo (prefeituras) | PREFEITURA DE SÃO JOSÉ DE PIRANHAS
-13	Extrajudicial / Empresas | VENDA DIRETA CIVIA- IMÓVEIS NA REGIÃO DE SANTA CATARINA E PA...
 13	Extrajudicial / Empresas | leiloeiro.online
 13	Público / Administrativo (prefeituras) | cpkleiloes.com.br
 12	Recuperado de financiamento | BANCO SAFRA S/A
