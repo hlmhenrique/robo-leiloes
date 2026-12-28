@@ -1,13 +1,18 @@
 itens	tipo de leilão | quem vende
 536	Órgãos públicos (Detran, Junta Comercial…) | Departamento Estadual de Transito do Estado do Amapa
+453	Sinistrado - Média monta | copart.com.br
 384	Judicial | TRIBUNAL DE JUSTICA DO PARANA
 330	Extrajudicial / Empresas | LIQUIDANDO. NET TECNOLOGIA E COMERCIO LTDA
 323	Público / Administrativo (prefeituras) | PÁTIO E GUINCHO UNIVERSAL LTDA.
 224	Judicial | Tribunal De Justiça Do Estado De São Paulo
 199	Extrajudicial / Empresas | ARGONSOLDAS COMERCIAL LTDA
+193	Extrajudicial / Empresas | copart.com.br
 185	Extrajudicial / Empresas | best informatica comercio digital ltda
 163	Extrajudicial / Empresas | Colombo Agroindustria SA
+161	Sinistrado - Pequena monta | copart.com.br
 147	Extrajudicial / Empresas | Studio Forma Industria e Comercio de Moveis Ltda
+146	Sinistrado - Sucata | copart.com.br
+144	Recuperado de financiamento | freitasleiloeiro.com.br
 138	Recuperado de financiamento | CONSORCIO MONITORA GUARULHOS
 116	Extrajudicial / Empresas | AGROPECUARIA MAGGI LTDA
 115	Recuperado de financiamento | SANTANDER SOCIEDADE DE CREDITO FINANCIAMENTO E INVESTIMENTO S/A
@@ -15,10 +20,12 @@ itens	tipo de leilão | quem vende
 114	Público / Administrativo (prefeituras) | Município de Bambuí
 112	Extrajudicial / Empresas | Vali Metais Ltda
 109	Extrajudicial / Empresas | SBM OFFSHORE DO BRASIL LTDA
+102	Recuperado de financiamento | copart.com.br
 101	Extrajudicial / Empresas | jose carlos sousa de oliveira
 98	Venda direta | BANCO INTER S/A
 94	Público / Administrativo (prefeituras) | MUNICÍPIO DE MARINGA
 91	Extrajudicial / Empresas | LUCILENE APARECIDA CAETANO DOVIGO ME
+90	Sinistrado - Monta não informada | freitasleiloeiro.com.br
 89	Extrajudicial / Empresas | Luiz Soares Guimarães
 86	Extrajudicial / Empresas | CASA SHOW OUTLET UTILIDADES DOMÉSTICAS LTDA
 81	Extrajudicial / Empresas | DÉBSON MANCHINE HILÁRIO ME
@@ -59,6 +66,7 @@ itens	tipo de leilão | quem vende
 30	Extrajudicial / Empresas | Cláudio grabowski Júnior
 30	Extrajudicial / Empresas | tudoleilao.com.br
 29	Órgãos públicos (Detran, Junta Comercial…) | lanceleiloes.com.br
+29	Venda direta | copart.com.br
 28	Extrajudicial / Empresas | ADEMIR BARBOSA
 28	Extrajudicial / Empresas | USINA SANTA ADELIA S A
 27	Público / Administrativo (prefeituras) | MUNICIPIO DE SAO PEDRO DO IVAI
@@ -153,6 +161,7 @@ itens	tipo de leilão | quem vende
 11	Extrajudicial / Empresas | Rima Industrial SA
 11	Recuperado de financiamento | CONSORCIO PONTE RIO TOCANTINS
 11	Extrajudicial / Empresas | TIJOLARTE COM DE MAT P CONSTRUCAO LTDA ME
+11	Sinistrado - Monta não informada | copart.com.br
 10	Sinistrado - Monta não informada | MAPFRE SEGUROS GERAIS S/A
 10	Extrajudicial / Empresas | Agnaldo dos Santos
 10	Extrajudicial / Empresas | RAIA DROGASIL S/A
@@ -166,7 +175,7 @@ itens	tipo de leilão | quem vende
 10	Extrajudicial / Empresas | LEILÕES DE IMÓVEIS
 10	Extrajudicial / Empresas | VENDA DIRETA CIVIA- IMÓVEIS SC E PR
 10	Extrajudicial / Empresas | santayanaleiloes.com.br
-9	Recuperado de financiamento | COOPERATIVA DE CREDITO E INVESTIMENTO COM INTERACAO SOLIDARIA GRANDES LAGOS PR/SP - CRESOL GRANDES L
+10	Judicial | megaleiloes.com.br
 9	Venda direta | COOPERATIVA DE CREDITO EVOLUA
 9	Venda direta | B-GREEN GESTAO AMBIENTAL
 9	Judicial | 5 Vara Federal de Maringá PR
@@ -202,7 +211,6 @@ itens	tipo de leilão | quem vende
 7	Público / Administrativo (prefeituras) | MUNICÍPIO DE BARRA DO RIO AZUL/RS
 7	Extrajudicial / Empresas | Max Mohr Filho e Cia Ltda
 7	Extrajudicial / Empresas | TERRENOS CONDOMÍNIO CARMEL
-6	Extrajudicial / Empresas | ZILLI MAQUINAS AGRICOLA LTDA
 6	Extrajudicial / Empresas | SILMAQUINAS E EQUIPAMENTOS LTDA
 6	Extrajudicial / Empresas | STUDART ENGENHARIA EIRELI
 6	Extrajudicial / Empresas | Rb comércio de caminhões Ltda
@@ -250,6 +258,7 @@ itens	tipo de leilão | quem vende
 5	Judicial | scholanteleiloes.com.br
 5	Público / Administrativo (prefeituras) | rzleiloes.com.br
 5	Extrajudicial / Empresas | goldenbrazilleiloes.com.br
+5	Extrajudicial / Empresas | freitasleiloeiro.com.br
 4	Sinistrado - Sucata | PCG BRASIL MULTICARTEIRA
 4	Sinistrado - Sucata | SANTANDER SOCIEDADE DE CREDITO FINANCIAMENTO E INVESTIMENTO S/A
 4	Extrajudicial / Empresas | ARPA COMERCIAL E CONSTRUTORA LTDA
@@ -318,6 +327,7 @@ itens	tipo de leilão | quem vende
 3	Extrajudicial / Empresas | wendelgarcia.com.br
 3	Órgãos públicos (Detran, Junta Comercial…) | rubemgarcia.com.br
 3	Extrajudicial / Empresas | agilileiloes.com.br
+3	Sinistrado - Sucata | freitasleiloeiro.com.br
 2	Recuperado de financiamento | CREDITAS SOLUCOES FINANCEIRAS LTDA
 2	Recuperado de financiamento | SICOOB MAXICREDITO
 2	Recuperado de financiamento | BANCO TOYOTA
@@ -389,13 +399,3 @@ itens	tipo de leilão | quem vende
 1	Sinistrado - Sucata | TRADICAO ADMINISTRADORA DE CONSORCIO LTDA
 1	Sinistrado - Sucata | SANTANDER BRASIL ADMINISTRADORA DE CONSORCIO LTDA
 1	Recuperado de financiamento | BANCO ITAUCARD S/A
-1	Recuperado de financiamento | COOPERATIVA DE CREDITO DE LIVRE ADMISSAO CENTRO BRASILEIRA LTDA
-1	Sinistrado - Grande monta | ASSOCIACAO CLUBE DE BENEFICIOS DUNORTE TRUCK
-1	Sinistrado - Média monta | ASSOCIACAO CLUBE DE BENEFICIOS DUNORTE TRUCK
-1	Venda direta | N.E. TRANSPORTE RODOVIARIO DE CARGAS
-1	Recuperado de financiamento | 3MI Fundo de Investimento em Direitos Creditórios
-1	Sinistrado - Média monta | ASSOCIACAO DE SOCORRO MUTUO TOP BRASIL PV
-1	Recuperado de financiamento | BANCO DE LA NACION ARGENTINA
-1	Extrajudicial / Empresas | JESUITA ENERGIA S/A.
-1	Extrajudicial / Empresas | Maggi Energia S A
-1	Recuperado de financiamento | R033 VILA EMA 3000 EMPREENDIMENTOS E PARTICIPAÇÕES LTDA
