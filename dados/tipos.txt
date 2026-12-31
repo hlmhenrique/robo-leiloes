@@ -7,7 +7,7 @@ itens	tipo de leilão | quem vende
 216	Recuperado de financiamento | Banco Santander Brasil SA
 199	Extrajudicial / Empresas | ARGONSOLDAS COMERCIAL LTDA
 147	Extrajudicial / Empresas | Studio Forma Industria e Comercio de Moveis Ltda
-123	Recuperado de financiamento | SANTANDER SOCIEDADE DE CREDITO FINANCIAMENTO E INVESTIMENTO S/A
+125	Recuperado de financiamento | SANTANDER SOCIEDADE DE CREDITO FINANCIAMENTO E INVESTIMENTO S/A
 115	Extrajudicial / Empresas | RAVI INDÚSTRIA E COMÉRCIO DE MATERIAIS EM GERAL LTDA
 114	Público / Administrativo (prefeituras) | Município de Bambuí
 112	Extrajudicial / Empresas | Vali Metais Ltda
@@ -23,6 +23,7 @@ itens	tipo de leilão | quem vende
 64	Extrajudicial / Empresas | Alexandre Silveira Pupo
 63	Venda direta | BRB BANCO DE BRASILIA SA
 61	Extrajudicial / Empresas | WITH FITNESS ACADEMIA LTDA
+57	Recuperado de financiamento | BANCO PAN S/A
 56	Extrajudicial / Empresas | Maria Isabely Cruz nobre
 53	Extrajudicial / Empresas | FERRER E CIA LTDA
 53	Público / Administrativo (prefeituras) | MUNICIPIO DE ARAUCARIA
@@ -33,7 +34,6 @@ itens	tipo de leilão | quem vende
 40	Venda direta | BANCO INTER S/A
 39	Venda direta | ADDIANTE S/A
 39	Extrajudicial / Empresas | Infotec Consultoria e Planejamento Ltda
-38	Recuperado de financiamento | BANCO PAN S/A
 38	Extrajudicial / Empresas | FILIPAS TSOLAKIAN FOTO VIDEO ELETRONICOS E VARIEDADES
 38	Extrajudicial / Empresas | WILL COMERCIO DE MAQUINAS E EQUIPAMENTOS LTDA
 38	Extrajudicial / Empresas | rauppleiloes.com.br
@@ -152,6 +152,7 @@ itens	tipo de leilão | quem vende
 9	Venda direta | LAVRA AGROPECUARIA
 9	Venda direta | B-GREEN GESTAO AMBIENTAL
 9	Público / Administrativo (prefeituras) | MUNICIPIO DE PINHEIRO PRETO
+9	Público / Administrativo (prefeituras) | PREFEITURA MUNICIPAL DE SÃO PEDRO DAS MISSÕES
 9	Judicial | LEILÃO JUDICIAL COMARCA DE ESPUMOSO
 9	Extrajudicial / Empresas | leffaleiloes.com.br
 9	Extrajudicial / Empresas | marceloleiloeiro.com.br
@@ -211,7 +212,6 @@ itens	tipo de leilão | quem vende
 5	Público / Administrativo (prefeituras) | rzleiloes.com.br
 5	Extrajudicial / Empresas | goldenbrazilleiloes.com.br
 4	Recuperado de financiamento | JS FINANCEIRA S/A
-4	Judicial | Tribunal Regional do Trabalho da 15ª Região
 4	Extrajudicial / Empresas | Arteleste Construções Ltda
 4	Extrajudicial / Empresas | B3G ADMINISTRADORA DE BENS LTDA
 4	Sinistrado - Monta não informada | VALDEMIR TEODORO FERREIRA
@@ -227,6 +227,7 @@ itens	tipo de leilão | quem vende
 4	Extrajudicial / Empresas | COMPANHIA BRASILEIRA DE ALUMINIO
 4	Extrajudicial / Empresas | ASSOCIAÇÃO DE BENEFÍCIOS MÚTUOS DE AMIGOS
 4	Extrajudicial / Empresas | VALLOUREC SOLUCOES TUBULARES DO BRASIL SA
+4	Público / Administrativo (prefeituras) | MUNICÍPIO DE ALPESTRE
 4	Judicial | Tribunal de Justiça do Estado do Rio Grande do Sul
 4	Recuperado de financiamento | COOPERATIVA DE CRÉDITO E INVESTIMENTO COM INTEGRAÇÃO SOLIDÁRIA INTEGRAÇÃO ¿ CRESOL INTEGRAÇÃO
 4	Judicial | Banco Nacional de Desenvolvimento Economico e Social
@@ -240,6 +241,7 @@ itens	tipo de leilão | quem vende
 4	Extrajudicial / Empresas | bianchileiloes.com.br
 4	Judicial | mpleilao.com.br
 3	Recuperado de financiamento | BANCO TOYOTA
+3	Recuperado de financiamento | BANCO SANTANDER S/A 
 3	Sinistrado - Monta não informada | ME TRANSPORTES LTDA
 3	Extrajudicial / Empresas | Honorato Bernardes Sousa Neto
 3	Extrajudicial / Empresas | Felipe Comercio de Veiculos LTDA
@@ -258,6 +260,7 @@ itens	tipo de leilão | quem vende
 3	Venda direta | COOPERATIVA DE CREDITO COCRE
 3	Recuperado de financiamento | COOPERATIVA DE CRÉDITO E INVESTIMENTO COM INTERAÇÃO SOLIDÁRIA PLANALTO SUL
 3	Judicial | Tribunal de Justiça do Distrito Federal e dos Territórios
+3	Judicial | Tribunal Regional do Trabalho da 15ª Região
 3	Extrajudicial / Empresas | I M Ó V E I S
 3	Extrajudicial / Empresas | MASSA FALIDA DE CLIPER - COMERCIO IMPORTACAO EXPORTACAO LTDA
 3	Extrajudicial / Empresas | MASSA FALIDA DE J&M ASSESSORIA GASTRONÔMICA LTDA E MASSA FAL...
@@ -268,7 +271,6 @@ itens	tipo de leilão | quem vende
 3	Órgãos públicos (Detran, Junta Comercial…) | rubemgarcia.com.br
 3	Extrajudicial / Empresas | agilileiloes.com.br
 2	Recuperado de financiamento | BANCO SAFRA S/A
-2	Recuperado de financiamento | BANCO SANTANDER S/A 
 2	Sinistrado - Sucata | Luiz Soares Guimarães
 2	Extrajudicial / Empresas | Fernando Henrique de Faria Andrade
 2	Sinistrado - Sucata | Maria Isabely Cruz nobre
@@ -320,11 +322,11 @@ itens	tipo de leilão | quem vende
 1	Recuperado de financiamento | COOPERATIVA DE CREDITO, POUPANCA E INVESTIMENTO DO CERRADO DE GOIAS – SICREDI CERRADO GO
 1	Sinistrado - Sucata | SANTANDER SOCIEDADE DE CREDITO FINANCIAMENTO E INVESTIMENTO S/A
 1	Sinistrado - Sucata | CREDITAS SOLUCOES FINANCEIRAS LTDA
-1	Venda direta | Silvamar Santos Sousa
 1	Sinistrado - Sucata | AEROPORTOS BRASIL VIRACOPOS SA
 1	Extrajudicial / Empresas | Vera Lucia Gomes da Silva
 1	Extrajudicial / Empresas | Tiago bezutti tonelo
 1	Extrajudicial / Empresas | VOLMAR SARTURI
+1	Extrajudicial / Empresas | CARLOS ANTONIO FILHO
 1	Extrajudicial / Empresas | Carlos Augusto Zanelato de Oliveira
 1	Órgãos públicos (Detran, Junta Comercial…) | ME TRANSPORTES LTDA
 1	Extrajudicial / Empresas | SÓ ALEGRIA MAQUINAS LTDA
@@ -397,5 +399,3 @@ itens	tipo de leilão | quem vende
 1	Extrajudicial / Empresas | APARTAMENTO EM LODRINA PR COM 121,54 M2 AREA TOTAL (EDIFICIO...
 1	Extrajudicial / Empresas | TERRENO COM 132 M2 E CONSTRUÇÃO COM 80,30 M2 FOZ DO IGUAÇU P...
 1	Extrajudicial / Empresas | TERRENO COM 289,97 M2 EM PALOTINA PR ( LOTEAMENTO SÃO VICENT...
-1	Extrajudicial / Empresas | TERRENO COM 442 M2 EM VERA CRUZ OESTE PR (BAIRRO JARDIM AMÉ...
-1	Extrajudicial / Empresas | TERRENO URBANO 210 M2 - MARECHAL CAND. RONDON - ( CONSTRUÇÃO...
