@@ -68,13 +68,12 @@ itens	tipo de leilão | quem vende
 23	Extrajudicial / Empresas | Guincho Dois Irmãos LTDA
 23	Extrajudicial / Empresas | Danilo zago marcolino
 23	Extrajudicial / Empresas | qleilao.lel.br
-22	Venda direta | VOLKSWAGEN CAMINHOES E ONIBUS COMERCIO E SERVICOS LTDA
-22	Extrajudicial / Empresas | COOPERATIVA TRADICAO
 22	Extrajudicial / Empresas | K-Tha Transportes Pesados Ltda
 22	Venda direta | ASSOCIACAO DE POUPANCA E EMPRESTIMO POUPEX
 22	Extrajudicial / Empresas | LEILÃO FEDERAL - RIO DE JANEIRO
 21	Venda direta | PORTO SEGURO COMPANHIA DE SEGUROS GERAIS
 21	Extrajudicial / Empresas | LEILÃO COMARCA DE ROSARIO DO SUL / MARÇO/2027
+20	Extrajudicial / Empresas | COOPERATIVA TRADICAO
 20	Extrajudicial / Empresas | LEONARDO DA SILVA ALVES NASCIMENTO
 20	Extrajudicial / Empresas | Antonio Carlos Barros
 20	Extrajudicial / Empresas | Lisa Maria Bezerra Silva
@@ -324,7 +323,6 @@ itens	tipo de leilão | quem vende
 1	Sinistrado - Sucata | CREDITAS SOLUCOES FINANCEIRAS LTDA
 1	Sinistrado - Sucata | AEROPORTOS BRASIL VIRACOPOS SA
 1	Extrajudicial / Empresas | Vera Lucia Gomes da Silva
-1	Extrajudicial / Empresas | Tiago bezutti tonelo
 1	Extrajudicial / Empresas | VOLMAR SARTURI
 1	Extrajudicial / Empresas | CARLOS ANTONIO FILHO
 1	Extrajudicial / Empresas | Carlos Augusto Zanelato de Oliveira
@@ -346,6 +344,7 @@ itens	tipo de leilão | quem vende
 1	Órgãos públicos (Detran, Junta Comercial…) | DÉBSON MANCHINE HILÁRIO ME
 1	Extrajudicial / Empresas | Monsanto do Brasil Ltda
 1	Extrajudicial / Empresas | INTERNATIONAL INDUSTRIA AUTOMOTIVA DA AMERICA DO SUL LTDA
+1	Extrajudicial / Empresas | Tiago bezutti tonelo
 1	Público / Administrativo (prefeituras) | MUNICÍPIO DE TREZE TÍLIAS
 1	Extrajudicial / Empresas | PORTONAVE SA  TERMINAIS PORTUÁRIOS DE NAVEGANTES
 1	Recuperado de financiamento | COOPERATIVA DE CREDITO E INVESTIMENTO COM INTERACAO SOLIDARIA UNIAO DOS VALES - CRESOL UNIAO DOS VAL
@@ -379,8 +378,8 @@ itens	tipo de leilão | quem vende
 1	Venda direta | P.R.I. EMPREENDIMENTOS IMOBILIARIOS LTDA
 1	Judicial | Hasta Pública Unificada TRT2
 1	Judicial | Juizado Especial Cível da Comarca de Getúlio Vargas/RS
-1	Judicial | TRIBUNAL REGIONAL DO TRABALHO DO PARANA
 1	Recuperado de financiamento | Cooperativa de Crédito da Região Meridional do Brasil - Sicoob Unicoob Meridional
+1	Judicial | TRIBUNAL REGIONAL DO TRABALHO DO PARANA
 1	Extrajudicial / Empresas | TERRENO COM 300M², COM EDIFICAÇÃO NA PALHOÇA/SC
 1	Extrajudicial / Empresas | VENDA DIRETA: IMÓVEL COM 958,44M², PERDIZES SÃO PAULO/SP
 1	Extrajudicial / Empresas | TERRENO RURAL COM 315.250M² EM CAMPOS NOVOS/SC
@@ -399,3 +398,4 @@ itens	tipo de leilão | quem vende
 1	Extrajudicial / Empresas | APARTAMENTO EM LODRINA PR COM 121,54 M2 AREA TOTAL (EDIFICIO...
 1	Extrajudicial / Empresas | TERRENO COM 132 M2 E CONSTRUÇÃO COM 80,30 M2 FOZ DO IGUAÇU P...
 1	Extrajudicial / Empresas | TERRENO COM 289,97 M2 EM PALOTINA PR ( LOTEAMENTO SÃO VICENT...
+1	Extrajudicial / Empresas | TERRENO COM 442 M2 EM VERA CRUZ OESTE PR (BAIRRO JARDIM AMÉ...
