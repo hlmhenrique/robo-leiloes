@@ -39,6 +39,7 @@ itens	tipo de leilão | quem vende
 38	Extrajudicial / Empresas | rauppleiloes.com.br
 36	Recuperado de financiamento | renovarleiloes.com.br
 35	Extrajudicial / Empresas | NOVA AMERICA AGRÍCOLA LTDA
+35	Extrajudicial / Empresas | LEILÃO FEDERAL - SÃO PAULO
 35	Extrajudicial / Empresas | gutembergaraujoleiloes.com.br
 34	Extrajudicial / Empresas | MARCAO TRATORES E IMPLEMENTOS LTDA
 34	Extrajudicial / Empresas | COMERCIAL AGRO EQUIPAMENTOS AGRICOLAS LTDA
@@ -70,7 +71,6 @@ itens	tipo de leilão | quem vende
 23	Extrajudicial / Empresas | qleilao.lel.br
 22	Extrajudicial / Empresas | K-Tha Transportes Pesados Ltda
 22	Venda direta | ASSOCIACAO DE POUPANCA E EMPRESTIMO POUPEX
-22	Extrajudicial / Empresas | LEILÃO FEDERAL - RIO DE JANEIRO
 21	Venda direta | PORTO SEGURO COMPANHIA DE SEGUROS GERAIS
 21	Extrajudicial / Empresas | LEILÃO COMARCA DE ROSARIO DO SUL / MARÇO/2027
 20	Extrajudicial / Empresas | COOPERATIVA TRADICAO
@@ -82,7 +82,6 @@ itens	tipo de leilão | quem vende
 19	Extrajudicial / Empresas | superleiloes.net
 18	Extrajudicial / Empresas | ALPER CONSULTORIA E CORRETORA DE SEGUROS S.A.
 18	Extrajudicial / Empresas | CONSTRUTORA QUEIROZ GALVÃO SA
-18	Extrajudicial / Empresas | LEILÃO FEDERAL - PERNAMBUCO
 17	Extrajudicial / Empresas | LEILOSHOP
 17	Extrajudicial / Empresas | AEROPORTOS BRASIL VIRACOPOS SA
 17	Público / Administrativo (prefeituras) | Município de São Borja/RS
@@ -260,6 +259,7 @@ itens	tipo de leilão | quem vende
 3	Recuperado de financiamento | COOPERATIVA DE CRÉDITO E INVESTIMENTO COM INTERAÇÃO SOLIDÁRIA PLANALTO SUL
 3	Judicial | Tribunal de Justiça do Distrito Federal e dos Territórios
 3	Judicial | Tribunal Regional do Trabalho da 15ª Região
+3	Extrajudicial / Empresas | LEILÃO FEDERAL - ACRE
 3	Extrajudicial / Empresas | I M Ó V E I S
 3	Extrajudicial / Empresas | MASSA FALIDA DE CLIPER - COMERCIO IMPORTACAO EXPORTACAO LTDA
 3	Extrajudicial / Empresas | MASSA FALIDA DE J&M ASSESSORIA GASTRONÔMICA LTDA E MASSA FAL...
@@ -306,6 +306,7 @@ itens	tipo de leilão | quem vende
 2	Judicial | Justiça Federal de Primeiro Grau no Paraná
 2	Extrajudicial / Empresas | Marcos Da Campo
 2	Extrajudicial / Empresas | LEILÃO EXTRAJUDICIAL IMÓVEL
+2	Extrajudicial / Empresas | LEILÃO FEDERAL - ALAGOAS
 2	Extrajudicial / Empresas | VENDA DIRETA DE IMÓVEIS EM ALEGRETE - RS
 2	Extrajudicial / Empresas | LEILÃO DE IMOVEIS NO CENTRO DE PORTO ALEGRE E EM GRAVATAÍ
 2	Extrajudicial / Empresas | DUAS GRANDES ÁREAS 8 E 10 HA FRENTE FREEWAY - PORTO ALEGRE -...
@@ -398,4 +399,3 @@ itens	tipo de leilão | quem vende
 1	Extrajudicial / Empresas | APARTAMENTO EM LODRINA PR COM 121,54 M2 AREA TOTAL (EDIFICIO...
 1	Extrajudicial / Empresas | TERRENO COM 132 M2 E CONSTRUÇÃO COM 80,30 M2 FOZ DO IGUAÇU P...
 1	Extrajudicial / Empresas | TERRENO COM 289,97 M2 EM PALOTINA PR ( LOTEAMENTO SÃO VICENT...
-1	Extrajudicial / Empresas | TERRENO COM 442 M2 EM VERA CRUZ OESTE PR (BAIRRO JARDIM AMÉ...

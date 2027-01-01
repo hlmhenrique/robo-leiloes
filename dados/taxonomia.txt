@@ -1,5 +1,5 @@
 itens	tipo | categoria | subcategoria	=> nossa categoria
-848	Spare Parts  | Petrochemical Parts  | Spare Parts OilGas	=> (descartado)	(ex.: SACA-SEDE;BOMBA LAMA;NOV/8401706 CÓDIGO 30283673 ()
+857	Spare Parts  | Petrochemical Parts  | Spare Parts OilGas	=> (descartado)	(ex.: SACA-SEDE;BOMBA LAMA;NOV/8401706 CÓDIGO 30283673 ()
 669	Carros & Motos | Motos | Motocicletas	=> Motos	(ex.: MOTOCICLETA SUZUKI GSR 750 ANO 2015 ID #3892439/AZ)
 473	Carros & Motos | Carros | Hatches	=> Carros	(ex.: FIAT IDEA ADVENTURE 1.8 DUALOGIC ANO 2014 / MODELO)
 344	Tecnologia | Informática | Acessórios e Periféricos	=> Informática	(ex.: TONER E FUSOR (APROX.: 17 PÇS) (Ref.: BAA))
@@ -185,7 +185,6 @@ itens	tipo | categoria | subcategoria	=> nossa categoria
 10	Imóveis | Imóveis Rurais | Fazendas	=> Imóveis	(ex.: Fazenda 210,5 ha | OCUPADA | São Romão-MG | Gleba )
 10	Imóveis | Imóveis Residenciais | Sobrados	=> Imóveis	(ex.: Casa 870,52m² | OCUPADA | Setor Viegas/Luziânia-GO)
 10	Animais | Equinos | Árabe	=> (descartado)	(ex.: KAYDEN HVP - PURO SANGUE ÁRABE - GARANHÃO - CASTAN)
-9	Animais | Bovinos | Nelore	=> (descartado)	(ex.: NELORE - A3873 PARANA - PAR A3873)
 9	Industrial, Máquinas & Equipamentos | Metal Mecânica | Ferramentas Manuais	=> Ferramentas	(ex.: ALICATE, SERROTES, MARRETAS E OUTROS (APROX.: 570 )
 9	Movimentação & Transporte | Equipamentos | Paleteiras	=> (descartado)	(ex.: 01 PALETEIRA ELÉTRICA (Ref.: lote 23))
 9	Caminhões & Ônibus | Impl. Rod. e carrocerias | Caçamba	=> Peças, Reboques e Acessórios	(ex.: CAÇAMBA METÁLICA BASCULANTE ID #3815112/EL)

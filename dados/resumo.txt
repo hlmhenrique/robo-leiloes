@@ -1,26 +1,26 @@
-Atualizado em 2026-12-31T23:58:26.778Z
+Atualizado em 2027-01-01T16:42:18.258Z
 Total: 7368
 Por categoria: {"Carros":1049,"Motos":803,"Utilitários":46,"Sucatas de Veículos":203,"Caminhões e Ônibus":419,"Informática":1017,"Ferramentas":556,"Imóveis":1458,"Implementos Agrícolas":811,"Peças, Reboques e Acessórios":251,"Eletrodomésticos":219,"Casa e Decoração":365,"Quadriciclos e Outros Veículos":29,"Arte":61,"Joias e Relógios":81}
 Por tipo de leilão: {"Recuperado de financiamento":641,"Extrajudicial / Empresas":4023,"Sinistrado - Sucata":19,"Judicial":843,"Venda direta":431,"Órgãos públicos (Detran, Junta Comercial…)":597,"Sinistrado - Monta não informada":9,"Sinistrado - Média monta":1,"Público / Administrativo (prefeituras)":804}
 Período: sem limite de data
 Leilo: 318 itens
-Superbid todas: total informado 20617
+Superbid todas: total informado 20608
 Superbid todas: parou na página 100 (limite)
-Superbid todas (mais distantes): total informado 20617
+Superbid todas (mais distantes): total informado 20608
 Superbid todas (mais distantes): parou na página 100 (limite)
 Superbid carros-motos: total informado 1699
 Superbid caminhoes-onibus: total informado 645
 Superbid imoveis: total informado 978
-Superbid: 59 lojas encontradas
+Superbid: 58 lojas encontradas
 Superbid loja 1161: 14862 itens (acima do limite de 10 mil)
 Superbid loja 1161 (ordem inversa): 14862 itens (acima do limite de 10 mil)
-Superbid: 23777 itens (com repetições, que são removidas depois)
+Superbid: 23296 itens (com repetições, que são removidas depois)
 LeilaoPro gestorleiloes.com.br/veiculos: HTTP 526
 LeilaoPro gestorleiloes.com.br/sucatas: HTTP 526
 LeilaoPro gestorleiloes.com.br/imoveis: HTTP 526
 LeilaoPro gestorleiloes.com.br/maquinas: HTTP 526
 LeilaoPro gestorleiloes.com.br/eletronicos: HTTP 526
 Leilão Pro: 471 itens em 36 de 59 sites
-Robô local: 400 itens (arquivo de 0.6 dias atrás)
+Robô local: 400 itens (arquivo de 1.3 dias atrás)
 Motos corrigidas (estavam como Carros/Utilitários): 166
 Itens sem foto descartados: 172
